@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28T15:42+00:00",
+ "made": "2026-11-29T15:43+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 29
+   "n": 39
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 10
+   "n": 11
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 15
+   "n": 12
   },
   {
    "src": "Carbon Brief",
@@ -116,21 +116,132 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 2
+   "n": 1
   }
  ],
  "events": [
+  {
+   "id": "gdc5406b29bd",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Argentina",
+   "place": "Argentina",
+   "lat": -30.71,
+   "lon": -69.2,
+   "date": "2026-11-29T09:07+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 1 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus6000uea9",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "central Mid-Atlantic Ridge",
+   "lat": 8.24,
+   "lon": -39.52,
+   "date": "2026-11-29T07:34+00:00",
+   "mag": 5.3,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "central mid-atlantic ridge"
+  },
+  {
+   "id": "qus6000ue8i",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "170 km NW of Tobelo, Indonesia",
+   "lat": 2.73,
+   "lon": 126.85,
+   "date": "2026-11-29T01:30+00:00",
+   "mag": 5.4,
+   "depth": 35,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus6000ue72",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "171 km NW of Tobelo, Indonesia",
+   "lat": 2.86,
+   "lon": 126.96,
+   "date": "2026-11-28T21:03+00:00",
+   "mag": 5.2,
+   "depth": 34,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus6000ue52",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "169 km N of Hicks Bay, New Zealand",
+   "lat": -36.07,
+   "lon": 178.38,
+   "date": "2026-11-28T17:38+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "new zealand"
+  },
+  {
+   "id": "qus6000ue4w",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.5 earthquake",
+   "place": "189 km N of Hicks Bay, New Zealand",
+   "lat": -35.89,
+   "lon": 178.38,
+   "date": "2026-11-28T17:10+00:00",
+   "mag": 5.5,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "new zealand"
+  },
   {
    "id": "qus6000ue3p",
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 6.7 earthquake",
    "place": "62 km NNW of Yelizovo, Russia",
-   "lat": 53.72,
-   "lon": 158.08,
+   "lat": 53.7,
+   "lon": 157.99,
    "date": "2026-11-28T13:15+00:00",
    "mag": 6.7,
-   "depth": 188,
+   "depth": 191,
    "alert": "green",
    "tsunami": true,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
@@ -175,25 +286,6 @@
    "region": "argentina"
   },
   {
-   "id": "qus6000ue1b",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "73 km NNW of Phôngsali, Laos",
-   "lat": 22.25,
-   "lon": 101.75,
-   "date": "2026-11-28T01:17+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "laos"
-  },
-  {
    "id": "gd292e31eae4",
    "kind": "flood",
    "src": "GDACS",
@@ -204,7 +296,7 @@
    "date": "2026-11-27T08:17+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303",
-   "desc": "On 25/11/2026, a flood started in Bolivia, lasting until 27/11/2026 (last update). The flood caused 115 deaths and 12400 displaced .",
+   "desc": "On 25/11/2026, a flood started in Bolivia, lasting until 27/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -267,23 +359,52 @@
    "region": "indonesia"
   },
   {
-   "id": "qus6000udjx",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "183 km N of Hicks Bay, New Zealand",
-   "lat": -35.97,
-   "lon": 178.64,
-   "date": "2026-11-26T01:48+00:00",
-   "mag": 5.2,
-   "depth": 13,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udjx",
+   "id": "eob4ed6d25a4",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A76C",
+   "place": "",
+   "lat": -58.69,
+   "lon": -23.21,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2021-05-28T00:00+00:00",
+   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "new zealand"
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo080f12e18e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D32",
+   "place": "",
+   "lat": -57.8,
+   "lon": -40.36,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2022-10-21T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo136ec6fe5e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A81",
+   "place": "",
+   "lat": -53.85,
+   "lon": -35.52,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2023-01-27T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "qus6000udef",
@@ -305,41 +426,6 @@
    "region": "taiwan"
   },
   {
-   "id": "gdcc7ea95d83",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Uganda",
-   "place": "Uganda",
-   "lat": 0.13,
-   "lon": 30.0,
-   "date": "2026-11-25T07:17+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104299",
-   "desc": "On 22/11/2026, a flood started in Uganda, lasting until 24/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "qus6000ude3",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "175 km N of Hicks Bay, New Zealand",
-   "lat": -36.02,
-   "lon": 178.37,
-   "date": "2026-11-25T06:34+00:00",
-   "mag": 5.2,
-   "depth": 25,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ude3",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "new zealand"
-  },
-  {
    "id": "qus6000udd1",
    "kind": "quake",
    "src": "USGS",
@@ -359,41 +445,6 @@
    "region": "balleny islands"
   },
   {
-   "id": "gdade49e5f58",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Portugal",
-   "place": "Portugal",
-   "lat": 39.6,
-   "lon": -8.42,
-   "date": "2026-11-24T12:04+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104298",
-   "desc": "On 20/11/2026, a flood started in Portugal, lasting until 24/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "qus6000ud6z",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "93 km WSW of Puerto Madero, Mexico",
-   "lat": 14.44,
-   "lon": -93.24,
-   "date": "2026-11-24T11:51+00:00",
-   "mag": 5.2,
-   "depth": 35,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6z",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "mexico"
-  },
-  {
    "id": "qus6000ud6h",
    "kind": "quake",
    "src": "USGS",
@@ -411,22 +462,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "mauritius - reunion"
-  },
-  {
-   "id": "gdf1154c109a",
-   "kind": "storm",
-   "src": "GDACS",
-   "title": "Tropical cyclone",
-   "place": "",
-   "lat": -9.35,
-   "lon": 78.29,
-   "date": "2026-11-24T07:05+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001352",
-   "desc": "From 24/11/2026 to 24/11/2026, a Tropical Depression (maximum wind speed of 63 km/h) 03-20262027-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category …",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus6000ud3i",
@@ -459,22 +494,6 @@
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
    "desc": "On 22/11/2026, a flood started in Thailand, lasting until 25/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gd479a4c34ec",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Ireland",
-   "place": "Ireland",
-   "lat": 51.68,
-   "lon": -9.45,
-   "date": "2026-11-23T12:15+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104295",
-   "desc": "On 22/11/2026, a flood started in Ireland, lasting until 24/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -554,25 +573,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "peru"
-  },
-  {
-   "id": "qus6000ucrb",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "224 km NE of Bitung, Indonesia",
-   "lat": 3.03,
-   "lon": 126.39,
-   "date": "2026-11-22T07:54+00:00",
-   "mag": 5.4,
-   "depth": 44,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucrb",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
   },
   {
    "id": "eod7ce7b4447",
@@ -667,62 +667,14 @@
    "src": "GDACS",
    "title": "Flooding in United States",
    "place": "United States",
-   "lat": 40.74,
-   "lon": -124.22,
+   "lat": 44.92,
+   "lon": -124.02,
    "date": "2026-11-20T09:07+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-   "desc": "On 17/11/2026, a flood started in United States, lasting until 19/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 17/11/2026, a flood started in United States, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 6 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "eob4ed6d25a4",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A76C",
-   "place": "",
-   "lat": -57.66,
-   "lon": -23.48,
-   "date": "2026-11-20T00:00+00:00",
-   "first": "2021-05-28T00:00+00:00",
-   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo342d1f5210",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg C39",
-   "place": "",
-   "lat": -65.32,
-   "lon": 54.0,
-   "date": "2026-11-20T00:00+00:00",
-   "first": "2022-04-29T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo080f12e18e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D32",
-   "place": "",
-   "lat": -57.08,
-   "lon": -41.04,
-   "date": "2026-11-20T00:00+00:00",
-   "first": "2022-10-21T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -770,7 +722,7 @@
    "date": "2026-11-17T07:24+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104286",
-   "desc": "On 15/11/2026, a flood started in South Africa, lasting until 17/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 15/11/2026, a flood started in South Africa, lasting until 26/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -805,7 +757,7 @@
    "date": "2026-11-16T05:50+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285",
-   "desc": "On 12/11/2026, a flood started in Croatia, lasting until 18/11/2026 (last update). The flood caused 0 deaths and 13 displaced .",
+   "desc": "On 12/11/2026, a flood started in Croatia, lasting until 27/11/2026 (last update). The flood caused 0 deaths and 13 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -957,15 +909,37 @@
  ],
  "stories": [
   {
-   "id": "afb03a9ea5",
+   "id": "fb01c1126e",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "The picture-perfect California beach where visitors keep dying",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-   "desc": "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer Panther state beach in California looks like something out of a dream: it lies among the coastal coves between Santa Cru…",
-   "date": "2026-11-28T12:00+00:00",
+   "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+   "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+   "desc": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications t…",
+   "date": "2026-11-29T15:00+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change"
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "596bd6834d",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Physical Geography Trivia",
+   "url": "https://geographical.co.uk/quizzes/quiz-physical-geography-trivia-40",
+   "desc": "From towering mountains to the forces that shape our landscapes, put your knowledge of the natural world to the test with our physical geography quiz!",
+   "date": "2026-11-29T10:00+00:00",
+   "th": []
+  },
+  {
+   "id": "47dc43f6f1",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "desc": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+   "date": "2026-11-28T21:24+00:00",
+   "th": [
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
@@ -991,18 +965,6 @@
    "th": []
   },
   {
-   "id": "e12ce9766b",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Viaduct gardens vision on show as group gets access",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
-   "desc": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published.",
-   "date": "2026-11-28T07:22+00:00",
-   "th": [
-    "Topic 4B Diverse places"
-   ]
-  },
-  {
    "id": "f18b690d71",
    "src": "Carbon Brief",
    "level": "magazine",
@@ -1013,16 +975,6 @@
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
-  },
-  {
-   "id": "5143ddb741",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "QUIZ: Country Spotlight – Kuwait",
-   "url": "https://geographical.co.uk/quizzes/quiz-country-spotlight-kuwait",
-   "desc": "How much do you know about Kuwait? Put your geography knowledge to the test in our latest Country Spotlight quiz and discover fascinating facts about this small Middle Eastern nation.",
-   "date": "2026-11-27T08:00+00:00",
-   "th": []
   },
   {
    "id": "0ec96d1f0c",
@@ -1047,15 +999,38 @@
    "th": []
   },
   {
-   "id": "a2c486eab1",
+   "id": "b91bc4d782",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
-   "url": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
-   "desc": "The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica They are a key ingredient in many Christmas dinners, but brussels sprouts appearing on diners’ plates this festive season are likely to be smaller than usual, afte…",
-   "date": "2026-11-28T06:00+00:00",
+   "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+   "desc": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news podcast New alliances are being formed between cattle farmers, traditional o…",
+   "date": "2026-11-29T14:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 4A Regenerating places",
+    "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "5143ddb741",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Country Spotlight – Kuwait",
+   "url": "https://geographical.co.uk/quizzes/quiz-country-spotlight-kuwait",
+   "desc": "How much do you know about Kuwait? Put your geography knowledge to the test in our latest Country Spotlight quiz and discover fascinating facts about this small Middle Eastern nation.",
+   "date": "2026-11-27T08:00+00:00",
+   "th": []
+  },
+  {
+   "id": "ae9c1e82c3",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+   "date": "2026-11-28T19:54+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
    ]
   },
   {
@@ -1081,18 +1056,6 @@
    "th": []
   },
   {
-   "id": "d0f3f33fd3",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-   "desc": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-   "date": "2026-11-28T01:55+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "c6f6a29982",
    "src": "Carbon Brief",
    "level": "magazine",
@@ -1102,6 +1065,29 @@
    "date": "2026-11-25T16:09+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "cfea6ef40c",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "Seeking Refuge on Resolution Island",
+   "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
+   "desc": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
+   "date": "2026-11-26T05:01+00:00",
+   "th": []
+  },
+  {
+   "id": "453de31c37",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+   "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+   "desc": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pollution shocked the UK appears to be facing a £200m cut, the Guardian has learned. The Blue Planet…",
+   "date": "2026-11-29T08:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
    ]
   },
   {
@@ -1118,38 +1104,15 @@
    ]
   },
   {
-   "id": "cfea6ef40c",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Seeking Refuge on Resolution Island",
-   "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-   "desc": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-   "date": "2026-11-26T05:01+00:00",
-   "th": []
-  },
-  {
-   "id": "b544152bff",
-   "src": "UN News (migration)",
+   "id": "e12ce9766b",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan",
-   "url": "https://news.un.org/feed/view/en/story/2026/11/1168827",
-   "desc": "The Ebola outbreak in the Democratic Republic of the Congo (DRC) has more than doubled in three months, with more than 11,000 cases and 5,400 deaths now reported in 67 health zones across eight provinces, the head of the World Health Organization (WHO) said on Tuesday.",
-   "date": "2026-11-17T12:00+00:00",
+   "title": "Viaduct gardens vision on show as group gets access",
+   "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
+   "desc": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published.",
+   "date": "2026-11-28T07:22+00:00",
    "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
-   "id": "348af45eab",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-   "desc": "The shocking situation in Iowa is a metaphor for much of what is wrong with the United States There’s no way to hide it: the US government just deliberately detonated a poison bomb of lead azide over the state of Iowa when a totally safe alternative was available. The problem …",
-   "date": "2026-11-27T19:30+00:00",
-   "th": [
-    "Topic 7 Superpowers",
-    "Topic 8A Health, human rights and intervention"
+    "Topic 4B Diverse places"
    ]
   },
   {
@@ -1178,18 +1141,6 @@
    ]
   },
   {
-   "id": "6b38497d46",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "desc": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-   "date": "2026-11-27T20:34+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "cad1bf8bb1",
    "src": "Carbon Brief",
    "level": "magazine",
@@ -1198,19 +1149,6 @@
    "desc": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live&#8230;",
    "date": "2026-11-24T17:06+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "da8cf85749",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Is Svalbard still a safe haven for the world’s seeds?",
-   "url": "https://geographical.co.uk/opinion/is-svalbard-still-a-safe-haven-for-the-worlds-seeds",
-   "desc": "The Arctic once seemed the perfect place to safeguard the world’s crop diversity. But is anywhere truly secure?",
-   "date": "2026-11-25T09:00+00:00",
-   "th": [
-    "Topic 4B Diverse places",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
@@ -1227,15 +1165,40 @@
    ]
   },
   {
-   "id": "dd9cc9909f",
+   "id": "4e43ece25d",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Google told to halt Belgium datacentre construction over lack of planning permit",
-   "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "desc": "Greenpeace publishes report showing tech firm is continuing to build despite planning appeal still unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the o…",
-   "date": "2026-11-27T17:21+00:00",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "desc": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on …",
+   "date": "2026-11-28T21:47+00:00",
    "th": [
-    "Topic 4A Regenerating places"
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "da8cf85749",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Is Svalbard still a safe haven for the world’s seeds?",
+   "url": "https://geographical.co.uk/opinion/is-svalbard-still-a-safe-haven-for-the-worlds-seeds",
+   "desc": "The Arctic once seemed the perfect place to safeguard the world’s crop diversity. But is anywhere truly secure?",
+   "date": "2026-11-25T09:00+00:00",
+   "th": [
+    "Topic 4B Diverse places",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "6b38497d46",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
+   "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
+   "desc": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
+   "date": "2026-11-27T20:34+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1263,18 +1226,6 @@
    ]
   },
   {
-   "id": "ddfeae31eb",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "New satellite data shows how fast some African cities are sinking",
-   "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-   "desc": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-   "date": "2026-11-27T19:03+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
    "id": "7855a7b6de",
    "src": "Carbon Brief",
    "level": "magazine",
@@ -1285,16 +1236,6 @@
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
-  },
-  {
-   "id": "ff08f23c0d",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Why are UK fuel prices so high?",
-   "url": "https://geographical.co.uk/news/why-are-uk-fuel-prices-so-high",
-   "desc": "From high taxes to exchange rates and conflict in the Middle East, discover why UK fuel prices remain at such high levels Last week, the Office for National Statistics announced UK inflation rose to 3.6 per cent, driven by high petrol and diesel prices. The average cost of pet…",
-   "date": "2026-11-25T09:00+00:00",
-   "th": []
   },
   {
    "id": "e3618abe24",
@@ -1310,15 +1251,29 @@
    ]
   },
   {
-   "id": "fb5f9bdee6",
+   "id": "285f558d4d",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "British Gas owner seeks urgent government talks over future of storage facility",
-   "url": "https://www.theguardian.com/business/2026/nov/27/british-gas-owner-seeks-urgent-government-talks-gas-storage-faciity-future",
-   "desc": "Centrica boss memo to 400 workers at gas plant off Yorkshire coast says utility doing all it can ‘to save your jobs’ The boss of the British Gas owner Centrica has told hundreds of staff at its largest gas storage facility that he was seeking urgent talks with Andy Burnham and…",
-   "date": "2026-11-27T15:56+00:00",
+   "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+   "desc": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the …",
+   "date": "2026-11-28T16:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers",
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "ddfeae31eb",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "New satellite data shows how fast some African cities are sinking",
+   "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
+   "desc": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
+   "date": "2026-11-27T19:03+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
    ]
   },
   {
