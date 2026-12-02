@@ -1,5 +1,5 @@
 {
- "made": "2026-11-30T19:46+00:00",
+ "made": "2026-12-02T03:42+00:00",
  "themes": [
   "1.1 Processors and hardware",
   "1.2 Software and development",
@@ -30,7 +30,7 @@
    "level": "magazine",
    "line": "the UK's National Cyber Security Centre: warnings and advice",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "src": "The Conversation",
@@ -58,14 +58,14 @@
    "level": "magazine",
    "line": "technology magazine: computing stories only",
    "ok": true,
-   "n": 2
+   "n": 3
   },
   {
    "src": "IEEE Spectrum",
    "level": "magazine",
    "line": "magazine of the Institute of Electrical and Electronics Engineers, computing",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "src": "MIT News",
@@ -84,17 +84,96 @@
  ],
  "stories": [
   {
-   "id": "ab39475600",
+   "id": "fa5ac07bc3",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "DWP cyber attack likely carried out using AI, says Burnham",
-   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-   "desc": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-   "date": "2026-11-30T18:23+00:00",
+   "title": "Could hackers take control of your car?",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "date": "2026-12-02T00:49+00:00",
+   "th": [
+    "1.3 Security and encryption"
+   ]
+  },
+  {
+   "id": "6c68edb83f",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "A new form of memory helps robots learn complex skills",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "desc": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "date": "2026-12-01T21:35+00:00",
+   "th": [
+    "1.1 Processors and hardware",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "181ebe261a",
+   "src": "Ars Technica",
+   "level": "magazine",
+   "kind": "story",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "date": "2026-12-01T19:17+00:00",
    "th": [
     "1.3 Security and encryption",
     "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "7c7c569579",
+   "src": "Computerphile",
+   "level": "way in",
+   "kind": "video",
+   "title": "Is Bank Encryption Broken? - Computerphile",
+   "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
+   "desc": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Response …",
+   "date": "2026-12-01T16:37+00:00",
+   "th": [
+    "1.3 Security and encryption"
+   ]
+  },
+  {
+   "id": "2fddd2f179",
+   "src": "IEEE Spectrum",
+   "level": "magazine",
+   "kind": "story",
+   "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "desc": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically ve…",
+   "date": "2026-12-01T16:30+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "c3d298e2f1",
+   "src": "ScienceDaily",
+   "level": "research",
+   "kind": "story",
+   "title": "A tiny electronic device that learns like the brain could transform AI",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "desc": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component …",
+   "date": "2026-12-01T12:25+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "8335e08d48",
+   "src": "NCSC",
+   "level": "magazine",
+   "kind": "story",
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "desc": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+   "date": "2026-12-01T12:00+00:00",
+   "th": [
+    "1.4 / 2.3 Algorithms"
    ]
   },
   {
@@ -112,33 +191,6 @@
    ]
   },
   {
-   "id": "02182dc8d4",
-   "src": "MIT News",
-   "level": "research",
-   "kind": "story",
-   "title": "A new model helps AI and humans team up effectively",
-   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-   "desc": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-   "date": "2026-11-30T05:00+00:00",
-   "th": [
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "ea8acbe657",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-   "desc": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic per…",
-   "date": "2026-11-27T03:56+00:00",
-   "th": [
-    "1.3 Security and encryption",
-    "1.5 Law and ethics"
-   ]
-  },
-  {
    "id": "e381315dcc",
    "src": "Raspberry Pi Foundation",
    "level": "way in",
@@ -150,6 +202,47 @@
    "th": [
     "1.1 Processors and hardware",
     "1.2 Software and development"
+   ]
+  },
+  {
+   "id": "2ba25500e1",
+   "src": "BBC Technology",
+   "level": "way in",
+   "kind": "story",
+   "title": "Tech Life",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+   "desc": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+   "date": "2026-12-01T20:30+00:00",
+   "th": [
+    "1.1 Processors and hardware",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "ed6288a7d5",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "New study improves error correction in quantum systems",
+   "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+   "desc": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+   "date": "2026-12-01T05:00+00:00",
+   "th": [
+    "1.1 Processors and hardware"
+   ]
+  },
+  {
+   "id": "1b819ce6da",
+   "src": "Ars Technica",
+   "level": "magazine",
+   "kind": "story",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "desc": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+   "date": "2026-11-30T20:13+00:00",
+   "th": [
+    "1.2 Software and development",
+    "1.5 AI and automation"
    ]
   },
   {
@@ -166,30 +259,16 @@
    ]
   },
   {
-   "id": "21c67f8475",
-   "src": "Ars Technica",
-   "level": "magazine",
+   "id": "bf105b925c",
+   "src": "ScienceDaily",
+   "level": "research",
    "kind": "story",
-   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-   "desc": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-   "date": "2026-11-24T12:30+00:00",
+   "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "desc": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the co…",
+   "date": "2026-12-01T00:06+00:00",
    "th": [
-    "1.3 Security and encryption",
     "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "12e93693f2",
-   "src": "BBC Technology",
-   "level": "way in",
-   "kind": "story",
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "date": "2026-11-28T16:01+00:00",
-   "th": [
-    "1.3 Security and encryption"
    ]
   },
   {
@@ -204,32 +283,6 @@
    "th": []
   },
   {
-   "id": "58c64dd3bf",
-   "src": "MIT News",
-   "level": "research",
-   "kind": "story",
-   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-   "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-   "desc": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-   "date": "2026-11-24T19:30+00:00",
-   "th": [
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "8da7f467bc",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-   "desc": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, an…",
-   "date": "2026-11-27T03:22+00:00",
-   "th": [
-    "1.1 Processors and hardware"
-   ]
-  },
-  {
    "id": "18112f2c9a",
    "src": "Raspberry Pi Foundation",
    "level": "way in",
@@ -240,6 +293,48 @@
    "date": "2026-11-24T11:36+00:00",
    "th": [
     "1.5 Law and ethics",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "e40c4e5ec2",
+   "src": "BBC Technology",
+   "level": "way in",
+   "kind": "story",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "desc": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+   "date": "2026-12-01T19:35+00:00",
+   "th": [
+    "1.3 Networks and the web",
+    "1.3 Security and encryption",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "02182dc8d4",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "A new model helps AI and humans team up effectively",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "desc": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "date": "2026-11-30T05:00+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "21c67f8475",
+   "src": "Ars Technica",
+   "level": "magazine",
+   "kind": "story",
+   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+   "desc": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
+   "date": "2026-11-24T12:30+00:00",
+   "th": [
+    "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   },
@@ -258,31 +353,17 @@
    ]
   },
   {
-   "id": "99727b65c2",
-   "src": "Ars Technica",
-   "level": "magazine",
+   "id": "ea8acbe657",
+   "src": "ScienceDaily",
+   "level": "research",
    "kind": "story",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "desc": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-   "date": "2026-11-20T20:59+00:00",
-   "th": [
-    "1.5 Law and ethics",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "ecd790245e",
-   "src": "BBC Technology",
-   "level": "way in",
-   "kind": "story",
-   "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-   "desc": "With an official PC version potentially still months away, fans are getting impatient.",
-   "date": "2026-11-28T01:30+00:00",
+   "title": "Scientists identify two ages when children may be most vulnerable to screen time",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
+   "desc": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic per…",
+   "date": "2026-11-27T03:56+00:00",
    "th": [
     "1.3 Security and encryption",
-    "1.5 AI and automation"
+    "1.5 Law and ethics"
    ]
   },
   {
@@ -297,28 +378,28 @@
    "th": []
   },
   {
-   "id": "315fb775dc",
-   "src": "MIT News",
-   "level": "research",
+   "id": "0cc2de195d",
+   "src": "BBC Technology",
+   "level": "way in",
    "kind": "story",
-   "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-   "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-   "desc": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-   "date": "2026-11-23T05:00+00:00",
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "date": "2026-12-01T08:40+00:00",
    "th": [
-    "1.1 Processors and hardware",
+    "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   },
   {
-   "id": "9226f07978",
-   "src": "ScienceDaily",
+   "id": "58c64dd3bf",
+   "src": "MIT News",
    "level": "research",
    "kind": "story",
-   "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "desc": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memo…",
-   "date": "2026-11-25T09:30+00:00",
+   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+   "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+   "desc": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
+   "date": "2026-11-24T19:30+00:00",
    "th": [
     "1.5 AI and automation"
    ]
@@ -338,17 +419,16 @@
    ]
   },
   {
-   "id": "68d12cc1e2",
-   "src": "BBC Technology",
-   "level": "way in",
+   "id": "8da7f467bc",
+   "src": "ScienceDaily",
+   "level": "research",
    "kind": "story",
-   "title": "Asia made a big AI bet on Nvidia. What happens now?",
-   "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-   "desc": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-   "date": "2026-11-26T23:08+00:00",
+   "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+   "desc": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, an…",
+   "date": "2026-11-27T03:22+00:00",
    "th": [
-    "1.1 Processors and hardware",
-    "1.5 AI and automation"
+    "1.1 Processors and hardware"
    ]
   },
   {
@@ -367,80 +447,43 @@
    ]
   },
   {
-   "id": "c44ff83f6e",
-   "src": "MIT News",
-   "level": "research",
-   "kind": "story",
-   "title": "A tiny superconducting sandwich could help computers use less energy",
-   "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
-   "desc": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
-   "date": "2026-11-20T21:00+00:00",
-   "th": [
-    "1.1 Processors and hardware"
-   ]
-  },
-  {
-   "id": "3ab0165421",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-   "desc": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientis…",
-   "date": "2026-11-24T04:46+00:00",
-   "th": [
-    "1.1 Processors and hardware"
-   ]
-  },
-  {
-   "id": "0d10a26bfe",
-   "src": "Computerphile",
-   "level": "way in",
-   "kind": "video",
-   "title": "The Private Key Mistake! (TLS Key set to \"4\") - Computerphile",
-   "url": "https://www.youtube.com/watch?v=NDgS__J1U-M",
-   "desc": "You actually have to work quite hard to set a private key to the number 4! - Dr Tim Muller takes us through the problems with 'randomly' assigning a 120 digit number to the value '4' Computerphile is supported by Jane Street. Learn more about them (and exciting career opportun…",
-   "date": "2026-10-30T15:47+00:00",
-   "th": [
-    "1.3 Networks and the web"
-   ]
-  },
-  {
-   "id": "27217ba350",
+   "id": "ab39475600",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-   "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-   "desc": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-   "date": "2026-11-26T09:27+00:00",
+   "title": "DWP cyber attack likely carried out using AI, says Burnham",
+   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+   "desc": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+   "date": "2026-11-30T18:23+00:00",
    "th": [
-    "1.3 Databases and data"
-   ]
-  },
-  {
-   "id": "64f5f4c679",
-   "src": "BBC Technology",
-   "level": "way in",
-   "kind": "story",
-   "title": "EA adds AI-generated John Motson to FC 27 video game",
-   "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-   "desc": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
-   "date": "2026-11-25T10:11+00:00",
-   "th": [
+    "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   },
   {
-   "id": "1c46ac3bcd",
+   "id": "12e93693f2",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "Tech Life",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-   "desc": "Experts from around the world plot the progress of AI development every five years.",
-   "date": "2026-11-24T21:00+00:00",
+   "title": "Pensions and benefits services still down after 'cyber incident'",
+   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+   "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+   "date": "2026-11-28T16:01+00:00",
    "th": [
+    "1.3 Security and encryption"
+   ]
+  },
+  {
+   "id": "ecd790245e",
+   "src": "BBC Technology",
+   "level": "way in",
+   "kind": "story",
+   "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+   "desc": "With an official PC version potentially still months away, fans are getting impatient.",
+   "date": "2026-11-28T01:30+00:00",
+   "th": [
+    "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   }
