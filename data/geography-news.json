@@ -1,5 +1,5 @@
 {
- "made": "2026-12-02T03:09+00:00",
+ "made": "2026-12-03T07:53+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 48
+   "n": 59
   },
   {
    "src": "USGS (significant, past month)",
@@ -35,8 +35,8 @@
    "kind": "hazard",
    "level": "data",
    "line": "NASA Earth Observatory Natural Event Tracker",
-   "ok": false,
-   "n": 0
+   "ok": true,
+   "n": 10
   },
   {
    "src": "GDACS",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 9
+   "n": 11
   },
   {
    "src": "Carbon Brief",
@@ -116,10 +116,115 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 0
+   "n": 3
   }
  ],
  "events": [
+  {
+   "id": "qus6000uf91",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.6 earthquake",
+   "place": "southeast of Easter Island",
+   "lat": -35.73,
+   "lon": -102.7,
+   "date": "2026-12-03T02:57+00:00",
+   "mag": 5.6,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "southeast of easter island"
+  },
+  {
+   "id": "qus6000uf62",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "192 km NW of Tobelo, Indonesia",
+   "lat": 2.98,
+   "lon": 126.81,
+   "date": "2026-12-02T20:07+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "gd396a6cc4f7",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Philippines",
+   "place": "Philippines",
+   "lat": 14.33,
+   "lon": 122.49,
+   "date": "2026-12-02T08:20+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
+   "desc": "On 29/11/2026, a flood started in Philippines, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 138 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "gd383bd59ddf",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Paraguay",
+   "place": "Paraguay",
+   "lat": -24.25,
+   "lon": -56.5,
+   "date": "2026-12-02T08:19+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
+   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 1 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "gd17087bf33c",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Indonesia",
+   "place": "Indonesia",
+   "lat": -4.57,
+   "lon": 103.92,
+   "date": "2026-12-02T07:31+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104310",
+   "desc": "On 07/12/2026, a flood started in Indonesia, lasting until 09/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus6000uezw",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "71 km N of Isangel, Vanuatu",
+   "lat": -18.9,
+   "lon": 169.31,
+   "date": "2026-12-02T06:02+00:00",
+   "mag": 5.3,
+   "depth": 243,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "vanuatu"
+  },
   {
    "id": "gd6d18c1d81f",
    "kind": "flood",
@@ -207,25 +312,6 @@
    ]
   },
   {
-   "id": "qus6000uegc",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "Kermadec Islands region",
-   "lat": -28.12,
-   "lon": -178.13,
-   "date": "2026-11-30T07:12+00:00",
-   "mag": 5.2,
-   "depth": 93,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "kermadec islands"
-  },
-  {
    "id": "gd077ac4f01c",
    "kind": "flood",
    "src": "GDACS",
@@ -236,7 +322,7 @@
    "date": "2026-11-30T06:58+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-   "desc": "On 28/11/2026, a flood started in Vietnam, lasting until 30/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 27/11/2026, a flood started in Vietnam, lasting until 30/11/2026 (last update). The flood caused 0 deaths and 935 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -318,41 +404,6 @@
    "region": "alaska"
   },
   {
-   "id": "qus6000uecw",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "173 km NW of Sola, Vanuatu",
-   "lat": -12.84,
-   "lon": 166.34,
-   "date": "2026-11-29T20:29+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "vanuatu"
-  },
-  {
-   "id": "gdc5406b29bd",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Argentina",
-   "place": "Argentina",
-   "lat": -30.71,
-   "lon": -69.2,
-   "date": "2026-11-29T09:07+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 1 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus6000uea9",
    "kind": "quake",
    "src": "USGS",
@@ -372,6 +423,25 @@
    "region": "central mid-atlantic ridge"
   },
   {
+   "id": "qus6000ueh1",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "Prince Edward Islands region",
+   "lat": -44.93,
+   "lon": 34.97,
+   "date": "2026-11-29T06:51+00:00",
+   "mag": 5.3,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueh1",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "prince edward islands"
+  },
+  {
    "id": "qus6000ue8i",
    "kind": "quake",
    "src": "USGS",
@@ -385,25 +455,6 @@
    "alert": "green",
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus6000ue72",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "171 km NW of Tobelo, Indonesia",
-   "lat": 2.86,
-   "lon": 126.96,
-   "date": "2026-11-28T21:03+00:00",
-   "mag": 5.2,
-   "depth": 34,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
    "th": [
     "Topic 1 Tectonic processes and hazards"
    ],
@@ -486,23 +537,67 @@
    "region": "indonesia"
   },
   {
-   "id": "qus6000udef",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "83 km ESE of Hengchun, Taiwan",
-   "lat": 21.82,
-   "lon": 121.52,
-   "date": "2026-11-25T08:47+00:00",
-   "mag": 5.3,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udef",
+   "id": "eob4ed6d25a4",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A76C",
+   "place": "",
+   "lat": -58.69,
+   "lon": -23.21,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2021-05-28T00:00+00:00",
+   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "taiwan"
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo080f12e18e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D32",
+   "place": "",
+   "lat": -57.8,
+   "lon": -40.36,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2022-10-21T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo136ec6fe5e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A81",
+   "place": "",
+   "lat": -53.85,
+   "lon": -35.52,
+   "date": "2026-11-26T00:00+00:00",
+   "first": "2023-01-27T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo5df6bf7c7a",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Dugger, Cleburne, Alabama",
+   "place": "",
+   "lat": 33.88,
+   "lon": -85.57,
+   "date": "2026-11-25T10:43+00:00",
+   "first": "2026-11-25T10:43+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "qus6000ud6h",
@@ -524,6 +619,21 @@
    "region": "mauritius - reunion"
   },
   {
+   "id": "eo0291224236",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Bagley, Lafayette, Mississippi",
+   "place": "",
+   "lat": 34.48,
+   "lon": -89.41,
+   "date": "2026-11-24T10:44+00:00",
+   "first": "2026-11-24T10:44+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
    "id": "gd5fcac6e6d1",
    "kind": "flood",
    "src": "GDACS",
@@ -534,7 +644,7 @@
    "date": "2026-11-23T13:55+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-   "desc": "On 22/11/2026, a flood started in Thailand, lasting until 25/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 22/11/2026, a flood started in Thailand, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -545,12 +655,12 @@
    "src": "GDACS",
    "title": "Flooding in Colombia",
    "place": "Colombia",
-   "lat": 4.04,
-   "lon": -75.21,
+   "lat": 5.63,
+   "lon": -72.83,
    "date": "2026-11-23T07:13+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-   "desc": "On 18/11/2026, a flood started in Colombia, lasting until 20/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 18/11/2026, a flood started in Colombia, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -573,6 +683,37 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "vanuatu"
+  },
+  {
+   "id": "eod7ce7b4447",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Little Ridge, Highland, Virginia",
+   "place": "",
+   "lat": 38.31,
+   "lon": -79.79,
+   "date": "2026-11-21T23:15+00:00",
+   "first": "2026-11-21T23:15+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "gd555e7f48aa",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Türkiye",
+   "place": "Türkiye",
+   "lat": 41.39,
+   "lon": 28.45,
+   "date": "2026-11-21T12:32+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
+   "desc": "On 16/11/2026, a flood started in Türkiye, lasting until 22/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
   },
   {
    "id": "qus6000ucly",
@@ -632,19 +773,33 @@
    "region": "peru"
   },
   {
-   "id": "gd5eefa45170",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in United States",
-   "place": "United States",
-   "lat": 44.92,
-   "lon": -124.02,
-   "date": "2026-11-20T09:07+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-   "desc": "On 17/11/2026, a flood started in United States, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 6 displaced .",
+   "id": "eo3f5ae3a60d",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+   "place": "",
+   "lat": 37.84,
+   "lon": -79.86,
+   "date": "2026-11-20T13:16+00:00",
+   "first": "2026-11-20T13:16+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260136",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo55c6934e90",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+   "place": "",
+   "lat": 36.36,
+   "lon": -82.8,
+   "date": "2026-11-18T14:11+00:00",
+   "first": "2026-11-18T14:11+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-TNTNS-261114",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -686,6 +841,36 @@
    "region": "indonesia"
   },
   {
+   "id": "eob5d8e858aa",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Range 47, Forrest, Mississippi",
+   "place": "",
+   "lat": 31.1,
+   "lon": -89.16,
+   "date": "2026-11-13T15:18+00:00",
+   "first": "2026-11-13T15:18+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000723",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eoc3e17a01b0",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire 201W, Perry, Mississippi",
+   "place": "",
+   "lat": 31.12,
+   "lon": -89.08,
+   "date": "2026-11-13T13:31+00:00",
+   "first": "2026-11-13T13:31+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000720",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
    "id": "qus7000tx16",
    "kind": "quake",
    "src": "USGS",
@@ -723,37 +908,84 @@
  ],
  "stories": [
   {
-   "id": "ffffec5422",
+   "id": "0e6c4eafa4",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-   "desc": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-   "date": "2026-12-02T02:37+00:00",
+   "title": "Record-breaking El Niño pushes global temperatures to new heights",
+   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "desc": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+   "date": "2026-12-03T07:01+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "27169c4978",
+   "id": "9581608352",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "America’s First Homestead Claim",
+   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+   "desc": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+   "date": "2026-12-03T05:01+00:00",
+   "th": []
+  },
+  {
+   "id": "d5bd82ec7a",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "One person missing and many others rescued as powerful storm hits southern California",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-   "desc": "Firefighters rescue several people trapped by rising waters as torrential downpour sparks flash floods across LA region An older man was missing and feared dead, and multiple people were rescued from flood waters, as a massive rainstorm pounded the Los Angeles region with torr…",
-   "date": "2026-12-02T01:21+00:00",
+   "title": "Albanese government approves largest coalmine expansion in NSW history",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "desc": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion …",
+   "date": "2026-12-03T02:29+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 4A Regenerating places",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "4c26ae0d02",
+   "id": "a77f3ccec3",
    "src": "The Conversation",
    "level": "research",
-   "title": "UN has scored nations based on environmental stewardship – here’s why the UK ranked 20th",
-   "url": "https://theconversation.com/un-has-scored-nations-based-on-environmental-stewardship-heres-why-the-uk-ranked-20th-297571",
-   "desc": "Countries at similar levels of human and economic development can differ widely in how they relate to nature.",
-   "date": "2026-12-01T14:22+00:00",
+   "title": "Humans are driving Earth’s second-fastest mass extinction – but could become its greatest ever force for biodiversity recovery",
+   "url": "https://theconversation.com/humans-are-driving-earths-second-fastest-mass-extinction-but-could-become-its-greatest-ever-force-for-biodiversity-recovery-298158",
+   "desc": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could do much more.",
+   "date": "2026-12-02T15:23+00:00",
+   "th": [
+    "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "bc47b9daa5",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+   "desc": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+   "date": "2026-12-02T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "ab7cdc3a40",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "Trapped, duped, coerced: the 50m people living in modern slavery",
+   "url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
+   "desc": "A century on from a League of Nations promise to abolish slavery in all its forms, forced labour, debt bondage and forced marriage are among the practices ensuring one in every 160 people still suffers When the League of Nations adopted the slavery convention in September 1926…",
+   "date": "2026-12-02T11:00+00:00",
+   "th": [
+    "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "161c3a67ab",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Government ‘failed to make the case’ for third Heathrow runway",
+   "url": "https://geographical.co.uk/news/government-failed-to-make-the-case-for-third-heathrow-runway",
+   "desc": "New report by Transport Committee criticises proposal for expanded Heathrow and calls for ‘more work to nail down the full range of benefits and costs’ The UK Government has ‘failed to make the case’ for an expanded Heathrow, the Chair of the Transport Committee, Ruth Cadbury,…",
+   "date": "2026-12-02T09:38+00:00",
    "th": []
   },
   {
@@ -770,6 +1002,65 @@
    ]
   },
   {
+   "id": "cd09e6eefd",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Meet the people working to save NI's coastline from climate change",
+   "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+   "desc": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+   "date": "2026-12-03T00:01+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "175ece8ca3",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "Shades of Autumn and Winter in Japan",
+   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+   "desc": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+   "date": "2026-12-02T05:01+00:00",
+   "th": []
+  },
+  {
+   "id": "6661a05bc9",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+   "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+   "desc": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its…",
+   "date": "2026-12-03T02:19+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change"
+   ]
+  },
+  {
+   "id": "c85750a502",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Wildfires as big as 230 football pitches – and other confusing analogies for climate reporting",
+   "url": "https://theconversation.com/wildfires-as-big-as-230-football-pitches-and-other-confusing-analogies-for-climate-reporting-296619",
+   "desc": "A familiar unit of measurement ceases to be imaginable when it is multiplied beyond the scale of people’s experience.",
+   "date": "2026-12-02T11:02+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "614b564ebd",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "desc": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
+   "date": "2026-12-01T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
    "id": "c9d56ccdab",
    "src": "Guardian Global Development",
    "level": "way in",
@@ -780,6 +1071,40 @@
    "th": [
     "Topic 4A Regenerating places",
     "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "a55b5cb474",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "How much violence does it take to change a platform?",
+   "url": "https://geographical.co.uk/news/how-much-violence-does-it-take-to-change-a-platform",
+   "desc": "The International Court of Justice found Myanmar responsible for genocide against the Rohingya. But its ruling exposes the limits of incitement law in tackling online hatred, Doug Specht argues When the International Court of Justice ruled on 19 November, by nine votes to six,…",
+   "date": "2026-12-02T09:15+00:00",
+   "th": []
+  },
+  {
+   "id": "ccb62f8391",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+   "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+   "desc": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;",
+   "date": "2026-11-30T16:53+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "cda4bb32dd",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "What video is real and what's fake from California storm?",
+   "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+   "desc": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
+   "date": "2026-12-02T23:24+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -796,40 +1121,94 @@
    ]
   },
   {
-   "id": "1a35062832",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "How football became a geopolitical battleground",
-   "url": "https://geographical.co.uk/opinion/how-football-became-a-geopolitical-battleground",
-   "desc": "Football offers wealthy states prestige, influence and access. The Manchester City scandal shows how quickly an investment in sport can become a test of diplomatic relations",
-   "date": "2026-11-30T09:00+00:00",
-   "th": [
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "816a7bdcf1",
-   "src": "BBC Science & Environment",
+   "id": "513830284e",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Shoppers and staff rescued from flooded retail park",
-   "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
-   "date": "2026-12-01T12:08+00:00",
+   "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+   "desc": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traff…",
+   "date": "2026-12-03T01:31+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "82d4abd4c5",
+   "id": "4c26ae0d02",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "UN has scored nations based on environmental stewardship – here’s why the UK ranked 20th",
+   "url": "https://theconversation.com/un-has-scored-nations-based-on-environmental-stewardship-heres-why-the-uk-ranked-20th-297571",
+   "desc": "Countries at similar levels of human and economic development can differ widely in how they relate to nature.",
+   "date": "2026-12-01T14:22+00:00",
+   "th": []
+  },
+  {
+   "id": "63770ee44d",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
+   "desc": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives with her ex-husband.",
+   "date": "2026-11-22T12:00+00:00",
+   "th": []
+  },
+  {
+   "id": "09ace0072f",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "An historic moment of justice for Rohingya – and the people who helped make it happen",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/25/a-historic-moment-of-justice-for-rohingya-and-the-people-who-helped-make-it-happen",
+   "desc": "In this week’s newsletter: a groundbreaking ruling on genocide; the return of measles; and how new drone superpowers are raining death from above As he walked out of the courtroom in the international court of justice last week, a Rohingya civil society leader called out to me…",
+   "date": "2026-12-01T12:08+00:00",
+   "th": [
+    "Topic 4B Diverse places",
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "ff1251b8d6",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Extreme Weather Phenomena",
+   "url": "https://geographical.co.uk/quizzes/quiz-extreme-weather-phenomena",
+   "desc": "From extraordinary atmospheric phenomena to nature’s most powerful storms, discover how much you know about the forces behind extreme weather in our latest geography quiz.",
+   "date": "2026-12-02T08:00+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "f18b690d71",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
+   "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+   "desc": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by&#8230;",
+   "date": "2026-11-27T19:00+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "ab6a375bb9",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "Alpenglow Bathes Himalayas in Gold",
+   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "desc": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+   "date": "2026-11-30T05:01+00:00",
+   "th": []
+  },
+  {
+   "id": "88623e2e3a",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "US House advances Trump-backed energy permitting bill",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-   "desc": "Lawmakers vote 213-210 to open debate on Baaja, meaning vote on bill’s passage could come later on Tuesday US politics live – latest updates What to know about the US permitting bill, from datacenters to Trump’s arch The Republican-controlled ⁠House of Representatives ⁠on Tues…",
-   "date": "2026-12-01T20:09+00:00",
+   "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
+   "desc": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured spl…",
+   "date": "2026-12-02T19:18+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
@@ -846,99 +1225,6 @@
    ]
   },
   {
-   "id": "ccb62f8391",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-   "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-   "desc": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;",
-   "date": "2026-11-30T16:53+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "09ace0072f",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "An historic moment of justice for Rohingya – and the people who helped make it happen",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/25/a-historic-moment-of-justice-for-rohingya-and-the-people-who-helped-make-it-happen",
-   "desc": "In this week’s newsletter: a groundbreaking ruling on genocide; the return of measles; and how new drone superpowers are raining death from above As he walked out of the courtroom in the international court of justice last week, a Rohingya civil society leader called out to me…",
-   "date": "2026-12-01T12:08+00:00",
-   "th": [
-    "Topic 4B Diverse places",
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "ab6a375bb9",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Alpenglow Bathes Himalayas in Gold",
-   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-   "desc": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-   "date": "2026-11-30T05:01+00:00",
-   "th": []
-  },
-  {
-   "id": "52a40b3013",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "How the UK’s net migration figure hit its target after years of government promises",
-   "url": "https://geographical.co.uk/opinion/how-the-uks-net-migration-figure-hit-its-target-after-years-of-government-promises",
-   "desc": "The changing geography of migration to and from the UK In January 2010, ahead of the general election, then-prime minister David Cameron pledged to bring net migration down to the ‘tens of thousands’ a year. Neither Cameron nor his successor, Theresa May, managed it. Net migra…",
-   "date": "2026-11-30T09:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "9bb08a4a46",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-   "desc": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-   "date": "2026-12-01T11:19+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "35ec65f845",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Climate protesters block Hakeem Jeffries’ office over fossil fuel bill: ‘No New Data Centers’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
-   "desc": "Bill would roll back environmental protections and make greenlighting datacenters easier, protesters say Dozens of protesters blockaded the office of the House minority leader, Hakeem Jeffries , in Brooklyn on Monday in an effort to kill a bill they say would worsen the climat…",
-   "date": "2026-12-01T18:36+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "cc108ba1d3",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Artificial lights cause extensive genetic changes in bats – new research",
-   "url": "https://theconversation.com/artificial-lights-cause-extensive-genetic-changes-in-bats-new-research-297186",
-   "desc": "Artificial light induces a stress response and affects the genetic makeup and population structure of bats.",
-   "date": "2026-11-30T11:52+00:00",
-   "th": []
-  },
-  {
-   "id": "f18b690d71",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-   "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-   "desc": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by&#8230;",
-   "date": "2026-11-27T19:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "ca50cd961a",
    "src": "Guardian Global Development",
    "level": "way in",
@@ -951,63 +1237,13 @@
    ]
   },
   {
-   "id": "0ec96d1f0c",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Shivelyuch Socked In",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-   "desc": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-   "date": "2026-11-27T05:01+00:00",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ]
-  },
-  {
-   "id": "c2038fc3a6",
+   "id": "b6285b4c57",
    "src": "Geographical",
    "level": "magazine",
-   "title": "China plans new ‘blue ice’ runway in Antarctica",
-   "url": "https://geographical.co.uk/news/china-plans-new-blue-ice-runway-in-antarctica",
-   "desc": "Runway will cater for up to eight flights per year, carrying 30 passengers and 15 tonnes of cargo, environmental evaluation says China has plans to build a new airport runway within the Australian Antarctic Territory (AAT) in East Antarctica, a brief obtained by ABC has reveal…",
-   "date": "2026-11-30T09:00+00:00",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "292db32b08",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Chalk streams set to be restored as part of project",
-   "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
-   "desc": "More than £150,000 is being spent by a city council.",
-   "date": "2026-12-01T06:22+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "b96a67ac7e",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
-   "desc": "Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher The climate crisis has made the current El Niño six times more likely to have occurred and significantly more intense t…",
-   "date": "2026-12-01T13:01+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "2ef283387f",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
-   "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-   "desc": "Satellites burning up in the atmosphere could soon release more material than meteorites, threatening the ozone layer.",
-   "date": "2026-11-28T10:44+00:00",
+   "title": "The free technology platform transforming conservation worldwide",
+   "url": "https://geographical.co.uk/features/how-one-free-technology-platform-has-transformed-conservation-in-a-decade",
+   "desc": "Joanna Eede explores how EarthRanger connects wildlife data and conservation teams across 90 countries.",
+   "date": "2026-12-01T09:00+00:00",
    "th": []
   },
   {
@@ -1023,6 +1259,19 @@
    ]
   },
   {
+   "id": "d08ba6996d",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
+   "desc": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers The US Environmental Protection Agency (EPA) is planning to hold its long-promised paraquat “roundtable” this week, in a move the agency says is aimed at exploring healt…",
+   "date": "2026-12-02T18:31+00:00",
+   "th": [
+    "Topic 4A Regenerating places",
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
    "id": "b4025cc064",
    "src": "Guardian Global Development",
    "level": "way in",
@@ -1030,41 +1279,6 @@
    "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
    "desc": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem Israel’s demolition of schools, killing of teachers and students, and continued imposition of conditio…",
    "date": "2026-12-01T09:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
-   "id": "cfea6ef40c",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Seeking Refuge on Resolution Island",
-   "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-   "desc": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-   "date": "2026-11-26T05:01+00:00",
-   "th": []
-  },
-  {
-   "id": "b43ef54c84",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Thailand urges Myanmar to tackle unregulated mining as cross-border river turns toxic",
-   "url": "https://geographical.co.uk/news/thailand-urges-myanmar-to-tackle-unregulated-mining-as-cross-border-river-turns-toxic",
-   "desc": "Tests in northern and northeastern Thailand found dangerous quantities of arsenic and lead in certain shellfish and river species Unregulated mining in Myanmar, driven partly by China’s rare earth industry, is polluting a cross-border river with Thailand, with tests finding da…",
-   "date": "2026-11-30T09:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "e9b88c9644",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Assault on women’s rights has reached ‘fever pitch’, leaders warn",
-   "url": "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn",
-   "desc": "Exclusive: Prominent human rights experts surveyed by the Guardian warn of the ‘weaponising of morality’ amid rise in well-funded networks reversing progress on the rights of women and minority groups Attacks on women’s rights around the world, as well as those of gay and marg…",
-   "date": "2026-11-30T07:00+00:00",
    "th": [
     "Topic 8A Health, human rights and intervention"
    ]
