@@ -1,5 +1,5 @@
 {
- "made": "2026-12-02T03:42+00:00",
+ "made": "2026-12-03T08:23+00:00",
  "themes": [
   "1.1 Processors and hardware",
   "1.2 Software and development",
@@ -30,7 +30,7 @@
    "level": "magazine",
    "line": "the UK's National Cyber Security Centre: warnings and advice",
    "ok": true,
-   "n": 1
+   "n": 2
   },
   {
    "src": "The Conversation",
@@ -44,7 +44,7 @@
    "level": "magazine",
    "line": "Quanta Magazine, computer science: theory, algorithms, AI research",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "src": "Raspberry Pi Foundation",
@@ -84,16 +84,70 @@
  ],
  "stories": [
   {
-   "id": "fa5ac07bc3",
+   "id": "e79e1d658c",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "Could hackers take control of your car?",
-   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-   "date": "2026-12-02T00:49+00:00",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "desc": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+   "date": "2026-12-03T08:15+00:00",
    "th": [
-    "1.3 Security and encryption"
+    "1.3 Security and encryption",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "ffa5e4810f",
+   "src": "The Conversation",
+   "level": "way in",
+   "kind": "story",
+   "title": "DWP hack: data may not have been stolen, but the damage was done in other ways",
+   "url": "https://theconversation.com/dwp-hack-data-may-not-have-been-stolen-but-the-damage-was-done-in-other-ways-298032",
+   "desc": "No personal data appears to have been taken in the attack, but the real cost still falls on ordinary people.",
+   "date": "2026-12-02T14:57+00:00",
+   "th": [
+    "1.3 Security and encryption",
+    "1.3 Databases and data"
+   ]
+  },
+  {
+   "id": "1f9d98a39a",
+   "src": "Quanta",
+   "level": "magazine",
+   "kind": "story",
+   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "desc": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+   "date": "2026-12-02T14:55+00:00",
+   "th": [
+    "1.4 / 2.3 Algorithms"
+   ]
+  },
+  {
+   "id": "3b4576a656",
+   "src": "ScienceDaily",
+   "level": "research",
+   "kind": "story",
+   "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+   "desc": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+   "date": "2026-12-02T12:25+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "c6f89aa6a7",
+   "src": "NCSC",
+   "level": "magazine",
+   "kind": "story",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "desc": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+   "date": "2026-12-02T12:00+00:00",
+   "th": [
+    "1.4 / 2.3 Algorithms"
    ]
   },
   {
@@ -129,7 +183,7 @@
    "src": "Computerphile",
    "level": "way in",
    "kind": "video",
-   "title": "Is Bank Encryption Broken? - Computerphile",
+   "title": "Bank Encryption is Not Broken! - Computerphile",
    "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
    "desc": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Response …",
    "date": "2026-12-01T16:37+00:00",
@@ -151,29 +205,30 @@
    ]
   },
   {
-   "id": "c3d298e2f1",
-   "src": "ScienceDaily",
-   "level": "research",
+   "id": "e381315dcc",
+   "src": "Raspberry Pi Foundation",
+   "level": "way in",
    "kind": "story",
-   "title": "A tiny electronic device that learns like the brain could transform AI",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-   "desc": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component …",
-   "date": "2026-12-01T12:25+00:00",
+   "title": "Coolest Projects Spain 2026: Young creators shine in Gavà",
+   "url": "https://www.raspberrypi.org/blog/coolest-projects-spain-2026-young-creators-shine-in-gava/",
+   "desc": "On Saturday 24 October, young tech creators gathered at Espai Jove La Casa Gran in Gavà for Coolest Projects Spain, a lively celebration of young people and their digital projects. Organised by DEQ4Future, the event welcomed 29 creators who shared projects ranging from games t…",
+   "date": "2026-11-26T11:03+00:00",
    "th": [
-    "1.5 AI and automation"
+    "1.1 Processors and hardware",
+    "1.2 Software and development"
    ]
   },
   {
-   "id": "8335e08d48",
-   "src": "NCSC",
-   "level": "magazine",
+   "id": "ad1c1e1c2f",
+   "src": "BBC Technology",
+   "level": "way in",
    "kind": "story",
-   "title": "NCSC statement on recent post-quantum cryptography research",
-   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-   "desc": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-   "date": "2026-12-01T12:00+00:00",
+   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "desc": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+   "date": "2026-12-03T05:14+00:00",
    "th": [
-    "1.4 / 2.3 Algorithms"
+    "1.1 Processors and hardware"
    ]
   },
   {
@@ -191,31 +246,27 @@
    ]
   },
   {
-   "id": "e381315dcc",
-   "src": "Raspberry Pi Foundation",
-   "level": "way in",
+   "id": "5eb5fa27a8",
+   "src": "ScienceDaily",
+   "level": "research",
    "kind": "story",
-   "title": "Coolest Projects Spain 2026: Young creators shine in Gavà",
-   "url": "https://www.raspberrypi.org/blog/coolest-projects-spain-2026-young-creators-shine-in-gava/",
-   "desc": "On Saturday 24 October, young tech creators gathered at Espai Jove La Casa Gran in Gavà for Coolest Projects Spain, a lively celebration of young people and their digital projects. Organised by DEQ4Future, the event welcomed 29 creators who shared projects ranging from games t…",
-   "date": "2026-11-26T11:03+00:00",
-   "th": [
-    "1.1 Processors and hardware",
-    "1.2 Software and development"
-   ]
+   "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "desc": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that w…",
+   "date": "2026-12-02T11:57+00:00",
+   "th": []
   },
   {
-   "id": "2ba25500e1",
-   "src": "BBC Technology",
-   "level": "way in",
+   "id": "8335e08d48",
+   "src": "NCSC",
+   "level": "magazine",
    "kind": "story",
-   "title": "Tech Life",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-   "desc": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-   "date": "2026-12-01T20:30+00:00",
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "desc": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+   "date": "2026-12-01T12:00+00:00",
    "th": [
-    "1.1 Processors and hardware",
-    "1.5 AI and automation"
+    "1.4 / 2.3 Algorithms"
    ]
   },
   {
@@ -259,30 +310,6 @@
    ]
   },
   {
-   "id": "bf105b925c",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-   "desc": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the co…",
-   "date": "2026-12-01T00:06+00:00",
-   "th": [
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "98e8aacfba",
-   "src": "The Conversation",
-   "level": "way in",
-   "kind": "story",
-   "title": "Grand Theft Auto 6: how gaming technology is helping everyone from scientists to filmmakers",
-   "url": "https://theconversation.com/grand-theft-auto-6-how-gaming-technology-is-helping-everyone-from-scientists-to-filmmakers-297089",
-   "desc": "Game technology is becoming a serious tool for exploration, learning and problem-solving.",
-   "date": "2026-11-25T14:31+00:00",
-   "th": []
-  },
-  {
    "id": "18112f2c9a",
    "src": "Raspberry Pi Foundation",
    "level": "way in",
@@ -297,17 +324,40 @@
    ]
   },
   {
-   "id": "e40c4e5ec2",
+   "id": "211fb53ce0",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "Canada warns some public websites may go offline after AI cyber threats",
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-   "desc": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-   "date": "2026-12-01T19:35+00:00",
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "desc": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "date": "2026-12-03T00:52+00:00",
    "th": [
-    "1.3 Networks and the web",
     "1.3 Security and encryption",
+    "1.5 Law and ethics"
+   ]
+  },
+  {
+   "id": "98e8aacfba",
+   "src": "The Conversation",
+   "level": "way in",
+   "kind": "story",
+   "title": "Grand Theft Auto 6: how gaming technology is helping everyone from scientists to filmmakers",
+   "url": "https://theconversation.com/grand-theft-auto-6-how-gaming-technology-is-helping-everyone-from-scientists-to-filmmakers-297089",
+   "desc": "Game technology is becoming a serious tool for exploration, learning and problem-solving.",
+   "date": "2026-11-25T14:31+00:00",
+   "th": []
+  },
+  {
+   "id": "c3d298e2f1",
+   "src": "ScienceDaily",
+   "level": "research",
+   "kind": "story",
+   "title": "A tiny electronic device that learns like the brain could transform AI",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "desc": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component …",
+   "date": "2026-12-01T12:25+00:00",
+   "th": [
     "1.5 AI and automation"
    ]
   },
@@ -353,17 +403,16 @@
    ]
   },
   {
-   "id": "ea8acbe657",
-   "src": "ScienceDaily",
-   "level": "research",
+   "id": "80810c7686",
+   "src": "BBC Technology",
+   "level": "way in",
    "kind": "story",
-   "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-   "desc": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic per…",
-   "date": "2026-11-27T03:56+00:00",
+   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "desc": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "date": "2026-12-03T00:31+00:00",
    "th": [
-    "1.3 Security and encryption",
-    "1.5 Law and ethics"
+    "1.1 Processors and hardware"
    ]
   },
   {
@@ -378,16 +427,15 @@
    "th": []
   },
   {
-   "id": "0cc2de195d",
-   "src": "BBC Technology",
-   "level": "way in",
+   "id": "bf105b925c",
+   "src": "ScienceDaily",
+   "level": "research",
    "kind": "story",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "date": "2026-12-01T08:40+00:00",
+   "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "desc": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the co…",
+   "date": "2026-12-01T00:06+00:00",
    "th": [
-    "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   },
@@ -419,71 +467,44 @@
    ]
   },
   {
-   "id": "8da7f467bc",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-   "desc": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, an…",
-   "date": "2026-11-27T03:22+00:00",
-   "th": [
-    "1.1 Processors and hardware"
-   ]
-  },
-  {
-   "id": "a628a936e9",
-   "src": "The Conversation",
-   "level": "way in",
-   "kind": "story",
-   "title": "AI has solved a host of big maths problems – here’s why this threatens the whole field of mathematics",
-   "url": "https://theconversation.com/ai-has-solved-a-host-of-big-maths-problems-heres-why-this-threatens-the-whole-field-of-mathematics-293982",
-   "desc": "The field of mathematics is being disrupted by solutions to longstanding problems produced by AI models.",
-   "date": "2026-11-23T12:27+00:00",
-   "th": [
-    "1.3 Security and encryption",
-    "1.4 / 2.3 Algorithms",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "ab39475600",
+   "id": "e40c4e5ec2",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "DWP cyber attack likely carried out using AI, says Burnham",
-   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-   "desc": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-   "date": "2026-11-30T18:23+00:00",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "desc": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+   "date": "2026-12-02T17:43+00:00",
    "th": [
+    "1.3 Networks and the web",
     "1.3 Security and encryption",
     "1.5 AI and automation"
    ]
   },
   {
-   "id": "12e93693f2",
+   "id": "d748a819b2",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "date": "2026-11-28T16:01+00:00",
+   "title": "Universal Credit back online six days after cyber attack hit DWP",
+   "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "desc": "Millions of people lost access to online services following the cyber attack.",
+   "date": "2026-12-02T13:10+00:00",
    "th": [
     "1.3 Security and encryption"
    ]
   },
   {
-   "id": "ecd790245e",
+   "id": "95343be73f",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-   "desc": "With an official PC version potentially still months away, fans are getting impatient.",
-   "date": "2026-11-28T01:30+00:00",
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "desc": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+   "date": "2026-12-02T07:15+00:00",
    "th": [
-    "1.3 Security and encryption",
+    "1.4 / 2.3 Algorithms",
     "1.5 AI and automation"
    ]
   }
