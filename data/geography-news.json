@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T15:07+00:00",
+ "made": "2026-12-05T15:48+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 16
+   "n": 17
   },
   {
    "src": "NASA EONET",
@@ -36,7 +36,7 @@
    "level": "data",
    "line": "NASA Earth Observatory Natural Event Tracker",
    "ok": true,
-   "n": 12
+   "n": 10
   },
   {
    "src": "GDACS",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 14
+   "n": 13
   },
   {
    "src": "Carbon Brief",
@@ -116,10 +116,96 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 2
+   "n": 3
   }
  ],
  "events": [
+  {
+   "id": "gd463666246d",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Iraq",
+   "place": "Iraq",
+   "lat": 35.47,
+   "lon": 44.4,
+   "date": "2026-12-05T08:25+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314",
+   "desc": "On 02/12/2026, a flood started in Iraq, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -4.99,
+   "lon": 85.95,
+   "date": "2026-12-05T06:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 05/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus6000ufvn",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 6.1 earthquake",
+   "place": "southern East Pacific Rise",
+   "lat": -56.09,
+   "lon": -124.37,
+   "date": "2026-12-05T05:49+00:00",
+   "mag": 6.1,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "southern east pacific rise"
+  },
+  {
+   "id": "gddcd6517639",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Xavier",
+   "place": "Solomon Islands",
+   "lat": -11.0,
+   "lon": 169.0,
+   "date": "2026-12-05T00:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
+   "desc": "From 03/12/2026 to 05/12/2026, a Tropical Storm (maximum wind speed of 83 km/h) XAVIER-26 was active in SEPacific. The cyclone affects these countries: Solomon Islands (vulnerability High). Estimated population affected by category 1 (120 k…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus6000ufsm",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 6.4 earthquake",
+   "place": "Fiji region",
+   "lat": -21.83,
+   "lon": -179.64,
+   "date": "2026-12-04T22:15+00:00",
+   "mag": 6.4,
+   "depth": 571,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "fiji"
+  },
   {
    "id": "qus6000uflx",
    "kind": "quake",
@@ -151,38 +237,6 @@
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313",
    "desc": "On 30/11/2026, a flood started in Mexico, lasting until 02/12/2026 (last update). The flood caused 2 deaths and 256 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -5.43,
-   "lon": 87.26,
-   "date": "2026-12-04T08:05+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 04/12/2026, a Tropical Cyclone (maximum wind speed of 232 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gddcd6517639",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Xavier",
-   "place": "Solomon Islands",
-   "lat": -10.7,
-   "lon": 174.0,
-   "date": "2026-12-03T15:06+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
-   "desc": "From 03/12/2026 to 04/12/2026, a Tropical Storm (maximum wind speed of 83 km/h) XAVIER-26 was active in SEPacific. The cyclone affects these countries: Solomon Islands (vulnerability High). Estimated population affected by category 1 (120 k…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -309,7 +363,7 @@
    "date": "2026-12-02T08:19+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 1 displaced .",
+   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 4 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -404,22 +458,6 @@
    "region": "northern mid-atlantic ridge"
   },
   {
-   "id": "gd077ac4f01c",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Vietnam",
-   "place": "Vietnam",
-   "lat": 14.02,
-   "lon": 108.64,
-   "date": "2026-11-30T06:58+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306",
-   "desc": "On 27/11/2026, a flood started in Vietnam, lasting until 30/11/2026 (last update). The flood caused 0 deaths and 935 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus6000ueee",
    "kind": "quake",
    "src": "USGS",
@@ -487,48 +525,10 @@
    "date": "2026-11-29T09:07+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 1 displaced .",
+   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 1 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
-  },
-  {
-   "id": "qus6000uea9",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "central Mid-Atlantic Ridge",
-   "lat": 8.24,
-   "lon": -39.52,
-   "date": "2026-11-29T07:34+00:00",
-   "mag": 5.3,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "central mid-atlantic ridge"
-  },
-  {
-   "id": "qus6000ueh1",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "Prince Edward Islands region",
-   "lat": -44.93,
-   "lon": 34.97,
-   "date": "2026-11-29T06:51+00:00",
-   "mag": 5.3,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueh1",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "prince edward islands"
   },
   {
    "id": "qus6000ue8i",
@@ -701,22 +701,6 @@
    ]
   },
   {
-   "id": "gd6894a155e8",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Colombia",
-   "place": "Colombia",
-   "lat": 5.63,
-   "lon": -72.83,
-   "date": "2026-11-23T07:13+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104294",
-   "desc": "On 18/11/2026, a flood started in Colombia, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus6000ucvm",
    "kind": "quake",
    "src": "USGS",
@@ -756,12 +740,12 @@
    "src": "GDACS",
    "title": "Flooding in Türkiye",
    "place": "Türkiye",
-   "lat": 41.39,
-   "lon": 28.45,
+   "lat": 36.21,
+   "lon": 35.95,
    "date": "2026-11-21T12:32+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
-   "desc": "On 16/11/2026, a flood started in Türkiye, lasting until 22/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 16/11/2026, a flood started in Türkiye, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -849,7 +833,7 @@
    "date": "2026-11-20T09:07+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-   "desc": "On 17/11/2026, a flood started in United States, lasting until 28/11/2026 (last update). The flood caused 0 deaths and 6 displaced .",
+   "desc": "On 17/11/2026, a flood started in United States, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 56 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -889,36 +873,6 @@
    "region": "indonesia"
   },
   {
-   "id": "eob5d8e858aa",
-   "kind": "wildfire",
-   "src": "NASA EONET · IRWIN",
-   "title": "Wildfire Range 47, Forrest, Mississippi",
-   "place": "",
-   "lat": 31.1,
-   "lon": -89.16,
-   "date": "2026-11-13T15:18+00:00",
-   "first": "2026-11-13T15:18+00:00",
-   "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000723",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eoc3e17a01b0",
-   "kind": "wildfire",
-   "src": "NASA EONET · IRWIN",
-   "title": "Wildfire 201W, Perry, Mississippi",
-   "place": "",
-   "lat": 31.12,
-   "lon": -89.08,
-   "date": "2026-11-13T13:31+00:00",
-   "first": "2026-11-13T13:31+00:00",
-   "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000720",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "qus7000tx16",
    "kind": "quake",
    "src": "USGS",
@@ -956,37 +910,64 @@
  ],
  "stories": [
   {
-   "id": "4db57cad1e",
-   "src": "BBC Science & Environment",
+   "id": "c3348c17da",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-   "desc": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
-   "date": "2026-12-04T14:52+00:00",
+   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+   "desc": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, mi…",
+   "date": "2026-12-05T12:52+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 2B Coastal landscapes and change",
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
    ]
   },
   {
-   "id": "b6e7cd964a",
+   "id": "195f057803",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "desc": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+   "date": "2026-12-05T10:09+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "ea07bb1f83",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+   "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+   "desc": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr&#8230;",
+   "date": "2026-12-04T15:13+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "3a01224aa9",
    "src": "The Conversation",
    "level": "research",
-   "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
-   "url": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
-   "desc": "Hidden among the needles and branches of a Christmas tree, can be a miniature ecosystem of insects, spiders and other tiny creatures.",
-   "date": "2026-12-04T13:18+00:00",
+   "title": "Four shark myths Hollywood keeps swimming back to",
+   "url": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
+   "desc": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real sharks.",
+   "date": "2026-12-04T14:45+00:00",
    "th": []
   },
   {
-   "id": "948cca4be5",
-   "src": "Guardian Environment",
+   "id": "9ad7046833",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-   "desc": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission …",
-   "date": "2026-12-04T12:30+00:00",
+   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+   "desc": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Gen…",
+   "date": "2026-12-04T12:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -1024,15 +1005,27 @@
    ]
   },
   {
-   "id": "bc47b9daa5",
-   "src": "UN News (migration)",
+   "id": "f78a912520",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "desc": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
-   "date": "2026-12-02T12:00+00:00",
+   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+   "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+   "desc": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty Firefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they are not equipped to cope with worsening climate-driven del…",
+   "date": "2026-12-05T10:00+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "4db57cad1e",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "desc": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+   "date": "2026-12-04T14:52+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -1049,37 +1042,25 @@
    ]
   },
   {
-   "id": "6637dd77fa",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Dolphin sightings off west coast of Scotland reach record levels",
-   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-   "desc": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-   "date": "2026-12-04T11:56+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change"
-   ]
-  },
-  {
-   "id": "1de6db61c1",
+   "id": "b6e7cd964a",
    "src": "The Conversation",
    "level": "research",
-   "title": "Nuisance Bear: a polar bear film that is really about people",
-   "url": "https://theconversation.com/nuisance-bear-a-polar-bear-film-that-is-really-about-people-298211",
-   "desc": "By foregrounding the voices of the Inuit, Nuisance Bear provides a thoughtful and affecting portrait of the changing nature of human and polar bear relationships.",
-   "date": "2026-12-04T11:06+00:00",
+   "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
+   "url": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
+   "desc": "Hidden among the needles and branches of a Christmas tree, can be a miniature ecosystem of insects, spiders and other tiny creatures.",
+   "date": "2026-12-04T13:18+00:00",
    "th": []
   },
   {
-   "id": "075fb19290",
-   "src": "Guardian Environment",
+   "id": "bc47b9daa5",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Future of large hydroelectric power project in Scottish Highlands in doubt",
-   "url": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
-   "desc": "Ofgem approves Coire Glas plan for state support – but SSE disappointed by details and will ‘carefully consider’ next steps The future of a £3bn plan to build one of Great Britain’s first hydroelectric power projects in 40 years is in doubt after its developer took aim at the …",
-   "date": "2026-12-04T11:21+00:00",
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+   "desc": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+   "date": "2026-12-02T12:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -1115,15 +1096,27 @@
    "th": []
   },
   {
-   "id": "614b564ebd",
-   "src": "UN News (migration)",
+   "id": "b929f0733e",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-   "desc": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
-   "date": "2026-12-01T12:00+00:00",
+   "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+   "desc": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authori…",
+   "date": "2026-12-04T17:33+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "6637dd77fa",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Dolphin sightings off west coast of Scotland reach record levels",
+   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+   "desc": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+   "date": "2026-12-04T11:56+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
@@ -1139,39 +1132,25 @@
    ]
   },
   {
-   "id": "a1451f7f60",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "'I can't go home', Nepal flood survivor recalls",
-   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-   "date": "2026-12-04T11:37+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "7cb3169b1e",
+   "id": "1de6db61c1",
    "src": "The Conversation",
    "level": "research",
-   "title": "As heavy rain floods UK towns, preparation involves more than just warning systems",
-   "url": "https://theconversation.com/as-heavy-rain-floods-uk-towns-preparation-involves-more-than-just-warning-systems-295711",
-   "desc": "The consequences of flooding extend beyond the immediate emergency and can influence vulnerability to subsequent disasters.",
-   "date": "2026-12-03T10:32+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
+   "title": "Nuisance Bear: a polar bear film that is really about people",
+   "url": "https://theconversation.com/nuisance-bear-a-polar-bear-film-that-is-really-about-people-298211",
+   "desc": "By foregrounding the voices of the Inuit, Nuisance Bear provides a thoughtful and affecting portrait of the changing nature of human and polar bear relationships.",
+   "date": "2026-12-04T11:06+00:00",
+   "th": []
   },
   {
-   "id": "8ef246ce88",
-   "src": "Guardian Environment",
+   "id": "614b564ebd",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Record rainfall in California triggers widespread flooding and mudslides",
-   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-   "desc": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system Parts of California experienced significant flooding as a result of a powerful low-pressure system on Tuesday. The rapidly deepening system brought unusually high amount…",
-   "date": "2026-12-04T09:32+00:00",
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "desc": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
+   "date": "2026-12-01T12:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -1207,6 +1186,30 @@
    "th": []
   },
   {
+   "id": "948cca4be5",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+   "desc": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission …",
+   "date": "2026-12-04T12:30+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "a1451f7f60",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+   "date": "2026-12-04T11:37+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "f18b690d71",
    "src": "Carbon Brief",
    "level": "magazine",
@@ -1219,39 +1222,15 @@
    ]
   },
   {
-   "id": "c0205ff226",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "National Trust buys block of land on Jurassic Coast",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-   "desc": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-   "date": "2026-12-04T09:58+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change"
-   ]
-  },
-  {
-   "id": "a77f3ccec3",
+   "id": "7cb3169b1e",
    "src": "The Conversation",
    "level": "research",
-   "title": "Humans are driving Earth’s second-fastest mass extinction – but could become its greatest ever force for biodiversity recovery",
-   "url": "https://theconversation.com/humans-are-driving-earths-second-fastest-mass-extinction-but-could-become-its-greatest-ever-force-for-biodiversity-recovery-298158",
-   "desc": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could do much more.",
-   "date": "2026-12-02T15:23+00:00",
+   "title": "As heavy rain floods UK towns, preparation involves more than just warning systems",
+   "url": "https://theconversation.com/as-heavy-rain-floods-uk-towns-preparation-involves-more-than-just-warning-systems-295711",
+   "desc": "The consequences of flooding extend beyond the immediate emergency and can influence vulnerability to subsequent disasters.",
+   "date": "2026-12-03T10:32+00:00",
    "th": [
-    "Topic 4B Diverse places"
-   ]
-  },
-  {
-   "id": "4cd0515ec9",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
-   "desc": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its end For small, anxious countries with limited natural resources, it can be hard to accept that the time has come to stop exploiting one of them. Without…",
-   "date": "2026-12-04T06:00+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -1293,25 +1272,13 @@
    ]
   },
   {
-   "id": "c6f6a29982",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
-   "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-   "desc": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its&#8230;",
-   "date": "2026-11-25T16:09+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "a29e51161d",
+   "id": "4cd0515ec9",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "desc": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastruct…",
-   "date": "2026-12-04T05:24+00:00",
+   "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+   "desc": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its end For small, anxious countries with limited natural resources, it can be hard to accept that the time has come to stop exploiting one of them. Without…",
+   "date": "2026-12-04T06:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
