@@ -1,5 +1,5 @@
 {
- "made": "2026-12-05T15:48+00:00",
+ "made": "2026-12-06T15:50+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 59
+   "n": 48
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 17
+   "n": 19
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 13
+   "n": 10
   },
   {
    "src": "Carbon Brief",
@@ -121,6 +121,60 @@
  ],
  "events": [
   {
+   "id": "qus6000ug3j",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.6 earthquake",
+   "place": "D'Entrecasteaux Islands region",
+   "lat": -9.89,
+   "lon": 154.18,
+   "date": "2026-12-06T12:21+00:00",
+   "mag": 5.6,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "d'entrecasteaux islands"
+  },
+  {
+   "id": "qus6000ug1q",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.6 earthquake",
+   "place": "108 km NNE of Bangkalan, Indonesia",
+   "lat": -6.13,
+   "lon": 113.08,
+   "date": "2026-12-06T06:03+00:00",
+   "mag": 5.6,
+   "depth": 589,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -4.88,
+   "lon": 83.8,
+   "date": "2026-12-06T06:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 06/12/2026, a Tropical Cyclone (maximum wind speed of 232 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "gd463666246d",
    "kind": "flood",
    "src": "GDACS",
@@ -132,22 +186,6 @@
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314",
    "desc": "On 02/12/2026, a flood started in Iraq, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -4.99,
-   "lon": 85.95,
-   "date": "2026-12-05T06:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 05/12/2026, a Tropical Cyclone (maximum wind speed of 222 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -239,6 +277,54 @@
    "desc": "On 30/11/2026, a flood started in Mexico, lasting until 02/12/2026 (last update). The flood caused 2 deaths and 256 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "eoc705b83527",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D33A",
+   "place": "",
+   "lat": -64.63,
+   "lon": -54.97,
+   "date": "2026-12-04T00:00+00:00",
+   "first": "2023-09-08T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo08d419a80a",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg B22F",
+   "place": "",
+   "lat": -67.19,
+   "lon": -175.11,
+   "date": "2026-12-04T00:00+00:00",
+   "first": "2024-08-15T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eob4ed6d25a4",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A76C",
+   "place": "",
+   "lat": -58.07,
+   "lon": -22.11,
+   "date": "2026-12-04T00:00+00:00",
+   "first": "2021-05-28T00:00+00:00",
+   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -337,22 +423,6 @@
    "region": "indonesia"
   },
   {
-   "id": "gd396a6cc4f7",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Philippines",
-   "place": "Philippines",
-   "lat": 14.55,
-   "lon": 121.12,
-   "date": "2026-12-02T08:20+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312",
-   "desc": "On 29/11/2026, a flood started in Philippines, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 138 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "gd383bd59ddf",
    "kind": "flood",
    "src": "GDACS",
@@ -363,7 +433,7 @@
    "date": "2026-12-02T08:19+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 4 displaced .",
+   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 45 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -402,22 +472,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "vanuatu"
-  },
-  {
-   "id": "gd6d18c1d81f",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Lebanon",
-   "place": "Lebanon",
-   "lat": 34.45,
-   "lon": 35.87,
-   "date": "2026-12-01T08:44+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308",
-   "desc": "On 29/11/2026, a flood started in Lebanon, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus6000uei4",
@@ -531,44 +585,6 @@
    ]
   },
   {
-   "id": "qus6000ue8i",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "170 km NW of Tobelo, Indonesia",
-   "lat": 2.73,
-   "lon": 126.85,
-   "date": "2026-11-29T01:30+00:00",
-   "mag": 5.4,
-   "depth": 35,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus6000ue4w",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.5 earthquake",
-   "place": "189 km N of Hicks Bay, New Zealand",
-   "lat": -35.89,
-   "lon": 178.38,
-   "date": "2026-11-28T17:10+00:00",
-   "mag": 5.5,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "new zealand"
-  },
-  {
    "id": "qus6000ue3p",
    "kind": "quake",
    "src": "USGS",
@@ -586,54 +602,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "russia"
-  },
-  {
-   "id": "eob4ed6d25a4",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A76C",
-   "place": "",
-   "lat": -58.69,
-   "lon": -23.21,
-   "date": "2026-11-26T00:00+00:00",
-   "first": "2021-05-28T00:00+00:00",
-   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo080f12e18e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D32",
-   "place": "",
-   "lat": -57.8,
-   "lon": -40.36,
-   "date": "2026-11-26T00:00+00:00",
-   "first": "2022-10-21T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo136ec6fe5e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A81",
-   "place": "",
-   "lat": -53.85,
-   "lon": -35.52,
-   "date": "2026-11-26T00:00+00:00",
-   "first": "2023-01-27T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
   },
   {
    "id": "eo5df6bf7c7a",
@@ -685,22 +653,6 @@
    ]
   },
   {
-   "id": "gd5fcac6e6d1",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Thailand",
-   "place": "Thailand",
-   "lat": 8.53,
-   "lon": 98.86,
-   "date": "2026-11-23T13:55+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-   "desc": "On 22/11/2026, a flood started in Thailand, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus6000ucvm",
    "kind": "quake",
    "src": "USGS",
@@ -745,7 +697,7 @@
    "date": "2026-11-21T12:32+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292",
-   "desc": "On 16/11/2026, a flood started in Türkiye, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 16/11/2026, a flood started in Türkiye, lasting until 05/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -828,12 +780,12 @@
    "src": "GDACS",
    "title": "Flooding in United States",
    "place": "United States",
-   "lat": 33.83,
-   "lon": -111.95,
+   "lat": 33.75,
+   "lon": -84.39,
    "date": "2026-11-20T09:07+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-   "desc": "On 17/11/2026, a flood started in United States, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 56 displaced .",
+   "desc": "On 17/11/2026, a flood started in United States, lasting until 06/12/2026 (last update). The flood caused 0 deaths and 56 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -910,17 +862,15 @@
  ],
  "stories": [
   {
-   "id": "c3348c17da",
+   "id": "bf683a8fa4",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-   "desc": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, mi…",
-   "date": "2026-12-05T12:52+00:00",
+   "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+   "desc": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back? ‘They’re swimming aga…",
+   "date": "2026-12-06T15:00+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -1005,15 +955,16 @@
    ]
   },
   {
-   "id": "f78a912520",
+   "id": "a6fa6caef2",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-   "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-   "desc": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty Firefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they are not equipped to cope with worsening climate-driven del…",
-   "date": "2026-12-05T10:00+00:00",
+   "title": "Australia lags behind Asian trading partners in electrification, report finds",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+   "desc": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports a…",
+   "date": "2026-12-06T14:01+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 3 Globalisation",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1096,27 +1047,27 @@
    "th": []
   },
   {
-   "id": "b929f0733e",
+   "id": "f9e68141b0",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-   "desc": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authori…",
-   "date": "2026-12-04T17:33+00:00",
+   "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
+   "desc": "Exclusive : Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email , free app or daily news podcast Environmental regulators have…",
+   "date": "2026-12-06T14:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "6637dd77fa",
+   "id": "a1451f7f60",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Dolphin sightings off west coast of Scotland reach record levels",
-   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-   "desc": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-   "date": "2026-12-04T11:56+00:00",
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+   "date": "2026-12-04T11:37+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -1186,27 +1137,27 @@
    "th": []
   },
   {
-   "id": "948cca4be5",
+   "id": "409a8672e0",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-   "desc": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission …",
-   "date": "2026-12-04T12:30+00:00",
+   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "desc": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front …",
+   "date": "2026-12-06T07:27+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
-   "id": "a1451f7f60",
+   "id": "9660604ff9",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "'I can't go home', Nepal flood survivor recalls",
-   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-   "date": "2026-12-04T11:37+00:00",
+   "title": "Dolphin sightings hit record levels off west coast of Scotland",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "desc": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+   "date": "2026-12-04T11:36+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
@@ -1272,13 +1223,25 @@
    ]
   },
   {
-   "id": "4cd0515ec9",
+   "id": "4ab3f02ab5",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
-   "desc": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its end For small, anxious countries with limited natural resources, it can be hard to accept that the time has come to stop exploiting one of them. Without…",
-   "date": "2026-12-04T06:00+00:00",
+   "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+   "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+   "desc": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guard…",
+   "date": "2026-12-05T17:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "0cafc2f06d",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+   "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+   "desc": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+   "date": "2026-12-04T06:28+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
