@@ -1,5 +1,5 @@
 {
- "made": "2026-12-06T15:50+00:00",
+ "made": "2026-12-07T19:57+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 48
+   "n": 36
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 19
+   "n": 21
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 10
+   "n": 9
   },
   {
    "src": "Carbon Brief",
@@ -121,6 +121,41 @@
  ],
  "events": [
   {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -5.52,
+   "lon": 82.87,
+   "date": "2026-12-07T06:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 07/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus6000ug3n",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "249 km ESE of Tadine, New Caledonia",
+   "lat": -22.02,
+   "lon": 170.24,
+   "date": "2026-12-06T12:47+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "new caledonia"
+  },
+  {
    "id": "qus6000ug3j",
    "kind": "quake",
    "src": "USGS",
@@ -157,22 +192,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "indonesia"
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -4.88,
-   "lon": 83.8,
-   "date": "2026-12-06T06:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 06/12/2026, a Tropical Cyclone (maximum wind speed of 232 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "gd463666246d",
@@ -264,20 +283,23 @@
    "region": "solomon islands"
   },
   {
-   "id": "gd22756901c1",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Mexico",
-   "place": "Mexico",
-   "lat": 19.21,
-   "lon": -98.87,
-   "date": "2026-12-04T08:17+00:00",
+   "id": "qus6000ufjc",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "121 km S of Unalaska, Alaska",
+   "lat": 52.78,
+   "lon": -166.63,
+   "date": "2026-12-04T03:23+00:00",
+   "mag": 5.4,
+   "depth": 17,
    "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313",
-   "desc": "On 30/11/2026, a flood started in Mexico, lasting until 02/12/2026 (last update). The flood caused 2 deaths and 256 displaced .",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "alaska"
   },
   {
    "id": "eoc705b83527",
@@ -493,63 +515,6 @@
    "region": "mexico"
   },
   {
-   "id": "qus6000uehk",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "northern Mid-Atlantic Ridge",
-   "lat": 23.8,
-   "lon": -46.35,
-   "date": "2026-11-30T10:33+00:00",
-   "mag": 5.3,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "northern mid-atlantic ridge"
-  },
-  {
-   "id": "qus6000ueee",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.6 earthquake",
-   "place": "287 km ESE of Attu Station, Alaska",
-   "lat": 51.77,
-   "lon": 177.01,
-   "date": "2026-11-30T03:35+00:00",
-   "mag": 5.6,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "alaska"
-  },
-  {
-   "id": "qus6000uee7",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 6.0 earthquake",
-   "place": "287 km ESE of Attu Station, Alaska",
-   "lat": 51.92,
-   "lon": 177.13,
-   "date": "2026-11-30T03:12+00:00",
-   "mag": 6,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "alaska"
-  },
-  {
    "id": "qus6000uee5",
    "kind": "quake",
    "src": "USGS",
@@ -747,7 +712,7 @@
    "title": "Magnitude 6.7 earthquake",
    "place": "7 km ENE of Carhuamayo, Peru",
    "lat": -10.89,
-   "lon": -75.97,
+   "lon": -75.96,
    "date": "2026-11-21T00:09+00:00",
    "mag": 6.7,
    "depth": 125,
@@ -806,6 +771,25 @@
    ]
   },
   {
+   "id": "qus7000tyw8",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "16 km ESE of Comandău, Romania",
+   "lat": 45.69,
+   "lon": 26.45,
+   "date": "2026-11-18T00:48+00:00",
+   "mag": 5.3,
+   "depth": 126,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw8",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "romania"
+  },
+  {
    "id": "qus7000tymu",
    "kind": "quake",
    "src": "USGS",
@@ -862,27 +846,109 @@
  ],
  "stories": [
   {
-   "id": "bf683a8fa4",
+   "id": "5e63ef488f",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-   "desc": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back? ‘They’re swimming aga…",
-   "date": "2026-12-06T15:00+00:00",
+   "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
+   "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
+   "desc": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fa…",
+   "date": "2026-12-07T19:22+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "43b53b60b4",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+   "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+   "desc": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim&#8230;",
+   "date": "2026-12-07T17:30+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "5c491cb489",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Why cleaner technology hasn’t cut emissions per worker in most countries",
+   "url": "https://theconversation.com/why-cleaner-technology-hasnt-cut-emissions-per-worker-in-most-countries-294513",
+   "desc": "Only 15 of 89 countries cut emissions per worker over six decades, as rising production and more polluting industries often outweighed efficiency gains.",
+   "date": "2026-12-07T15:27+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "edec3e9768",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "Death threats, disinformation and denial: the global attack on sex education",
+   "url": "https://www.theguardian.com/global-development/2026/dec/07/anti-sex-education-rights-attack-comprehensive-sexuality-education",
+   "desc": "Sexual health education in schools around the world is under threat, as religious groups and rightwing politicians intensify efforts to shut down programmes It was meant to be a relaxed week for schoolchildren in the Netherlands to learn about relationships, feelings and bodie…",
+   "date": "2026-12-07T11:00+00:00",
+   "th": [
+    "Topic 8A Health, human rights and intervention"
+   ]
+  },
+  {
+   "id": "12970d609b",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Otters returning to Welsh rivers after 50 years",
+   "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+   "desc": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+   "date": "2026-12-07T10:51+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "195f057803",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-   "desc": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-   "date": "2026-12-05T10:09+00:00",
+   "id": "096c6fe976",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "A Greener Anatahan",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "desc": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+   "date": "2026-12-07T05:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity",
+    "Topic 1 Tectonic processes and hazards"
+   ]
+  },
+  {
+   "id": "3ba3953d16",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "When harmony crosses borders",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+   "desc": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+   "date": "2026-12-06T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "881acd2510",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Country Shapes – Europe",
+   "url": "https://geographical.co.uk/quizzes/quiz-country-shapes-europe-7",
+   "desc": "How well do you know the map of Europe? Put your geographical knowledge to the test by identifying European countries from their outlines alone.",
+   "date": "2026-12-04T08:00+00:00",
+   "th": []
+  },
+  {
+   "id": "84c56c831d",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+   "desc": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by anot…",
+   "date": "2026-12-07T19:00+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
@@ -899,36 +965,17 @@
    ]
   },
   {
-   "id": "3a01224aa9",
+   "id": "eb29a94c00",
    "src": "The Conversation",
    "level": "research",
-   "title": "Four shark myths Hollywood keeps swimming back to",
-   "url": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
-   "desc": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real sharks.",
-   "date": "2026-12-04T14:45+00:00",
-   "th": []
-  },
-  {
-   "id": "9ad7046833",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-   "desc": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Gen…",
-   "date": "2026-12-04T12:00+00:00",
+   "title": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+   "url": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003",
+   "desc": "Before air conditioning and flood barriers, here’s how Europeans learned to live with climate extremes.",
+   "date": "2026-12-07T11:40+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 6 The carbon cycle and energy security"
    ]
-  },
-  {
-   "id": "881acd2510",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "QUIZ: Country Shapes – Europe",
-   "url": "https://geographical.co.uk/quizzes/quiz-country-shapes-europe-7",
-   "desc": "How well do you know the map of Europe? Put your geographical knowledge to the test by identifying European countries from their outlines alone.",
-   "date": "2026-12-04T08:00+00:00",
-   "th": []
   },
   {
    "id": "ae6bc1c34d",
@@ -940,6 +987,19 @@
    "date": "2026-12-04T06:00+00:00",
    "th": [
     "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "195f057803",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "desc": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+   "date": "2026-12-05T10:09+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -955,28 +1015,38 @@
    ]
   },
   {
-   "id": "a6fa6caef2",
-   "src": "Guardian Environment",
+   "id": "9ad7046833",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Australia lags behind Asian trading partners in electrification, report finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-   "desc": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports a…",
-   "date": "2026-12-06T14:01+00:00",
+   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+   "desc": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Gen…",
+   "date": "2026-12-04T12:00+00:00",
    "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "4db57cad1e",
-   "src": "BBC Science & Environment",
+   "id": "161c3a67ab",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Government ‘failed to make the case’ for third Heathrow runway",
+   "url": "https://geographical.co.uk/news/government-failed-to-make-the-case-for-third-heathrow-runway",
+   "desc": "New report by Transport Committee criticises proposal for expanded Heathrow and calls for ‘more work to nail down the full range of benefits and costs’ The UK Government has ‘failed to make the case’ for an expanded Heathrow, the Chair of the Transport Committee, Ruth Cadbury,…",
+   "date": "2026-12-02T09:38+00:00",
+   "th": []
+  },
+  {
+   "id": "816fc48610",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-   "desc": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-   "date": "2026-12-04T14:52+00:00",
+   "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+   "desc": "Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’ Fish-farming multinationals in Scotland have been accused of using “bullyboy tactics” to stop two animal rights activists from discovering diseased and injur…",
+   "date": "2026-12-07T15:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 3 Globalisation",
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
@@ -993,35 +1063,13 @@
    ]
   },
   {
-   "id": "b6e7cd964a",
+   "id": "2f4bd10ff5",
    "src": "The Conversation",
    "level": "research",
-   "title": "Your Christmas tree may be home to some unexpected guests – up to 25,000 of them",
-   "url": "https://theconversation.com/your-christmas-tree-may-be-home-to-some-unexpected-guests-up-to-25-000-of-them-296444",
-   "desc": "Hidden among the needles and branches of a Christmas tree, can be a miniature ecosystem of insects, spiders and other tiny creatures.",
-   "date": "2026-12-04T13:18+00:00",
-   "th": []
-  },
-  {
-   "id": "bc47b9daa5",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "desc": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
-   "date": "2026-12-02T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "161c3a67ab",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Government ‘failed to make the case’ for third Heathrow runway",
-   "url": "https://geographical.co.uk/news/government-failed-to-make-the-case-for-third-heathrow-runway",
-   "desc": "New report by Transport Committee criticises proposal for expanded Heathrow and calls for ‘more work to nail down the full range of benefits and costs’ The UK Government has ‘failed to make the case’ for an expanded Heathrow, the Chair of the Transport Committee, Ruth Cadbury,…",
-   "date": "2026-12-02T09:38+00:00",
+   "title": "Feeling the pressure of festive shopping? Here’s how to avoid the financial and environmental costs of ‘holiday bargains’",
+   "url": "https://theconversation.com/feeling-the-pressure-of-festive-shopping-heres-how-to-avoid-the-financial-and-environmental-costs-of-holiday-bargains-298257",
+   "desc": "The pleasure of securing a discount can become part of the reward itself, sometimes overshadowing the question of whether the purchase was necessary.",
+   "date": "2026-12-07T10:21+00:00",
    "th": []
   },
   {
@@ -1037,6 +1085,18 @@
    ]
   },
   {
+   "id": "4db57cad1e",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "desc": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+   "date": "2026-12-04T14:52+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "9581608352",
    "src": "NASA Earth Observatory",
    "level": "magazine",
@@ -1047,27 +1107,37 @@
    "th": []
   },
   {
-   "id": "f9e68141b0",
-   "src": "Guardian Environment",
+   "id": "bc47b9daa5",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-   "desc": "Exclusive : Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email , free app or daily news podcast Environmental regulators have…",
-   "date": "2026-12-06T14:00+00:00",
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+   "desc": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+   "date": "2026-12-02T12:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "a1451f7f60",
-   "src": "BBC Science & Environment",
+   "id": "a55b5cb474",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "How much violence does it take to change a platform?",
+   "url": "https://geographical.co.uk/news/how-much-violence-does-it-take-to-change-a-platform",
+   "desc": "The International Court of Justice found Myanmar responsible for genocide against the Rohingya. But its ruling exposes the limits of incitement law in tackling online hatred, Doug Specht argues When the International Court of Justice ruled on 19 November, by nine votes to six,…",
+   "date": "2026-12-02T09:15+00:00",
+   "th": []
+  },
+  {
+   "id": "ec611c3cb8",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "'I can't go home', Nepal flood survivor recalls",
-   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-   "date": "2026-12-04T11:37+00:00",
+   "title": "I'm expecting a baby this summer. Is that wrong, given the climate crisis? | Jess Harwood",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
+   "desc": "Rather than despair, I have been seeking some wisdom from others Nothing makes me feel angrier about those in power driving the climate crisis than extreme heat. During the latest heatwave, I’ve been hot, cranky and also pregnant. The higher body temperatures and dangers of he…",
+   "date": "2026-12-07T14:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1083,35 +1153,13 @@
    ]
   },
   {
-   "id": "1de6db61c1",
+   "id": "3a01224aa9",
    "src": "The Conversation",
    "level": "research",
-   "title": "Nuisance Bear: a polar bear film that is really about people",
-   "url": "https://theconversation.com/nuisance-bear-a-polar-bear-film-that-is-really-about-people-298211",
-   "desc": "By foregrounding the voices of the Inuit, Nuisance Bear provides a thoughtful and affecting portrait of the changing nature of human and polar bear relationships.",
-   "date": "2026-12-04T11:06+00:00",
-   "th": []
-  },
-  {
-   "id": "614b564ebd",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-   "desc": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
-   "date": "2026-12-01T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "a55b5cb474",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "How much violence does it take to change a platform?",
-   "url": "https://geographical.co.uk/news/how-much-violence-does-it-take-to-change-a-platform",
-   "desc": "The International Court of Justice found Myanmar responsible for genocide against the Rohingya. But its ruling exposes the limits of incitement law in tackling online hatred, Doug Specht argues When the International Court of Justice ruled on 19 November, by nine votes to six,…",
-   "date": "2026-12-02T09:15+00:00",
+   "title": "Four shark myths Hollywood keeps swimming back to",
+   "url": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
+   "desc": "Films have portrayed sharks as everything from bloodthirsty killers to lovable vegetarians. But these fictional versions can distort how we see real sharks.",
+   "date": "2026-12-04T14:45+00:00",
    "th": []
   },
   {
@@ -1137,54 +1185,6 @@
    "th": []
   },
   {
-   "id": "409a8672e0",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-   "desc": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front …",
-   "date": "2026-12-06T07:27+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change"
-   ]
-  },
-  {
-   "id": "9660604ff9",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Dolphin sightings hit record levels off west coast of Scotland",
-   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-   "desc": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
-   "date": "2026-12-04T11:36+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change"
-   ]
-  },
-  {
-   "id": "f18b690d71",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-   "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-   "desc": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by&#8230;",
-   "date": "2026-11-27T19:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "7cb3169b1e",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "As heavy rain floods UK towns, preparation involves more than just warning systems",
-   "url": "https://theconversation.com/as-heavy-rain-floods-uk-towns-preparation-involves-more-than-just-warning-systems-295711",
-   "desc": "The consequences of flooding extend beyond the immediate emergency and can influence vulnerability to subsequent disasters.",
-   "date": "2026-12-03T10:32+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "ff1251b8d6",
    "src": "Geographical",
    "level": "magazine",
@@ -1192,6 +1192,18 @@
    "url": "https://geographical.co.uk/quizzes/quiz-extreme-weather-phenomena",
    "desc": "From extraordinary atmospheric phenomena to nature’s most powerful storms, discover how much you know about the forces behind extreme weather in our latest geography quiz.",
    "date": "2026-12-02T08:00+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "3c996f4878",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+   "desc": "Investigation finds that tons of a chemical used in making plastics were released upstream from where about a million Louisianans get their drinking water A Dow Chemical plant outside New Orleans unlawfully released more than 40 tons of a toxic chemical called 1,4-dioxane into…",
+   "date": "2026-12-07T12:00+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -1207,56 +1219,6 @@
    "th": [
     "Topic 4A Regenerating places",
     "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "a0c2b34bd6",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Nor’easter Churns Atlantic Waters",
-   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-   "desc": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-   "date": "2026-12-01T05:00+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "4ab3f02ab5",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-   "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-   "desc": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guard…",
-   "date": "2026-12-05T17:00+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "0cafc2f06d",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-   "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-   "desc": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-   "date": "2026-12-04T06:28+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "09ace0072f",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "An historic moment of justice for Rohingya – and the people who helped make it happen",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/25/a-historic-moment-of-justice-for-rohingya-and-the-people-who-helped-make-it-happen",
-   "desc": "In this week’s newsletter: a groundbreaking ruling on genocide; the return of measles; and how new drone superpowers are raining death from above As he walked out of the courtroom in the international court of justice last week, a Rohingya civil society leader called out to me…",
-   "date": "2026-12-01T12:08+00:00",
-   "th": [
-    "Topic 4B Diverse places",
-    "Topic 7 Superpowers"
    ]
   }
  ]
