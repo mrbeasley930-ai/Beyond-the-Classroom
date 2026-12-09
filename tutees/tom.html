@@ -1,7 +1,8 @@
 <!doctype html>
+<!-- © Simon Beasley 2026. All rights reserved. Not to be copied or shared. -->
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="author" content="Simon Beasley"><meta name="copyright" content="© Simon Beasley 2026. All rights reserved.">
 <script>
 /* FIRSTNAME-ONLY v1 (16 Oct 2026): the sign-in keeps the pupil's first name only.
    A one-letter initial typed after it is kept ("Ahmed A"), so two pupils with the same first name stay apart.
@@ -1025,5 +1026,9 @@ $("compiledTxt").textContent=fmtLong(COMPILED);
 $("sources").innerHTML=SOURCES.map(([t,u])=>`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</li>`).join("");
 try{ const w=JSON.parse(sessionStorage.getItem(WHO_KEY)||"null"); if(w&&w.cand){ $("gName").value=w.cand; signIn(w.cls,w.cand); } }catch(e){}
 </script>
+
+<!-- © Simon Beasley 2026. All rights reserved. Not to be copied or shared. -->
+<div id="sb-copyright" style="font:12px/1.6 system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;text-align:center;padding:16px 16px 20px;color:#1b1b1b;opacity:.72;letter-spacing:.02em;clear:both">&copy; Simon Beasley 2026. All rights reserved. Not to be copied or shared.</div>
+<script>(function(){var e=document.currentScript.previousElementSibling,n=e.parentNode,bg;while(n&&n.nodeType===1){bg=getComputedStyle(n).backgroundColor;if(bg&&bg!=='transparent'&&!/rgba\(.*,\s*0\)$/.test(bg))break;n=n.parentNode;}var m=bg&&bg.match(/\d+(\.\d+)?/g),l=m?(0.2126*m[0]+0.7152*m[1]+0.0722*m[2]):255;e.style.color=l<128?'#f1ece2':'#1b1b1b';})();</script>
 </body>
 </html>
