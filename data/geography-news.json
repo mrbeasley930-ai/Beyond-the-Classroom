@@ -1,5 +1,5 @@
 {
- "made": "2026-12-11T23:46+00:00",
+ "made": "2026-12-12T22:30+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 25
+   "n": 29
   },
   {
    "src": "USGS (significant, past month)",
@@ -121,20 +121,42 @@
  ],
  "events": [
   {
-   "id": "gd8f0cfb4b66",
-   "kind": "storm",
-   "src": "GDACS",
-   "title": "Tropical cyclone Seven",
-   "place": "Cook Islands",
-   "lat": -7.7,
-   "lon": -171.1,
-   "date": "2026-12-11T20:21+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "desc": "From 11/12/2026 to 11/12/2026, a Tropical Storm (maximum wind speed of 148 km/h) SEVEN-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km…",
+   "id": "qus7000u5ws",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "south of the Fiji Islands",
+   "lat": -25.31,
+   "lon": 179.79,
+   "date": "2026-12-12T21:52+00:00",
+   "mag": 5.3,
+   "depth": 514,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "south of the fiji islands"
+  },
+  {
+   "id": "qus7000u5ur",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "Reykjanes Ridge",
+   "lat": 58.96,
+   "lon": -30.95,
+   "date": "2026-12-12T13:09+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "reykjanes ridge"
   },
   {
    "id": "gdd3741e5b34",
@@ -142,12 +164,66 @@
    "src": "GDACS and NASA EONET",
    "title": "Tropical Cyclone Bertrand",
    "place": "",
-   "lat": -10.77,
-   "lon": 74.3,
-   "date": "2026-12-11T18:00+00:00",
+   "lat": -13.14,
+   "lon": 70.44,
+   "date": "2026-12-12T12:00+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 11/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
+   "desc": "From 03/12/2026 to 12/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u5ua",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "199 km NW of Tobelo, Indonesia",
+   "lat": 2.8,
+   "lon": 126.57,
+   "date": "2026-12-12T11:20+00:00",
+   "mag": 5.4,
+   "depth": 51,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus7000u5u9",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "129 km ENE of Mocímboa, Mozambique",
+   "lat": -10.85,
+   "lon": 41.44,
+   "date": "2026-12-12T11:17+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "mozambique"
+  },
+  {
+   "id": "gd8f0cfb4b66",
+   "kind": "storm",
+   "src": "GDACS",
+   "title": "Tropical cyclone Yani",
+   "place": "Cook Islands",
+   "lat": -7.9,
+   "lon": -168.9,
+   "date": "2026-12-11T20:21+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "desc": "From 11/12/2026 to 12/12/2026, a Tropical Storm (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -207,61 +283,52 @@
    "region": "alaska"
   },
   {
-   "id": "qus6000uhhj",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "Pulau Pulau Tanimbar, Indonesia",
-   "lat": -7.96,
-   "lon": 130.29,
-   "date": "2026-12-10T16:22+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+   "id": "eobf510060c6",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A85",
+   "place": "",
+   "lat": -53.76,
+   "lon": -44.02,
+   "date": "2026-12-11T00:00+00:00",
+   "first": "2025-02-21T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
-   "id": "qus6000uhe5",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "121 km WNW of Hihifo, Tonga",
-   "lat": -15.49,
-   "lon": -174.83,
-   "date": "2026-12-10T02:07+00:00",
-   "mag": 5.1,
-   "depth": 273,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5",
+   "id": "eo7f33136e3b",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg B52",
+   "place": "",
+   "lat": -74.01,
+   "lon": -131.38,
+   "date": "2026-12-11T00:00+00:00",
+   "first": "2026-10-09T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "tonga"
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
-   "id": "qus6000uhct",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "30 km S of Kimbe, Papua New Guinea",
-   "lat": -5.83,
-   "lon": 150.09,
-   "date": "2026-12-09T21:41+00:00",
-   "mag": 5.1,
-   "depth": 99,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct",
+   "id": "eob4ed6d25a4",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A76C",
+   "place": "",
+   "lat": -57.28,
+   "lon": -21.77,
+   "date": "2026-12-11T00:00+00:00",
+   "first": "2021-05-28T00:00+00:00",
+   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "papua new guinea"
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "qus6000uh7x",
@@ -378,12 +445,12 @@
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 5.6 earthquake",
-   "place": "108 km NNE of Bangkalan, Indonesia",
-   "lat": -6.13,
+   "place": "112 km NNE of Bangkalan, Indonesia",
+   "lat": -6.08,
    "lon": 113.08,
    "date": "2026-12-06T06:03+00:00",
    "mag": 5.6,
-   "depth": 589,
+   "depth": 574,
    "alert": "green",
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
@@ -391,25 +458,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "indonesia"
-  },
-  {
-   "id": "qus6000ufvn",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 6.1 earthquake",
-   "place": "southern East Pacific Rise",
-   "lat": -56.09,
-   "lon": -124.37,
-   "date": "2026-12-05T05:49+00:00",
-   "mag": 6.1,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "southern east pacific rise"
   },
   {
    "id": "qus6000ufsm",
@@ -429,54 +477,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "fiji"
-  },
-  {
-   "id": "eoc705b83527",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D33A",
-   "place": "",
-   "lat": -64.63,
-   "lon": -54.97,
-   "date": "2026-12-04T00:00+00:00",
-   "first": "2023-09-08T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo07c9920b7b",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D33B",
-   "place": "",
-   "lat": -55.37,
-   "lon": -35.79,
-   "date": "2026-12-04T00:00+00:00",
-   "first": "2023-09-08T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo08d419a80a",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg B22F",
-   "place": "",
-   "lat": -67.19,
-   "lon": -175.11,
-   "date": "2026-12-04T00:00+00:00",
-   "first": "2024-08-15T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
   },
   {
    "id": "gd17087bf33c",
@@ -845,13 +845,13 @@
  ],
  "stories": [
   {
-   "id": "394c8daded",
+   "id": "9d1590d36c",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
-   "desc": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worrying Matt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to…",
-   "date": "2026-12-11T17:16+00:00",
+   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+   "desc": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt f…",
+   "date": "2026-12-12T15:00+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -944,15 +944,15 @@
    ]
   },
   {
-   "id": "99abd0daa5",
+   "id": "a721b4f090",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-   "desc": "New restrictions and stricter work mandates, along with states paying more, have thrown program into disarray For the first time in at least a decade, and maybe ever, Arizona food banks this year will feed more of the state’s residents than the national food stamp program, the…",
-   "date": "2026-12-11T17:00+00:00",
+   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+   "desc": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascisti…",
+   "date": "2026-12-12T09:00+00:00",
    "th": [
-    "Topic 8A Health, human rights and intervention"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1039,15 +1039,16 @@
    ]
   },
   {
-   "id": "0678083552",
+   "id": "1233d06e8e",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-   "desc": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough t…",
-   "date": "2026-12-11T16:07+00:00",
+   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "desc": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money f…",
+   "date": "2026-12-12T08:45+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
    ]
   },
   {
@@ -1133,15 +1134,15 @@
    ]
   },
   {
-   "id": "b3bc03832a",
+   "id": "4047aa9402",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "desc": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever r…",
-   "date": "2026-12-11T09:37+00:00",
+   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "desc": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being cal…",
+   "date": "2026-12-12T06:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1204,15 +1205,15 @@
    ]
   },
   {
-   "id": "d271ff26aa",
+   "id": "394c8daded",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-   "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-   "desc": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has…",
-   "date": "2026-12-11T08:36+00:00",
+   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+   "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+   "desc": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worrying Matt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to…",
+   "date": "2026-12-11T17:16+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
