@@ -1,5 +1,5 @@
 {
- "made": "2026-12-12T22:30+00:00",
+ "made": "2026-12-13T21:58+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 29
+   "n": 30
   },
   {
    "src": "USGS (significant, past month)",
@@ -36,7 +36,7 @@
    "level": "data",
    "line": "NASA Earth Observatory Natural Event Tracker",
    "ok": true,
-   "n": 11
+   "n": 10
   },
   {
    "src": "GDACS",
@@ -121,6 +121,98 @@
  ],
  "events": [
   {
+   "id": "qus7000u61t",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "72 km ENE of Dingxi, China",
+   "lat": 35.91,
+   "lon": 105.31,
+   "date": "2026-12-13T21:13+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "yellow",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "china"
+  },
+  {
+   "id": "qus7000u61d",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "266 km ESE of Attu Station, Alaska",
+   "lat": 51.74,
+   "lon": 176.66,
+   "date": "2026-12-13T19:45+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "alaska"
+  },
+  {
+   "id": "qus7000u616",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "144 km ESE of Kimbe, Papua New Guinea",
+   "lat": -6.19,
+   "lon": 151.28,
+   "date": "2026-12-13T18:15+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "papua new guinea"
+  },
+  {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -14.6,
+   "lon": 67.83,
+   "date": "2026-12-13T12:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 13/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u5za",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "15 km SW of Lata, Solomon Islands",
+   "lat": -10.82,
+   "lon": 165.69,
+   "date": "2026-12-13T08:39+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "solomon islands"
+  },
+  {
    "id": "qus7000u5ws",
    "kind": "quake",
    "src": "USGS",
@@ -157,22 +249,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "reykjanes ridge"
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -13.14,
-   "lon": 70.44,
-   "date": "2026-12-12T12:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 12/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus7000u5ua",
@@ -218,34 +294,15 @@
    "src": "GDACS",
    "title": "Tropical cyclone Yani",
    "place": "Cook Islands",
-   "lat": -7.9,
-   "lon": -168.9,
+   "lat": -10.1,
+   "lon": -165.8,
    "date": "2026-12-11T20:21+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "desc": "From 11/12/2026 to 12/12/2026, a Tropical Storm (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/…",
+   "desc": "From 11/12/2026 to 13/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by categor…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
-  },
-  {
-   "id": "qus7000u5lg",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "238 km W of Adak, Alaska",
-   "lat": 51.63,
-   "lon": 179.94,
-   "date": "2026-12-11T13:20+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": true,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "alaska"
   },
   {
    "id": "gd827ff9b586",
@@ -331,6 +388,25 @@
    ]
   },
   {
+   "id": "qus6000uhhj",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "Pulau Pulau Tanimbar, Indonesia",
+   "lat": -7.96,
+   "lon": 130.29,
+   "date": "2026-12-10T16:22+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
    "id": "qus6000uh7x",
    "kind": "quake",
    "src": "USGS",
@@ -382,82 +458,6 @@
    "th": [
     "Topic 1 Tectonic processes and hazards"
    ]
-  },
-  {
-   "id": "qus6000ug4r",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "57 km NW of Baa, Indonesia",
-   "lat": -10.33,
-   "lon": 122.71,
-   "date": "2026-12-06T17:33+00:00",
-   "mag": 5.2,
-   "depth": 56,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus6000ug3n",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "249 km ESE of Tadine, New Caledonia",
-   "lat": -22.02,
-   "lon": 170.24,
-   "date": "2026-12-06T12:47+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "new caledonia"
-  },
-  {
-   "id": "qus6000ug3j",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.6 earthquake",
-   "place": "D'Entrecasteaux Islands region",
-   "lat": -9.89,
-   "lon": 154.18,
-   "date": "2026-12-06T12:21+00:00",
-   "mag": 5.6,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "d'entrecasteaux islands"
-  },
-  {
-   "id": "qus6000ug1q",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.6 earthquake",
-   "place": "112 km NNE of Bangkalan, Indonesia",
-   "lat": -6.08,
-   "lon": 113.08,
-   "date": "2026-12-06T06:03+00:00",
-   "mag": 5.6,
-   "depth": 574,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
   },
   {
    "id": "qus6000ufsm",
@@ -669,21 +669,6 @@
    "region": "vanuatu"
   },
   {
-   "id": "eod7ce7b4447",
-   "kind": "wildfire",
-   "src": "NASA EONET · IRWIN",
-   "title": "Wildfire Little Ridge, Highland, Virginia",
-   "place": "",
-   "lat": 38.31,
-   "lon": -79.79,
-   "date": "2026-11-21T23:15+00:00",
-   "first": "2026-11-21T23:15+00:00",
-   "url": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "qus6000ucly",
    "kind": "quake",
    "src": "USGS",
@@ -845,15 +830,25 @@
  ],
  "stories": [
   {
-   "id": "9d1590d36c",
+   "id": "d243778b16",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Physical Geography Trivia",
+   "url": "https://geographical.co.uk/quizzes/quiz-physical-geography-trivia-41",
+   "desc": "How well do you understand the natural forces that shape our planet? Challenge yourself with our physical geography trivia quiz.",
+   "date": "2026-12-13T10:00+00:00",
+   "th": []
+  },
+  {
+   "id": "21049551ae",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-   "desc": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt f…",
-   "date": "2026-12-12T15:00+00:00",
+   "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+   "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+   "desc": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in…",
+   "date": "2026-12-13T06:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -877,20 +872,6 @@
    "th": [
     "Topic 3 Globalisation",
     "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "49b8817aa9",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "UK companies insured 30 per cent of Russian seaborne oil exports in 2026",
-   "url": "https://geographical.co.uk/science-environment/uk-insurance-russian-seaborne-oil",
-   "desc": "Despite sanctions designed to curb Russia’s oil revenues, British insurers continue to cover a substantial share of its exports.",
-   "date": "2026-12-11T10:01+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
    ]
   },
   {
@@ -944,15 +925,29 @@
    ]
   },
   {
-   "id": "a721b4f090",
+   "id": "49b8817aa9",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "UK companies insured 30 per cent of Russian seaborne oil exports in 2026",
+   "url": "https://geographical.co.uk/science-environment/uk-insurance-russian-seaborne-oil",
+   "desc": "Despite sanctions designed to curb Russia’s oil revenues, British insurers continue to cover a substantial share of its exports.",
+   "date": "2026-12-11T10:01+00:00",
+   "th": [
+    "Topic 3 Globalisation",
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "c0c10bf194",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-   "desc": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascisti…",
-   "date": "2026-12-12T09:00+00:00",
+   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+   "desc": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has contin…",
+   "date": "2026-12-13T01:13+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -975,19 +970,6 @@
    "date": "2026-12-10T06:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "762189609e",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Out now: January 2027’s Geographical Magazine",
-   "url": "https://geographical.co.uk/magazine-previews/out-now-january-2027s-geographical-magazine",
-   "desc": "In January’s issue of Geographical, discover stories from the Marshall Islands, Afghanistan and Canada In our December cover story, Bryony Cottam explores how residents of a small Canadian town are facing a complicated story of tourism and danger as they struggle to coexist wi…",
-   "date": "2026-12-11T09:00+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 4A Regenerating places"
    ]
   },
   {
@@ -1039,16 +1021,28 @@
    ]
   },
   {
-   "id": "1233d06e8e",
+   "id": "762189609e",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Out now: January 2027’s Geographical Magazine",
+   "url": "https://geographical.co.uk/magazine-previews/out-now-january-2027s-geographical-magazine",
+   "desc": "In January’s issue of Geographical, discover stories from the Marshall Islands, Afghanistan and Canada In our December cover story, Bryony Cottam explores how residents of a small Canadian town are facing a complicated story of tourism and danger as they struggle to coexist wi…",
+   "date": "2026-12-11T09:00+00:00",
+   "th": [
+    "Topic 3 Globalisation",
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "9d1590d36c",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-   "desc": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money f…",
-   "date": "2026-12-12T08:45+00:00",
+   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+   "desc": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt f…",
+   "date": "2026-12-12T15:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -1075,16 +1069,6 @@
     "Topic 3 Globalisation",
     "Topic 6 The carbon cycle and energy security"
    ]
-  },
-  {
-   "id": "78fbd78b2c",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Travel tips with author Sarah Dunant",
-   "url": "https://geographical.co.uk/travel/travel-tips-with-sarah-dunant",
-   "desc": "Sarah Dunant talks to Victoria Heath about travelling with imagination, Italian history and the value of slowing down.",
-   "date": "2026-12-10T09:00+00:00",
-   "th": []
   },
   {
    "id": "de1cdc0e5d",
@@ -1134,13 +1118,23 @@
    ]
   },
   {
-   "id": "4047aa9402",
+   "id": "78fbd78b2c",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Travel tips with author Sarah Dunant",
+   "url": "https://geographical.co.uk/travel/travel-tips-with-sarah-dunant",
+   "desc": "Sarah Dunant talks to Victoria Heath about travelling with imagination, Italian history and the value of slowing down.",
+   "date": "2026-12-10T09:00+00:00",
+   "th": []
+  },
+  {
+   "id": "a721b4f090",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "desc": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being cal…",
-   "date": "2026-12-12T06:00+00:00",
+   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+   "desc": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascisti…",
+   "date": "2026-12-12T09:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
@@ -1165,18 +1159,6 @@
    "date": "2026-12-08T13:41+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "a9917ee5b3",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Seven new ocean discoveries made in 2026",
-   "url": "https://geographical.co.uk/science-environment/seven-new-ocean-discoveries-made-in-2026",
-   "desc": "From a sunken prehistoric coral island to ghost sharks, discover the new findings scientists have made across the planet’s oceans this year The world’s oceans remain largely unobserved. As of June 2025, just five per cent of the seas across the globe were explored, and around …",
-   "date": "2026-12-10T09:00+00:00",
-   "th": [
-    "Topic 4B Diverse places"
    ]
   },
   {
@@ -1205,15 +1187,16 @@
    ]
   },
   {
-   "id": "394c8daded",
+   "id": "1233d06e8e",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
-   "desc": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worrying Matt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to…",
-   "date": "2026-12-11T17:16+00:00",
+   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "desc": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money f…",
+   "date": "2026-12-12T08:45+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
    ]
   },
   {
