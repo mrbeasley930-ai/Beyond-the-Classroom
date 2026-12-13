@@ -65,7 +65,10 @@ code{font-family:var(--f-mono)}
 .field input,.field select,.field textarea{font:inherit;font-size:1rem;padding:9px 11px;border:1.5px solid var(--line);border-radius:4px;background:#fffaf0;color:var(--ink);width:100%}
 .field textarea{min-height:84px;resize:vertical}
 .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--fire);outline-offset:1px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:end}
+.field{min-width:0}
+.field input,.field select,.field textarea{min-width:0;max-width:100%;box-sizing:border-box}
+.field input[type=date]{-webkit-appearance:none;appearance:none;min-height:2.7em;text-align:left}
 @media (max-width:640px){.two{grid-template-columns:1fr}}
 .err{color:var(--bad);font-weight:600;min-height:1.2em}
 
@@ -640,7 +643,7 @@ footer{margin-top:40px;font-size:.82rem;color:var(--dim);line-height:1.5;border-
         <div class="field"><label for="nbQuo">Its point in one line (optional)</label><input id="nbQuo" placeholder="e.g. Odysseus names himself to the Cyclops because kleos needs a name attached"></div>
         <div class="field"><label for="nbLearned">What I found out</label><textarea id="nbLearned" required></textarea></div>
         <div class="field"><label for="nbQ">A question it left me with, or where I would go next (optional)</label><textarea id="nbQ"></textarea></div>
-        <div class="copyrow"><button class="btn hv" type="submit">Write it on my tablet</button><button class="btn ghost" type="button" id="copyBtn">Copy my whole tablet as text</button><span class="small" id="copyMsg" aria-live="polite"></span></div>
+        <div class="copyrow"><button class="btn hv" type="submit">Write it and send to school ↗︎</button><button class="btn ghost" type="button" id="copyBtn">Copy my whole tablet as text</button><span class="small" id="copyMsg" aria-live="polite"></span></div>
         <textarea id="copyFallback" hidden aria-label="Your tablet as text"></textarea>
       </form>
     </div>
@@ -1244,13 +1247,13 @@ function interestLabel(it){ return it.g==="enter" ? (it.tags.includes("enter you
 function openSheet(sym){
   const it=BY[sym]; if(!it) return; openSym=sym; lastFocus=document.activeElement;
   const done=!!state.done[sym]; const inn=state.interest[sym];
-  const link = it.url ? `<a class="btn g" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.lt)} ↗</a>` : `<span class="small">No link: ${it.tags.includes("book")?"it is a book. Ask the library or the department for a copy.":"this one happens in person. Tell the department."}</span>`;
-  const more = (it.more||[]).map(m=>`<a class="btn ghost" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.lt)} ↗</a>`).join("");
+  const link = it.url ? `<a class="btn g" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.lt)} ↗︎</a>` : `<span class="small">No link: ${it.tags.includes("book")?"it is a book. Ask the library or the department for a copy.":"this one happens in person. Tell the department."}</span>`;
+  const more = (it.more||[]).map(m=>`<a class="btn ghost" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.lt)} ↗︎</a>`).join("");
   const askable = (it.g==="enter" || it.g==="apply" || it.ask);
   const selfEntry = it.tags.includes("enter yourself");
   const interestBtn = askable ? `<button type="button" class="btn ghost${inn?" on":""}" id="shIn" aria-pressed="${!!inn}">${inn?"✓ Marked (undo)":interestLabel(it)}</button>` : "";
   const inSent=(state.sent||{})["in:"+sym];
-  const inSend = askable&&inn ? `<a class="btn hv send" data-in="${esc(sym)}" href="${esc(formURL(it.name+" ["+sym+"]","Interest · "+FAM[it.g].label,interestLabel(it)+": "+it.name))}" target="_blank" rel="noopener">${inSent?"Sent "+esc(fmtDate(inSent))+" · send again ↗":"Send your name to the department ↗"}</a>` : "";
+  const inSend = askable&&inn ? `<a class="btn hv send" data-in="${esc(sym)}" href="${esc(formURL(it.name+" ["+sym+"]","Interest · "+FAM[it.g].label,interestLabel(it)+": "+it.name))}" target="_blank" rel="noopener">${inSent?"Sent "+esc(fmtDate(inSent))+" · send again ↗︎":"Send your name to the department ↗︎"}</a>` : "";
   const sh=$("sheet"); sh.dataset.g=it.g;
   sh.innerHTML=`<div class="sheet-top">
       <div class="plate-ic" aria-hidden="true"><span>${it.pn}</span></div>
@@ -1370,7 +1373,7 @@ function newsFiltered(){
   return list;
 }
 function newsSend(id){ const k=state.notes.findIndex(n=>n.news===id); if(k<0) return ""; const n=state.notes[k];
-  return `<a class="btn hv send" data-i="${k}" href="${esc(sendURL(n))}" target="_blank" rel="noopener">${n.sent?"Sent · send again ↗":"Send to school ↗"}</a>`; }
+  return `<a class="btn hv send" data-i="${k}" href="${esc(sendURL(n))}" target="_blank" rel="noopener">${n.sent?"Sent · send again ↗︎":"Send to school ↗︎"}</a>`; }
 function storyHTML(s){
   const mine=(state.news||{})[s.id]; const kd=KIND[s.kind]||KIND.story;
   return `<article class="story ${kd[0]}${mine?" read":""}" data-nid="${esc(s.id)}">
@@ -1380,7 +1383,7 @@ function storyHTML(s){
     ${s.desc?`<p class="d">${esc(s.desc)}</p>`:""}
     <div class="stags">${s.th.length?s.th.map(t=>`<span class="ttag">${esc(t)}</span>`).join(""):'<span class="ttag beyond">Beyond the course</span>'}</div>
     ${mine&&newsOpen!==s.id?`<p class="tw-mine">${esc(mine.txt)}</p>${mine.q?`<p class="tw-mine q">Question: ${esc(mine.q)}</p>`:""}`:""}
-    <div class="acts"><a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">${s.kind==="podcast"?"Listen ↗":"Read it ↗"}</a>
+    <div class="acts"><a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">${s.kind==="podcast"?"Listen ↗︎":"Read it ↗︎"}</a>
       ${newsOpen===s.id?"":(mine?'<button type="button" class="btn ghost" data-nact="write">Edit what I wrote</button>'+newsSend(s.id):'<button type="button" class="btn hv" data-nact="write">Take it in</button>')}</div>
     ${newsOpen===s.id?`<form class="tw" data-nform="${esc(s.id)}" autocomplete="off">
       <div class="field"><label for="nw-${esc(s.id)}">Two sentences: what it was, and which part of the course it touches</label><textarea id="nw-${esc(s.id)}" required>${mine?esc(mine.txt):""}</textarea></div>
@@ -1459,7 +1462,7 @@ function noteHTML(n,i,example){
       <div class="src">${n.quo?esc(n.what)+" · ":""}${esc(n.hw||"")}${n.tag&&n.tag!==n.hw?" · "+esc(n.tag):""}</div>
       <div class="why"><i>what I found out</i>${esc(n.learned)}</div>
       ${n.q?`<div class="qy"><i>question / where next</i>${esc(n.q)}</div>`:""}
-      ${example?"":`<div class="sendrow"><a class="btn hv send" data-i="${i}" href="${esc(sendURL(n))}" target="_blank" rel="noopener">${n.sent?"Sent "+esc(fmtDate(n.sent))+" · send again ↗":"Send to school ↗"}</a><button type="button" class="del" data-i="${i}">Rub this line out</button></div>`}
+      ${example?"":`<div class="sendrow"><a class="btn hv send" data-i="${i}" href="${esc(sendURL(n))}" target="_blank" rel="noopener">${n.sent?"Sent "+esc(fmtDate(n.sent))+" · send again ↗︎":"Send to school ↗︎"}</a><button type="button" class="del" data-i="${i}">Rub this line out</button></div>`}
     </article>`;
 }
 function renderNotes(){
@@ -1488,7 +1491,9 @@ $("entryForm").addEventListener("submit",e=>{
   state.notes.unshift(n);
   save(); renderNotes(); renderStart(); renderGrid(); renderMeter();
   ["nbWhat","nbQuo","nbLearned","nbQ"].forEach(id=>$(id).value=""); $("nbHw").value=""; $("nbQ").placeholder="";
-  $("copyMsg").innerHTML='Written on your tablet. <a class="btn hv send" data-i="0" href="'+esc(sendURL(state.notes[0]))+'" target="_blank" rel="noopener">Send this line to school ↗</a>';
+  { const url=sendURL(state.notes[0]); let w=null; try{ w=window.open(url,"_blank"); }catch(err){}
+    if(w){ try{ w.opener=null; }catch(err){} state.notes[0].sent=today(); save(); renderNotes(); $("copyMsg").textContent="Written on your tablet. The school Form has opened: press Submit there."; }
+    else $("copyMsg").innerHTML='Written on your tablet. The Form did not open by itself: <a class="btn hv send" data-i="0" href="'+esc(url)+'" target="_blank" rel="noopener">Send this line to school ↗︎</a>'; }
   say(pick(["Written. The tablet is what a university reads; the stones are for you.","Good line. Keep the question: your next stone should try to answer it.","What it was, its point, what you found out. That is a proper line."]));
 });
 $("copyBtn").addEventListener("click",()=>{
