@@ -1,5 +1,5 @@
 {
- "made": "2026-12-13T21:58+00:00",
+ "made": "2026-12-15T02:17+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 30
+   "n": 31
   },
   {
    "src": "USGS (significant, past month)",
@@ -36,7 +36,7 @@
    "level": "data",
    "line": "NASA Earth Observatory Natural Event Tracker",
    "ok": true,
-   "n": 10
+   "n": 12
   },
   {
    "src": "GDACS",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 8
+   "n": 7
   },
   {
    "src": "Carbon Brief",
@@ -121,13 +121,121 @@
  ],
  "events": [
   {
+   "id": "gd8f0cfb4b66",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Yani",
+   "place": "Cook Islands",
+   "lat": -10.9,
+   "lon": -165.5,
+   "date": "2026-12-14T18:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "desc": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by categor…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u64g",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "103 km SE of Vilyuchinsk, Russia",
+   "lat": 52.29,
+   "lon": 159.51,
+   "date": "2026-12-14T14:53+00:00",
+   "mag": 5.2,
+   "depth": 48,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "russia"
+  },
+  {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -18.94,
+   "lon": 67.46,
+   "date": "2026-12-14T12:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 14/12/2026, a Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (12…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u63y",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.7 earthquake",
+   "place": "46 km ENE of Ossora, Russia",
+   "lat": 59.41,
+   "lon": 163.83,
+   "date": "2026-12-14T10:08+00:00",
+   "mag": 5.7,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "russia"
+  },
+  {
+   "id": "qus7000u62m",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "77 km ENE of Hihifo, Tonga",
+   "lat": -15.69,
+   "lon": -173.13,
+   "date": "2026-12-14T02:09+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "tonga"
+  },
+  {
+   "id": "qus7000u61z",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+   "lat": 16.25,
+   "lon": -96.47,
+   "date": "2026-12-13T22:09+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "mexico"
+  },
+  {
    "id": "qus7000u61t",
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 5.4 earthquake",
-   "place": "72 km ENE of Dingxi, China",
-   "lat": 35.91,
-   "lon": 105.31,
+   "place": "73 km ENE of Dingxi, China",
+   "lat": 35.84,
+   "lon": 105.37,
    "date": "2026-12-13T21:13+00:00",
    "mag": 5.4,
    "depth": 10,
@@ -159,60 +267,6 @@
    "region": "alaska"
   },
   {
-   "id": "qus7000u616",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "144 km ESE of Kimbe, Papua New Guinea",
-   "lat": -6.19,
-   "lon": 151.28,
-   "date": "2026-12-13T18:15+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "papua new guinea"
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -14.6,
-   "lon": 67.83,
-   "date": "2026-12-13T12:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 13/12/2026, a Intense Tropical Cyclone (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "qus7000u5za",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "15 km SW of Lata, Solomon Islands",
-   "lat": -10.82,
-   "lon": 165.69,
-   "date": "2026-12-13T08:39+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "solomon islands"
-  },
-  {
    "id": "qus7000u5ws",
    "kind": "quake",
    "src": "USGS",
@@ -230,25 +284,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "south of the fiji islands"
-  },
-  {
-   "id": "qus7000u5ur",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "Reykjanes Ridge",
-   "lat": 58.96,
-   "lon": -30.95,
-   "date": "2026-12-12T13:09+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "reykjanes ridge"
   },
   {
    "id": "qus7000u5ua",
@@ -289,19 +324,18 @@
    "region": "mozambique"
   },
   {
-   "id": "gd8f0cfb4b66",
-   "kind": "storm",
-   "src": "GDACS",
-   "title": "Tropical cyclone Yani",
-   "place": "Cook Islands",
-   "lat": -10.1,
-   "lon": -165.8,
-   "date": "2026-12-11T20:21+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "desc": "From 11/12/2026 to 13/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by categor…",
+   "id": "eo08edaa62e1",
+   "kind": "wildfire",
+   "src": "NASA EONET · IRWIN",
+   "title": "Wildfire Marsh 2, Yuma, Arizona",
+   "place": "",
+   "lat": 32.87,
+   "lon": -114.46,
+   "date": "2026-12-11T07:03+00:00",
+   "first": "2026-12-11T07:03+00:00",
+   "url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -388,25 +422,6 @@
    ]
   },
   {
-   "id": "qus6000uhhj",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "Pulau Pulau Tanimbar, Indonesia",
-   "lat": -7.96,
-   "lon": 130.29,
-   "date": "2026-12-10T16:22+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
    "id": "qus6000uh7x",
    "kind": "quake",
    "src": "USGS",
@@ -477,22 +492,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "fiji"
-  },
-  {
-   "id": "gd17087bf33c",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Indonesia",
-   "place": "Indonesia",
-   "lat": -4.57,
-   "lon": 103.92,
-   "date": "2026-12-02T07:31+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104310",
-   "desc": "On 07/12/2026, a flood started in Indonesia, lasting until 09/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qaka2026xuzgkh",
@@ -711,9 +710,9 @@
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 6.7 earthquake",
-   "place": "7 km ENE of Carhuamayo, Peru",
-   "lat": -10.89,
-   "lon": -75.96,
+   "place": "13 km NE of Carhuamayo, Peru",
+   "lat": -10.84,
+   "lon": -75.94,
    "date": "2026-11-21T00:09+00:00",
    "mag": 6.7,
    "depth": 125,
@@ -830,72 +829,78 @@
  ],
  "stories": [
   {
-   "id": "d243778b16",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "QUIZ: Physical Geography Trivia",
-   "url": "https://geographical.co.uk/quizzes/quiz-physical-geography-trivia-41",
-   "desc": "How well do you understand the natural forces that shape our planet? Challenge yourself with our physical geography trivia quiz.",
-   "date": "2026-12-13T10:00+00:00",
-   "th": []
-  },
-  {
-   "id": "21049551ae",
+   "id": "758cbdbf09",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
-   "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
-   "desc": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in…",
-   "date": "2026-12-13T06:00+00:00",
+   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+   "desc": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mu…",
+   "date": "2026-12-15T00:39+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 4A Regenerating places",
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
-   "id": "cc726c196e",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Trophy hunting is legal in at least 129 countries and territories – here’s what we know about its impact on wildlife",
-   "url": "https://theconversation.com/trophy-hunting-is-legal-in-at-least-129-countries-and-territories-heres-what-we-know-about-its-impact-on-wildlife-299004",
-   "desc": "A major new report examines the global scale of trophy hunting and what it means for wildlife and local people.",
-   "date": "2026-12-11T14:48+00:00",
-   "th": []
-  },
-  {
-   "id": "8393971bc4",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-   "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-   "desc": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit.&#160;&#8230;",
-   "date": "2026-12-11T12:36+00:00",
+   "id": "18918c58d5",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "New environment minister appointed to tackle climate change challenge",
+   "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+   "desc": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+   "date": "2026-12-14T19:30+00:00",
    "th": [
-    "Topic 3 Globalisation",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "1868b6f823",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-   "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-   "desc": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-   "date": "2026-12-11T09:28+00:00",
+   "id": "b7a10dc25e",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems – new study",
+   "url": "https://theconversation.com/chemical-diversity-may-matter-more-than-biodiversity-for-healthy-ecosystems-new-study-297382",
+   "desc": "Conservation usually focuses on maximising the number of species. Our 4,000-mile survey reveals the importance of variety in a hidden chemical world.",
+   "date": "2026-12-14T14:33+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 4B Diverse places",
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
-   "id": "6448501698",
+   "id": "b1141d212b",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+   "url": "https://geographical.co.uk/opinion/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms",
+   "desc": "What Trump’s G20 means for the future of global cooperation Ahead of the G20 summit at Donald Trump’s Doral golf resort near Miami on December 14 and 15, there has been as much talk about who is coming as about what leaders will discuss. And when you read it closely the partic…",
+   "date": "2026-12-14T09:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "15b37a160d",
    "src": "NASA Earth Observatory",
    "level": "magazine",
-   "title": "Twin Cyclones, Opposite Spin",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "desc": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-   "date": "2026-12-11T05:00+00:00",
+   "title": "Record Heat in California’s Coastal Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "desc": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "date": "2026-12-14T05:01+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 2B Coastal landscapes and change"
+   ]
+  },
+  {
+   "id": "92df570cc3",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "desc": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor&#8230;",
+   "date": "2026-12-14T01:01+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
    ]
   },
   {
@@ -925,75 +930,72 @@
    ]
   },
   {
-   "id": "49b8817aa9",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "UK companies insured 30 per cent of Russian seaborne oil exports in 2026",
-   "url": "https://geographical.co.uk/science-environment/uk-insurance-russian-seaborne-oil",
-   "desc": "Despite sanctions designed to curb Russia’s oil revenues, British insurers continue to cover a substantial share of its exports.",
-   "date": "2026-12-11T10:01+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "c0c10bf194",
+   "id": "b04081646f",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-   "desc": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has contin…",
-   "date": "2026-12-13T01:13+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "c2e61d158b",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
-   "url": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761",
-   "desc": "Official definitions of nativeness in the UK are built on a fixed point in time thousands of years in the past.",
-   "date": "2026-12-10T15:25+00:00",
-   "th": []
-  },
-  {
-   "id": "b9cc89b502",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "UN land report: Five key takeaways for climate, food, nature and people",
-   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-   "desc": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;",
-   "date": "2026-12-10T06:00+00:00",
+   "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+   "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+   "desc": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Nils Pratley: The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? BP will leave the North Sea oil basin after six decades working in UK water…",
+   "date": "2026-12-14T20:52+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "123be7eb6a",
+   "id": "ef45ad817d",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Second terminal to reopen at Holyhead Port in the new year",
-   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-   "desc": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-   "date": "2026-12-10T12:09+00:00",
+   "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+   "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+   "desc": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+   "date": "2026-12-14T05:59+00:00",
    "th": [
-    "Topic 3 Globalisation"
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
-   "id": "cdd52ea9b0",
+   "id": "2beb7ffd90",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Why Christmas veg needs new genes",
+   "url": "https://theconversation.com/why-christmas-veg-needs-new-genes-297702",
+   "desc": "Christmas veg are under pressure as British weather conditions change.",
+   "date": "2026-12-14T10:42+00:00",
+   "th": []
+  },
+  {
+   "id": "656c6a7640",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "How secure is Britain’s food supply?",
+   "url": "https://geographical.co.uk/features/feeding-britain",
+   "desc": "Mark Rowe investigates how extreme weather, conflict and new farming technologies are reshaping Britain’s food supply.",
+   "date": "2026-12-14T09:00+00:00",
+   "th": []
+  },
+  {
+   "id": "6448501698",
    "src": "NASA Earth Observatory",
    "level": "magazine",
-   "title": "A Wet Turnaround for the Four Corners",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-   "desc": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-   "date": "2026-12-10T05:01+00:00",
+   "title": "Twin Cyclones, Opposite Spin",
+   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "desc": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+   "date": "2026-12-11T05:00+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "8393971bc4",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+   "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+   "desc": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit.&#160;&#8230;",
+   "date": "2026-12-11T12:36+00:00",
+   "th": [
+    "Topic 3 Globalisation",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1021,77 +1023,76 @@
    ]
   },
   {
-   "id": "762189609e",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Out now: January 2027’s Geographical Magazine",
-   "url": "https://geographical.co.uk/magazine-previews/out-now-january-2027s-geographical-magazine",
-   "desc": "In January’s issue of Geographical, discover stories from the Marshall Islands, Afghanistan and Canada In our December cover story, Bryony Cottam explores how residents of a small Canadian town are facing a complicated story of tourism and danger as they struggle to coexist wi…",
-   "date": "2026-12-11T09:00+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "9d1590d36c",
+   "id": "05b419535a",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-   "desc": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt f…",
-   "date": "2026-12-12T15:00+00:00",
+   "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+   "desc": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people …",
+   "date": "2026-12-14T13:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 2B Coastal landscapes and change",
+    "Topic 4B Diverse places"
    ]
   },
   {
-   "id": "7cdc9644d0",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "A natural health service: how national parks can improve health and wellbeing",
-   "url": "https://theconversation.com/a-natural-health-service-how-national-parks-can-improve-health-and-wellbeing-297557",
-   "desc": "A pilot programme in North Yorkshire’s protected landscapes suggests that supported access to nature could improve physical, mental and social wellbeing.",
-   "date": "2026-12-10T15:19+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
-   "id": "0ce8157c7f",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-   "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "desc": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds&#8230;",
-   "date": "2026-12-09T10:22+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "de1cdc0e5d",
+   "id": "123be7eb6a",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-   "desc": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-   "date": "2026-12-10T11:22+00:00",
+   "title": "Second terminal to reopen at Holyhead Port in the new year",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+   "desc": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+   "date": "2026-12-10T12:09+00:00",
+   "th": [
+    "Topic 3 Globalisation"
+   ]
+  },
+  {
+   "id": "cc726c196e",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Trophy hunting is legal in at least 129 countries and territories – here’s what we know about its impact on wildlife",
+   "url": "https://theconversation.com/trophy-hunting-is-legal-in-at-least-129-countries-and-territories-heres-what-we-know-about-its-impact-on-wildlife-299004",
+   "desc": "A major new report examines the global scale of trophy hunting and what it means for wildlife and local people.",
+   "date": "2026-12-11T14:48+00:00",
+   "th": []
+  },
+  {
+   "id": "b7b7a03995",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
+   "url": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
+   "desc": "A powerful El Niño and human-induced climate change have driven global temperatures to new extremes, with 2027 forecast to be the hottest year on record November 2026 was the first month on record in which global average temperatures exceeded 2°C above pre-industrial levels, a…",
+   "date": "2026-12-14T09:00+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "2c61191ffc",
+   "id": "cdd52ea9b0",
    "src": "NASA Earth Observatory",
    "level": "magazine",
-   "title": "NASA’s Europa Clipper Captures Crescent Earth",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-   "desc": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocit…",
-   "date": "2026-12-09T17:29+00:00",
-   "th": []
+   "title": "A Wet Turnaround for the Four Corners",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "desc": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+   "date": "2026-12-10T05:01+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "b9cc89b502",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "UN land report: Five key takeaways for climate, food, nature and people",
+   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "desc": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;",
+   "date": "2026-12-10T06:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "e181055b70",
@@ -1118,59 +1119,71 @@
    ]
   },
   {
-   "id": "78fbd78b2c",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Travel tips with author Sarah Dunant",
-   "url": "https://geographical.co.uk/travel/travel-tips-with-sarah-dunant",
-   "desc": "Sarah Dunant talks to Victoria Heath about travelling with imagination, Italian history and the value of slowing down.",
-   "date": "2026-12-10T09:00+00:00",
-   "th": []
-  },
-  {
-   "id": "a721b4f090",
+   "id": "69d122c82f",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-   "desc": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascisti…",
-   "date": "2026-12-12T09:00+00:00",
+   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+   "desc": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XL A new permitting law is about to fast-track construction of fossil fuel pipelines in the US, alarming environmental groups. …",
+   "date": "2026-12-14T11:00+00:00",
    "th": [
+    "Topic 6 The carbon cycle and energy security",
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "de1cdc0e5d",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+   "desc": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+   "date": "2026-12-10T11:22+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "3cd23b936e",
+   "id": "c2e61d158b",
    "src": "The Conversation",
    "level": "research",
-   "title": "Flexible timing is the secret to smart EV charging",
-   "url": "https://theconversation.com/flexible-timing-is-the-secret-to-smart-ev-charging-297579",
-   "desc": "If you’re en route somewhere, waiting until 2am for cheaper electricity is not realistic.",
-   "date": "2026-12-09T17:02+00:00",
+   "title": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
+   "url": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761",
+   "desc": "Official definitions of nativeness in the UK are built on a fixed point in time thousands of years in the past.",
+   "date": "2026-12-10T15:25+00:00",
    "th": []
   },
   {
-   "id": "412ebee67f",
-   "src": "Carbon Brief",
+   "id": "d243778b16",
+   "src": "Geographical",
    "level": "magazine",
-   "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-   "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-   "desc": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called&#8230;",
-   "date": "2026-12-08T13:41+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
+   "title": "QUIZ: Physical Geography Trivia",
+   "url": "https://geographical.co.uk/quizzes/quiz-physical-geography-trivia-41",
+   "desc": "How well do you understand the natural forces that shape our planet? Challenge yourself with our physical geography trivia quiz.",
+   "date": "2026-12-13T10:00+00:00",
+   "th": []
   },
   {
-   "id": "ae1f2a80d6",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Why this super El Niño is raising new questions about our changing climate",
-   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-   "desc": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-   "date": "2026-12-10T00:27+00:00",
+   "id": "2c61191ffc",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "NASA’s Europa Clipper Captures Crescent Earth",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "desc": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocit…",
+   "date": "2026-12-09T17:29+00:00",
+   "th": []
+  },
+  {
+   "id": "0ce8157c7f",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+   "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+   "desc": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds&#8230;",
+   "date": "2026-12-09T10:22+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity",
+    "Topic 3 Globalisation",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
@@ -1187,16 +1200,15 @@
    ]
   },
   {
-   "id": "1233d06e8e",
+   "id": "81ba4f0fc4",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-   "desc": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money f…",
-   "date": "2026-12-12T08:45+00:00",
+   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+   "desc": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists At an undisclosed location, in the strictest part of the “strict reserve” of Białowieża Forest, Marta Maziarz probes …",
+   "date": "2026-12-14T05:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
