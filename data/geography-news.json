@@ -1,5 +1,5 @@
 {
- "made": "2026-12-16T17:25+00:00",
+ "made": "2026-12-17T13:31+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 34
+   "n": 32
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 6
+   "n": 8
   },
   {
    "src": "Carbon Brief",
@@ -121,6 +121,73 @@
  ],
  "events": [
   {
+   "id": "gd749fb3073c",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Paraguay",
+   "place": "Paraguay",
+   "lat": -26.83,
+   "lon": -55.83,
+   "date": "2026-12-17T05:06+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323",
+   "desc": "On 11/12/2026, a flood started in Paraguay, lasting until 13/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u6me",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.7 earthquake",
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 52.35,
+   "lon": 178.2,
+   "date": "2026-12-16T21:13+00:00",
+   "mag": 5.7,
+   "depth": 146,
+   "alert": "green",
+   "tsunami": true,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "alaska"
+  },
+  {
+   "id": "gd8f0cfb4b66",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Yani",
+   "place": "Cook Islands",
+   "lat": -10.5,
+   "lon": -165.7,
+   "date": "2026-12-16T18:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "desc": "From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "gdd3741e5b34",
+   "kind": "storm",
+   "src": "GDACS and NASA EONET",
+   "title": "Tropical Cyclone Bertrand",
+   "place": "",
+   "lat": -21.4,
+   "lon": 67.92,
+   "date": "2026-12-16T12:00+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "desc": "From 03/12/2026 to 16/12/2026, a Post-tropical Depression (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "qus7000u6ik",
    "kind": "quake",
    "src": "USGS",
@@ -138,22 +205,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "southeast of easter island"
-  },
-  {
-   "id": "gd8f0cfb4b66",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Yani",
-   "place": "Cook Islands",
-   "lat": -11.4,
-   "lon": -165.2,
-   "date": "2026-12-16T06:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "desc": "From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus7000u6hb",
@@ -192,22 +243,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "japan"
-  },
-  {
-   "id": "gdd3741e5b34",
-   "kind": "storm",
-   "src": "GDACS and NASA EONET",
-   "title": "Tropical Cyclone Bertrand",
-   "place": "",
-   "lat": -21.4,
-   "lon": 67.92,
-   "date": "2026-12-16T00:00+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "desc": "From 03/12/2026 to 16/12/2026, a Post-tropical Depression (maximum wind speed of 243 km/h) BERTRAND-27 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by catego…",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus7000u6e1",
@@ -415,6 +450,22 @@
    ]
   },
   {
+   "id": "eo080f12e18e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D32",
+   "place": "",
+   "lat": -58.1,
+   "lon": -38.62,
+   "date": "2026-12-11T00:00+00:00",
+   "first": "2022-10-21T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
    "id": "eobf510060c6",
    "kind": "ice",
    "src": "NASA EONET · NATICE",
@@ -441,22 +492,6 @@
    "date": "2026-12-11T00:00+00:00",
    "first": "2026-10-09T00:00+00:00",
    "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eob4ed6d25a4",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A76C",
-   "place": "",
-   "lat": -57.28,
-   "lon": -21.77,
-   "date": "2026-12-11T00:00+00:00",
-   "first": "2021-05-28T00:00+00:00",
-   "url": "https://usicecenter.gov/Products/AntarcIcebergs",
    "th": [
     "Topic 2A Glaciated landscapes and change",
     "Topic 6 The carbon cycle and energy security"
@@ -550,6 +585,22 @@
    ]
   },
   {
+   "id": "gdc5406b29bd",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Argentina",
+   "place": "Argentina",
+   "lat": -26.74,
+   "lon": -54.43,
+   "date": "2026-11-29T09:07+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
+   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 14/12/2026 (last update). The flood caused 3 deaths and 1203 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "qus6000ue3p",
    "kind": "quake",
    "src": "USGS",
@@ -630,12 +681,12 @@
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 6.8 earthquake",
-   "place": "105 km NE of Lospalos, Timor Leste",
-   "lat": -7.73,
-   "lon": 127.54,
+   "place": "102 km NE of Lospalos, Timor Leste",
+   "lat": -7.75,
+   "lon": 127.53,
    "date": "2026-11-21T09:42+00:00",
    "mag": 6.8,
-   "depth": 132,
+   "depth": 129,
    "alert": "green",
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij",
@@ -681,25 +732,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "romania"
-  },
-  {
-   "id": "qus7000tymu",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 6.6 earthquake",
-   "place": "144 km WSW of Tual, Indonesia",
-   "lat": -6.04,
-   "lon": 131.51,
-   "date": "2026-11-16T21:11+00:00",
-   "mag": 6.6,
-   "depth": 68,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
   },
   {
    "id": "gd1e7d8ccfd0",
@@ -768,13 +800,62 @@
  ],
  "stories": [
   {
-   "id": "a364ebb9de",
+   "id": "37c6e94a57",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Delight at first peat bog beaver release",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
+   "desc": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
+   "date": "2026-12-17T12:38+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "f1e539e085",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
+   "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
+   "desc": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO, Jensen Huang, as a genius. It got me w…",
+   "date": "2026-12-17T12:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "aeafcc2dd9",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
-   "desc": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of “potentially toxi…",
-   "date": "2026-12-16T14:42+00:00",
+   "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+   "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+   "desc": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans Permission has been granted for “mini-fracking” of gas on the site of a potential bitcoin mining datacentre in a Yorkshire village, despite public opposition and…",
+   "date": "2026-12-17T06:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "f6bcb48726",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "Terra’s Parting Shot",
+   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "desc": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+   "date": "2026-12-17T05:00+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change",
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "9965f1f906",
+   "src": "Carbon Brief",
+   "level": "magazine",
+   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "desc": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including&#8230;",
+   "date": "2026-12-16T23:01+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
@@ -790,18 +871,6 @@
    "th": []
   },
   {
-   "id": "1ae96faf1b",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-   "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-   "desc": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinkin…",
-   "date": "2026-12-16T08:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "ca128970bd",
    "src": "Geographical",
    "level": "magazine",
@@ -811,6 +880,56 @@
    "date": "2026-12-16T08:00+00:00",
    "th": [
     "Topic 1 Tectonic processes and hazards"
+   ]
+  },
+  {
+   "id": "f95daaa798",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "desc": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "date": "2026-12-08T12:00+00:00",
+   "th": [
+    "Topic 8A Health, human rights and intervention",
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "7a69178e02",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "2026 will be UK's hottest year on record",
+   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+   "desc": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "date": "2026-12-17T07:12+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "b7a5c90d51",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
+   "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
+   "desc": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasia arrived in the world on 28 July, with blond hair and eyes and a nose just like thos…",
+   "date": "2026-12-17T05:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "13c1141474",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+   "desc": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy com…",
+   "date": "2026-12-17T05:00+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -837,6 +956,41 @@
    ]
   },
   {
+   "id": "913a23629c",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
+   "url": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
+   "desc": "Scientists had never seen a living smoothtooth blacktip shark. Until they popped up in videos filmed by anglers and divers.",
+   "date": "2026-12-16T11:56+00:00",
+   "th": []
+  },
+  {
+   "id": "b821905256",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Critical climate tipping points identified for Antarctic ice shelves",
+   "url": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
+   "desc": "Two largest floating ice shelves in Antarctica could reach critical climate tipping points in the future, British Antarctic Survey research says&#160; Major ice shelves in Antarctica could weaken as climate change worsens, new research by the British Antarctic Survey has shown…",
+   "date": "2026-12-15T09:00+00:00",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "e1a2510fac",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "desc": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+   "date": "2026-12-08T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
    "id": "0f3cd1985f",
    "src": "BBC Science & Environment",
    "level": "way in",
@@ -849,62 +1003,26 @@
    ]
   },
   {
-   "id": "f95daaa798",
-   "src": "UN News (migration)",
+   "id": "1ae96faf1b",
+   "src": "Guardian Global Development",
    "level": "way in",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "desc": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "date": "2026-12-08T12:00+00:00",
+   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
+   "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
+   "desc": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinkin…",
+   "date": "2026-12-16T08:00+00:00",
    "th": [
-    "Topic 8A Health, human rights and intervention",
     "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "a3838441ba",
+   "id": "6acb6f465d",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "desc": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will em…",
-   "date": "2026-12-16T11:01+00:00",
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "desc": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a …",
+   "date": "2026-12-17T00:01+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "913a23629c",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
-   "url": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
-   "desc": "Scientists had never seen a living smoothtooth blacktip shark. Until they popped up in videos filmed by anglers and divers.",
-   "date": "2026-12-16T11:56+00:00",
-   "th": []
-  },
-  {
-   "id": "cc1e4108de",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
-   "url": "https://www.theguardian.com/global-development/2026/dec/15/the-killings-began-in-guatemalas-rural-areas-now-the-whole-country-is-paying-for-ignoring-them",
-   "desc": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system Marco Zuleta was a firefighter and forest ranger who led tree-planting drives and guarded one of Guatemala’s …",
-   "date": "2026-12-15T11:00+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "b821905256",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Critical climate tipping points identified for Antarctic ice shelves",
-   "url": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
-   "desc": "Two largest floating ice shelves in Antarctica could reach critical climate tipping points in the future, British Antarctic Survey research says&#160; Major ice shelves in Antarctica could weaken as climate change worsens, new research by the British Antarctic Survey has shown…",
-   "date": "2026-12-15T09:00+00:00",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
@@ -932,43 +1050,6 @@
    ]
   },
   {
-   "id": "85418467fb",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-   "desc": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-   "date": "2026-12-15T04:14+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "e1a2510fac",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "desc": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
-   "date": "2026-12-08T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "b6f262ae0e",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-   "desc": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’ A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fi…",
-   "date": "2026-12-16T11:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention",
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "b7a10dc25e",
    "src": "The Conversation",
    "level": "research",
@@ -982,18 +1063,6 @@
    ]
   },
   {
-   "id": "b4ea173290",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-   "desc": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them …",
-   "date": "2026-12-15T05:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
    "id": "180cb68ad4",
    "src": "Geographical",
    "level": "magazine",
@@ -1002,6 +1071,54 @@
    "desc": "Key species such as mackerel, herring and cod are being overfishing in UK waters, new Greenpeace analysis finds The UK Government has consistently set fishing quotas above levels suggested by scientific advice, creating an excess of 886,777 tonnes of fish since 2017—equivalent…",
    "date": "2026-12-15T09:00+00:00",
    "th": []
+  },
+  {
+   "id": "3ba3953d16",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "When harmony crosses borders",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+   "desc": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+   "date": "2026-12-06T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "85418467fb",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+   "desc": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+   "date": "2026-12-15T04:14+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "cc1e4108de",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
+   "url": "https://www.theguardian.com/global-development/2026/dec/15/the-killings-began-in-guatemalas-rural-areas-now-the-whole-country-is-paying-for-ignoring-them",
+   "desc": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system Marco Zuleta was a firefighter and forest ranger who led tree-planting drives and guarded one of Guatemala’s …",
+   "date": "2026-12-15T11:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "a364ebb9de",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+   "desc": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of “potentially toxi…",
+   "date": "2026-12-16T14:42+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "15b37a160d",
@@ -1029,31 +1146,6 @@
    ]
   },
   {
-   "id": "3ba3953d16",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "When harmony crosses borders",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-   "desc": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
-   "date": "2026-12-06T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "99c1edc4ec",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "desc": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions to food supply, as climate breakdown and cyber-attacks pose serious a…",
-   "date": "2026-12-16T07:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "e5c9064bf0",
    "src": "The Conversation",
    "level": "research",
@@ -1062,19 +1154,6 @@
    "desc": "Christmas veg are under pressure as British weather conditions change.",
    "date": "2026-12-14T10:42+00:00",
    "th": []
-  },
-  {
-   "id": "235d6ab9a3",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
-   "url": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
-   "desc": "As the government embraces foreign-owned open-pit mines, rural communities say SilverCorp is polluting the water – and trampling on their cultural identity In Ecuador ’s Bolívar province, between the highlands and the coast, an ancestral Indigenous legend tells of a rock that …",
-   "date": "2026-12-10T13:00+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 4A Regenerating places"
-   ]
   },
   {
    "id": "b1141d212b",
@@ -1089,39 +1168,15 @@
    ]
   },
   {
-   "id": "6448501698",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Twin Cyclones, Opposite Spin",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "desc": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-   "date": "2026-12-11T05:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "b9cc89b502",
-   "src": "Carbon Brief",
-   "level": "magazine",
-   "title": "UN land report: Five key takeaways for climate, food, nature and people",
-   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-   "desc": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.&#8230;",
-   "date": "2026-12-10T06:00+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "0f4a78ef3e",
+   "id": "b4ea173290",
    "src": "Guardian Global Development",
    "level": "way in",
-   "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
-   "url": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
-   "desc": "Armed settlers, encouraged by Daniel Ortega’s deregulation, are violently driving Indigenous people away to exploit protected lands Rumsik* is huddled in the corner of a cafe in San José, Costa Rica, traffic noise rushing in through an open door. Overhead, a ceiling fan thrums…",
-   "date": "2026-12-09T13:00+00:00",
+   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+   "desc": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them …",
+   "date": "2026-12-15T05:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8A Health, human rights and intervention"
    ]
   }
  ]
