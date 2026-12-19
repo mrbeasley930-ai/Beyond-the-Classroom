@@ -1,5 +1,5 @@
 {
- "made": "2026-12-18T13:04+00:00",
+ "made": "2026-12-19T12:35+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 32
+   "n": 36
   },
   {
    "src": "USGS (significant, past month)",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 13
+   "n": 14
   },
   {
    "src": "Carbon Brief",
@@ -116,10 +116,156 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 2
+   "n": 3
   }
  ],
  "events": [
+  {
+   "id": "gdfc1c4f30ea",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Bolivia",
+   "place": "Bolivia",
+   "lat": -14.0,
+   "lon": -65.0,
+   "date": "2026-12-19T09:15+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u78j",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.7 earthquake",
+   "place": "252 km SE of Masohi, Indonesia",
+   "lat": -5.06,
+   "lon": 130.42,
+   "date": "2026-12-19T06:03+00:00",
+   "mag": 5.7,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus7000u78e",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.5 earthquake",
+   "place": "56 km S of Champerico, Guatemala",
+   "lat": 13.78,
+   "lon": -91.91,
+   "date": "2026-12-19T04:56+00:00",
+   "mag": 5.5,
+   "depth": 35,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "guatemala"
+  },
+  {
+   "id": "qus7000u78b",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "45 km SSE of Champerico, Guatemala",
+   "lat": 13.89,
+   "lon": -91.82,
+   "date": "2026-12-19T04:12+00:00",
+   "mag": 5.3,
+   "depth": 35,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "guatemala"
+  },
+  {
+   "id": "qus7000u76p",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.6 earthquake",
+   "place": "244 km N of Saipan, Northern Mariana Islands",
+   "lat": 17.41,
+   "lon": 145.96,
+   "date": "2026-12-18T22:28+00:00",
+   "mag": 5.6,
+   "depth": 113,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "northern mariana islands"
+  },
+  {
+   "id": "qus7000u75e",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.5 earthquake",
+   "place": "central Mid-Atlantic Ridge",
+   "lat": 0.68,
+   "lon": -26.52,
+   "date": "2026-12-18T19:42+00:00",
+   "mag": 5.5,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "central mid-atlantic ridge"
+  },
+  {
+   "id": "gd07ec5d4981",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Israel",
+   "place": "Israel",
+   "lat": 31.67,
+   "lon": 34.58,
+   "date": "2026-12-18T15:23+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
+   "desc": "On 16/12/2026, a flood started in Israel, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u727",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 7.1 earthquake",
+   "place": "East of Hokkaido, Japan",
+   "lat": 44.03,
+   "lon": 147.61,
+   "date": "2026-12-18T12:54+00:00",
+   "mag": 7.1,
+   "depth": 80,
+   "alert": "yellow",
+   "tsunami": true,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "japan"
+  },
   {
    "id": "gdeb47c5ef0a",
    "kind": "flood",
@@ -142,28 +288,12 @@
    "src": "GDACS",
    "title": "Flooding in Ecuador, Indonesia",
    "place": "Ecuador, Indonesia",
-   "lat": -2.19,
-   "lon": -79.89,
+   "lat": -7.46,
+   "lon": 112.43,
    "date": "2026-12-18T11:35+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-   "desc": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gdfc1c4f30ea",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Bolivia",
-   "place": "Bolivia",
-   "lat": -14.0,
-   "lon": -65.0,
-   "date": "2026-12-18T11:34+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 16/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 1 deaths and 67 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -186,25 +316,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "indonesia"
-  },
-  {
-   "id": "qus7000u6ya",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "52 km ENE of Ossora, Russia",
-   "lat": 59.36,
-   "lon": 163.96,
-   "date": "2026-12-18T03:45+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "russia"
   },
   {
    "id": "gd749fb3073c",
@@ -274,25 +385,6 @@
    ]
   },
   {
-   "id": "qus7000u6ik",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "southeast of Easter Island",
-   "lat": -35.98,
-   "lon": -100.74,
-   "date": "2026-12-16T10:53+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "southeast of easter island"
-  },
-  {
    "id": "qus7000u6hb",
    "kind": "quake",
    "src": "USGS",
@@ -350,25 +442,6 @@
    "region": "vanuatu"
   },
   {
-   "id": "qus7000u6bw",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "South Sandwich Islands region",
-   "lat": -60.21,
-   "lon": -27.32,
-   "date": "2026-12-15T14:11+00:00",
-   "mag": 5.2,
-   "depth": 114,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "south sandwich islands"
-  },
-  {
    "id": "qus7000u6a3",
    "kind": "quake",
    "src": "USGS",
@@ -407,25 +480,6 @@
    "region": "russia"
   },
   {
-   "id": "qus7000u62m",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "77 km ENE of Hihifo, Tonga",
-   "lat": -15.69,
-   "lon": -173.13,
-   "date": "2026-12-14T02:09+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "tonga"
-  },
-  {
    "id": "qus7000u61t",
    "kind": "quake",
    "src": "USGS",
@@ -462,44 +516,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "alaska"
-  },
-  {
-   "id": "qus7000u5ws",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "south of the Fiji Islands",
-   "lat": -25.31,
-   "lon": 179.79,
-   "date": "2026-12-12T21:52+00:00",
-   "mag": 5.3,
-   "depth": 514,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "south of the fiji islands"
-  },
-  {
-   "id": "qus7000u5ua",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "199 km NW of Tobelo, Indonesia",
-   "lat": 2.8,
-   "lon": 126.57,
-   "date": "2026-12-12T11:20+00:00",
-   "mag": 5.4,
-   "depth": 51,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
   },
   {
    "id": "eo08edaa62e1",
@@ -585,8 +601,8 @@
    "src": "USGS",
    "title": "Magnitude 6.4 earthquake",
    "place": "Fiji region",
-   "lat": -21.83,
-   "lon": -179.64,
+   "lat": -21.88,
+   "lon": -179.65,
    "date": "2026-12-04T22:15+00:00",
    "mag": 6.4,
    "depth": 571,
@@ -609,7 +625,7 @@
    "date": "2026-12-02T08:19+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 03/12/2026 (last update). The flood caused 0 deaths and 30403 displaced .",
+   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 16/12/2026 (last update). The flood caused 0 deaths and 41467 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -678,7 +694,7 @@
    "date": "2026-11-29T09:07+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 14/12/2026 (last update). The flood caused 3 deaths and 1203 displaced .",
+   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 15/12/2026 (last update). The flood caused 3 deaths and 1591 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -880,15 +896,40 @@
  ],
  "stories": [
   {
-   "id": "bb8d46d14f",
+   "id": "17cdd019e5",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "desc": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly …",
+   "date": "2026-12-19T06:49+00:00",
+   "th": [
+    "Topic 1 Tectonic processes and hazards",
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "c9ddf6fa4d",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Eight people die as floods hit Tanzanian capital",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "desc": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-   "date": "2026-12-18T12:34+00:00",
+   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+   "desc": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+   "date": "2026-12-19T01:58+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 3 Globalisation"
+   ]
+  },
+  {
+   "id": "7db5a76b3a",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "One of the largest ocean fish is returning to British waters after decades – an expert explains why",
+   "url": "https://theconversation.com/one-of-the-largest-ocean-fish-is-returning-to-british-waters-after-decades-an-expert-explains-why-297709",
+   "desc": "One of the fastest fish in the ocean, the bluefin tuna disappeared from around the UK coast for decades.",
+   "date": "2026-12-18T15:25+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change"
    ]
   },
   {
@@ -904,29 +945,15 @@
    ]
   },
   {
-   "id": "705e8d6ab6",
-   "src": "Guardian Environment",
+   "id": "322b73e613",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "desc": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The…",
-   "date": "2026-12-18T11:17+00:00",
+   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+   "desc": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+   "date": "2026-12-18T12:00+00:00",
    "th": [
-    "Topic 1 Tectonic processes and hazards",
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "38379b4338",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Dune’s vision of engineering the climate is a relic from the 1960s – when humans thought they were still in control",
-   "url": "https://theconversation.com/dunes-vision-of-engineering-the-climate-is-a-relic-from-the-1960s-when-humans-thought-they-were-still-in-control-299341",
-   "desc": "The later Dune novels imagine a planet deliberately transformed by humans, and the social upheaval of living through a fast-changing climate.",
-   "date": "2026-12-18T09:58+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -964,28 +991,39 @@
    ]
   },
   {
-   "id": "f95daaa798",
-   "src": "UN News (migration)",
+   "id": "d1931feff1",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "desc": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "date": "2026-12-08T12:00+00:00",
+   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+   "desc": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop…",
+   "date": "2026-12-18T19:00+00:00",
    "th": [
-    "Topic 8A Health, human rights and intervention",
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "51dc4020d1",
+   "id": "8da0d76881",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Volunteer 'goat checkers' wanted in city park",
-   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-   "desc": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-   "date": "2026-12-18T11:27+00:00",
+   "title": "At least 21 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "desc": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "date": "2026-12-18T17:01+00:00",
    "th": [
-    "Topic 4A Regenerating places"
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "38379b4338",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Dune’s vision of engineering the climate is a relic from the 1960s – when humans thought they were still in control",
+   "url": "https://theconversation.com/dunes-vision-of-engineering-the-climate-is-a-relic-from-the-1960s-when-humans-thought-they-were-still-in-control-299341",
+   "desc": "The later Dune novels imagine a planet deliberately transformed by humans, and the social upheaval of living through a fast-changing climate.",
+   "date": "2026-12-18T09:58+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1001,27 +1039,17 @@
    ]
   },
   {
-   "id": "f3af22ff9e",
-   "src": "Guardian Environment",
+   "id": "f95daaa798",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
-   "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
-   "desc": "In this week’s newsletter: From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse. Our leaders are still woefully unprepared • Don’t get Down to Earth delivered to your inbox? Sign up here Since the UK government launched its Be…",
-   "date": "2026-12-18T07:00+00:00",
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "desc": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "date": "2026-12-08T12:00+00:00",
    "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8A Health, human rights and intervention",
+    "Topic 8B Migration, identity and sovereignty"
    ]
-  },
-  {
-   "id": "7f6e940218",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
-   "url": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
-   "desc": "Decorator crabs will use all sorts of materials to cover their shells.",
-   "date": "2026-12-17T13:50+00:00",
-   "th": []
   },
   {
    "id": "f6bcb48726",
@@ -1042,7 +1070,7 @@
    "level": "way in",
    "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
    "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
-   "desc": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasia arrived in the world on 28 July, with blond hair and eyes and a nose just like thos…",
+   "desc": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasiia arrived in the world on 28 July, with blond hair and eyes and a nose just like tho…",
    "date": "2026-12-17T05:00+00:00",
    "th": [
     "Topic 7 Superpowers"
@@ -1061,28 +1089,41 @@
    ]
   },
   {
-   "id": "e1a2510fac",
-   "src": "UN News (migration)",
+   "id": "705e8d6ab6",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "desc": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
-   "date": "2026-12-08T12:00+00:00",
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "desc": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The…",
+   "date": "2026-12-18T11:17+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 1 Tectonic processes and hazards",
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 7 Superpowers"
    ]
   },
   {
-   "id": "2d592c2dac",
+   "id": "bb8d46d14f",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Heath's restoration to 'cut fire and flood risk'",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-   "desc": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-   "date": "2026-12-18T06:15+00:00",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "desc": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "date": "2026-12-18T12:34+00:00",
    "th": [
+    "Topic 4A Regenerating places",
     "Topic 5 The water cycle and water insecurity"
    ]
+  },
+  {
+   "id": "7f6e940218",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
+   "url": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
+   "desc": "Decorator crabs will use all sorts of materials to cover their shells.",
+   "date": "2026-12-17T13:50+00:00",
+   "th": []
   },
   {
    "id": "9965f1f906",
@@ -1097,27 +1138,16 @@
    ]
   },
   {
-   "id": "df042003b7",
-   "src": "Guardian Environment",
+   "id": "e1a2510fac",
+   "src": "UN News (migration)",
    "level": "way in",
-   "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-   "desc": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued a…",
-   "date": "2026-12-18T06:00+00:00",
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "desc": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+   "date": "2026-12-08T12:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8B Migration, identity and sovereignty"
    ]
-  },
-  {
-   "id": "23188f44b9",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Christmas lights could be turned down and used differently to help protect night skies",
-   "url": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413",
-   "desc": "Festive lighting could be shaded, in smaller areas or used differently to protect wildlife.",
-   "date": "2026-12-16T13:54+00:00",
-   "th": []
   },
   {
    "id": "b380fd94a4",
@@ -1154,37 +1184,38 @@
    ]
   },
   {
-   "id": "8da0d76881",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "desc": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "date": "2026-12-17T20:51+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "15afffa1ab",
+   "id": "f3af22ff9e",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-   "desc": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have accused the South …",
-   "date": "2026-12-18T05:48+00:00",
+   "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
+   "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+   "desc": "In this week’s newsletter: From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse. Our leaders are still woefully unprepared • Don’t get Down to Earth delivered to your inbox? Sign up here Since the UK government launched its Be…",
+   "date": "2026-12-18T07:00+00:00",
    "th": [
-    "Topic 4B Diverse places"
+    "Topic 3 Globalisation",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "913a23629c",
+   "id": "51dc4020d1",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Volunteer 'goat checkers' wanted in city park",
+   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+   "desc": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
+   "date": "2026-12-18T11:27+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "23188f44b9",
    "src": "The Conversation",
    "level": "research",
-   "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
-   "url": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
-   "desc": "Scientists had never seen a living smoothtooth blacktip shark. Until they popped up in videos filmed by anglers and divers.",
-   "date": "2026-12-16T11:56+00:00",
+   "title": "Christmas lights could be turned down and used differently to help protect night skies",
+   "url": "https://theconversation.com/christmas-lights-could-be-turned-down-and-used-differently-to-help-protect-night-skies-298413",
+   "desc": "Festive lighting could be shaded, in smaller areas or used differently to protect wildlife.",
+   "date": "2026-12-16T13:54+00:00",
    "th": []
   },
   {
@@ -1223,27 +1254,27 @@
    ]
   },
   {
-   "id": "1c3f7530ff",
-   "src": "BBC Science & Environment",
+   "id": "df042003b7",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "date": "2026-12-17T16:38+00:00",
+   "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+   "desc": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued a…",
+   "date": "2026-12-18T06:00+00:00",
    "th": [
+    "Topic 5 The water cycle and water insecurity",
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "a179c67c12",
-   "src": "Guardian Environment",
+   "id": "2d592c2dac",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Crack in California cliffside amid record tides prompts emergency repair work",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
-   "desc": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s …",
-   "date": "2026-12-18T00:04+00:00",
+   "title": "Heath's restoration to 'cut fire and flood risk'",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+   "desc": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
+   "date": "2026-12-18T06:15+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
    ]
   },
@@ -1257,6 +1288,18 @@
    "date": "2026-12-15T05:00+00:00",
    "th": [
     "Topic 8A Health, human rights and intervention"
+   ]
+  },
+  {
+   "id": "1c3f7530ff",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "date": "2026-12-17T16:38+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   }
  ]
