@@ -1,5 +1,5 @@
 {
- "made": "2026-12-19T12:35+00:00",
+ "made": "2026-12-20T12:40+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 36
+   "n": 34
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 23
+   "n": 21
   },
   {
    "src": "NASA EONET",
@@ -116,10 +116,26 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 3
+   "n": 1
   }
  ],
  "events": [
+  {
+   "id": "gd7c9df240c1",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Italy",
+   "place": "Italy",
+   "lat": 44.41,
+   "lon": 9.16,
+   "date": "2026-12-20T10:06+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+   "desc": "On 17/12/2026, a flood started in Italy, lasting until 19/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
   {
    "id": "gdfc1c4f30ea",
    "kind": "flood",
@@ -128,13 +144,70 @@
    "place": "Bolivia",
    "lat": -14.0,
    "lon": -65.0,
-   "date": "2026-12-19T09:15+00:00",
+   "date": "2026-12-20T10:01+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
    "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
+  },
+  {
+   "id": "qus7000u7ea",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "northern Mid-Atlantic Ridge",
+   "lat": 45.95,
+   "lon": -27.62,
+   "date": "2026-12-20T08:56+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "northern mid-atlantic ridge"
+  },
+  {
+   "id": "qus7000u7ci",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.8 earthquake",
+   "place": "South Sandwich Islands region",
+   "lat": -60.93,
+   "lon": -23.23,
+   "date": "2026-12-20T01:00+00:00",
+   "mag": 5.8,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "south sandwich islands"
+  },
+  {
+   "id": "qus7000u7bn",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.8 earthquake",
+   "place": "34 km ESE of Erciş, Turkey",
+   "lat": 38.91,
+   "lon": 43.73,
+   "date": "2026-12-19T21:36+00:00",
+   "mag": 5.8,
+   "depth": 10,
+   "alert": "yellow",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "turkey"
   },
   {
    "id": "qus7000u78j",
@@ -175,25 +248,6 @@
    "region": "guatemala"
   },
   {
-   "id": "qus7000u78b",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "45 km SSE of Champerico, Guatemala",
-   "lat": 13.89,
-   "lon": -91.82,
-   "date": "2026-12-19T04:12+00:00",
-   "mag": 5.3,
-   "depth": 35,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "guatemala"
-  },
-  {
    "id": "qus7000u76p",
    "kind": "quake",
    "src": "USGS",
@@ -218,8 +272,8 @@
    "src": "USGS",
    "title": "Magnitude 5.5 earthquake",
    "place": "central Mid-Atlantic Ridge",
-   "lat": 0.68,
-   "lon": -26.52,
+   "lat": 0.78,
+   "lon": -26.54,
    "date": "2026-12-18T19:42+00:00",
    "mag": 5.5,
    "depth": 10,
@@ -288,8 +342,8 @@
    "src": "GDACS",
    "title": "Flooding in Ecuador, Indonesia",
    "place": "Ecuador, Indonesia",
-   "lat": -7.46,
-   "lon": 112.43,
+   "lat": -1.69,
+   "lon": 120.81,
    "date": "2026-12-18T11:35+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
@@ -316,6 +370,54 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "indonesia"
+  },
+  {
+   "id": "eoda2b104ae7",
+   "kind": "ice",
+   "src": "NASA EONET · BYU_ICE",
+   "title": "Iceberg B22A",
+   "place": "",
+   "lat": -69.36,
+   "lon": 161.99,
+   "date": "2026-12-18T00:00+00:00",
+   "first": "2011-08-30T00:00+00:00",
+   "url": "http://www.scp.byu.edu/data/iceberg/ascat/b22a.ascat",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo4fb1a3286c",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D35",
+   "place": "",
+   "lat": -60.25,
+   "lon": -42.75,
+   "date": "2026-12-18T00:00+00:00",
+   "first": "2024-01-11T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo080f12e18e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D32",
+   "place": "",
+   "lat": -56.86,
+   "lon": -38.96,
+   "date": "2026-12-18T00:00+00:00",
+   "first": "2022-10-21T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "gd749fb3073c",
@@ -423,44 +525,6 @@
    "region": "japan"
   },
   {
-   "id": "qus7000u6e1",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "24 km NW of Norsup, Vanuatu",
-   "lat": -15.92,
-   "lon": 167.22,
-   "date": "2026-12-15T19:12+00:00",
-   "mag": 5.3,
-   "depth": 34,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "vanuatu"
-  },
-  {
-   "id": "qus7000u6a3",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "52 km ENE of Ossora, Russia",
-   "lat": 59.38,
-   "lon": 163.95,
-   "date": "2026-12-15T06:21+00:00",
-   "mag": 5.3,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "russia"
-  },
-  {
    "id": "qus7000u63y",
    "kind": "quake",
    "src": "USGS",
@@ -533,54 +597,6 @@
    ]
   },
   {
-   "id": "eo080f12e18e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D32",
-   "place": "",
-   "lat": -58.1,
-   "lon": -38.62,
-   "date": "2026-12-11T00:00+00:00",
-   "first": "2022-10-21T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eobf510060c6",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A85",
-   "place": "",
-   "lat": -53.76,
-   "lon": -44.02,
-   "date": "2026-12-11T00:00+00:00",
-   "first": "2025-02-21T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo7f33136e3b",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg B52",
-   "place": "",
-   "lat": -74.01,
-   "lon": -131.38,
-   "date": "2026-12-11T00:00+00:00",
-   "first": "2026-10-09T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "eo89e0b2653b",
    "kind": "volcano",
    "src": "NASA EONET · SIVolcano",
@@ -620,8 +636,8 @@
    "src": "GDACS",
    "title": "Flooding in Paraguay",
    "place": "Paraguay",
-   "lat": -26.47,
-   "lon": -57.11,
+   "lat": -25.27,
+   "lon": -57.49,
    "date": "2026-12-02T08:19+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
@@ -681,22 +697,6 @@
    "url": "https://volcano.si.edu/volcano.cfm?vn=257100",
    "th": [
     "Topic 1 Tectonic processes and hazards"
-   ]
-  },
-  {
-   "id": "gdc5406b29bd",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Argentina",
-   "place": "Argentina",
-   "lat": -26.74,
-   "lon": -54.43,
-   "date": "2026-11-29T09:07+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305",
-   "desc": "On 26/11/2026, a flood started in Argentina, lasting until 15/12/2026 (last update). The flood caused 3 deaths and 1591 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
@@ -896,28 +896,50 @@
  ],
  "stories": [
   {
-   "id": "17cdd019e5",
+   "id": "1abc7da9c7",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "QUIZ: Human Geography Trivia",
+   "url": "https://geographical.co.uk/news/quiz-human-geography-trivia-15",
+   "desc": "How well do you understand the relationship between people, places and the world around us? Put your knowledge to the test with our latest human geography trivia quiz.",
+   "date": "2026-12-20T10:00+00:00",
+   "th": []
+  },
+  {
+   "id": "334380b7d7",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "desc": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly …",
-   "date": "2026-12-19T06:49+00:00",
+   "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "desc": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say…",
+   "date": "2026-12-20T06:00+00:00",
    "th": [
-    "Topic 1 Tectonic processes and hazards",
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "7a1e7e097f",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Wales' longest drought in 20 years comes to an end",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+   "desc": "Parts of the country were under drought status for a total of 148 days.",
+   "date": "2026-12-19T19:17+00:00",
+   "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "c9ddf6fa4d",
-   "src": "BBC Science & Environment",
+   "id": "15ef6016a9",
+   "src": "Guardian Global Development",
    "level": "way in",
-   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-   "desc": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-   "date": "2026-12-19T01:58+00:00",
+   "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
+   "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
+   "desc": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They exacerbate it. Alongside the suffering w…",
+   "date": "2026-12-19T13:00+00:00",
    "th": [
-    "Topic 3 Globalisation"
+    "Topic 4A Regenerating places",
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
@@ -967,18 +989,6 @@
    "th": []
   },
   {
-   "id": "f1e539e085",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
-   "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
-   "desc": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO, Jensen Huang, as a genius. It got me w…",
-   "date": "2026-12-17T12:00+00:00",
-   "th": [
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
    "id": "ff5550c161",
    "src": "Geographical",
    "level": "magazine",
@@ -991,15 +1001,15 @@
    ]
   },
   {
-   "id": "d1931feff1",
+   "id": "ce86e9eb33",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-   "desc": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop…",
-   "date": "2026-12-18T19:00+00:00",
+   "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "desc": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after…",
+   "date": "2026-12-20T03:07+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 4A Regenerating places"
    ]
   },
   {
@@ -1012,6 +1022,18 @@
    "date": "2026-12-18T17:01+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "f1e539e085",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
+   "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
+   "desc": "My analysis of the president’s words reveals a shocking picture of racist sexism that has set back women’s public standing President Trump loves geniuses. In recent weeks, as the Nvidia scandal exploded, Trump protectively hailed its CEO, Jensen Huang, as a genius. It got me w…",
+   "date": "2026-12-17T12:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
    ]
   },
   {
@@ -1039,19 +1061,6 @@
    ]
   },
   {
-   "id": "f95daaa798",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "desc": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-   "date": "2026-12-08T12:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention",
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "f6bcb48726",
    "src": "NASA Earth Observatory",
    "level": "magazine",
@@ -1062,18 +1071,6 @@
    "th": [
     "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "b7a5c90d51",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
-   "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
-   "desc": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasiia arrived in the world on 28 July, with blond hair and eyes and a nose just like tho…",
-   "date": "2026-12-17T05:00+00:00",
-   "th": [
-    "Topic 7 Superpowers"
    ]
   },
   {
@@ -1089,17 +1086,16 @@
    ]
   },
   {
-   "id": "705e8d6ab6",
+   "id": "befb144b51",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "desc": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The…",
-   "date": "2026-12-18T11:17+00:00",
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "desc": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or ev…",
+   "date": "2026-12-19T23:43+00:00",
    "th": [
-    "Topic 1 Tectonic processes and hazards",
     "Topic 5 The water cycle and water insecurity",
-    "Topic 7 Superpowers"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1113,6 +1109,18 @@
    "th": [
     "Topic 4A Regenerating places",
     "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "b7a5c90d51",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
+   "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
+   "desc": "About 5,000 Ukrainian servicemen have frozen their sperm in case they don’t return from defending their country. Here, two women tell their stories • Photographs by Antonio Faccilongo Anastasiia arrived in the world on 28 July, with blond hair and eyes and a nose just like tho…",
+   "date": "2026-12-17T05:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
    ]
   },
   {
@@ -1138,18 +1146,6 @@
    ]
   },
   {
-   "id": "e1a2510fac",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "desc": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
-   "date": "2026-12-08T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "b380fd94a4",
    "src": "NASA Earth Observatory",
    "level": "magazine",
@@ -1158,18 +1154,6 @@
    "desc": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
    "date": "2026-12-16T05:01+00:00",
    "th": []
-  },
-  {
-   "id": "1ae96faf1b",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-   "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-   "desc": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinkin…",
-   "date": "2026-12-16T08:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
   },
   {
    "id": "7f666f5f81",
@@ -1197,15 +1181,27 @@
    ]
   },
   {
-   "id": "51dc4020d1",
+   "id": "1c3f7530ff",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Volunteer 'goat checkers' wanted in city park",
-   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-   "desc": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-   "date": "2026-12-18T11:27+00:00",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "date": "2026-12-17T16:38+00:00",
    "th": [
-    "Topic 4A Regenerating places"
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "1ae96faf1b",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
+   "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
+   "desc": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinkin…",
+   "date": "2026-12-16T08:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -1229,6 +1225,19 @@
    "th": []
   },
   {
+   "id": "a179c67c12",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Crack in California cliffside amid record tides prompts emergency repair work",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
+   "desc": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s …",
+   "date": "2026-12-18T00:04+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change",
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "cc1e4108de",
    "src": "Guardian Global Development",
    "level": "way in",
@@ -1238,68 +1247,6 @@
    "date": "2026-12-15T11:00+00:00",
    "th": [
     "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "b821905256",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Critical climate tipping points identified for Antarctic ice shelves",
-   "url": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
-   "desc": "Two largest floating ice shelves in Antarctica could reach critical climate tipping points in the future, British Antarctic Survey research says&#160; Major ice shelves in Antarctica could weaken as climate change worsens, new research by the British Antarctic Survey has shown…",
-   "date": "2026-12-15T09:00+00:00",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "df042003b7",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-   "desc": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued a…",
-   "date": "2026-12-18T06:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "2d592c2dac",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Heath's restoration to 'cut fire and flood risk'",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-   "desc": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-   "date": "2026-12-18T06:15+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "b4ea173290",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-   "desc": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them …",
-   "date": "2026-12-15T05:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
-   "id": "1c3f7530ff",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "date": "2026-12-17T16:38+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
    ]
   }
  ]
