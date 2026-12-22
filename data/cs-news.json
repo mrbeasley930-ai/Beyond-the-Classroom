@@ -1,5 +1,5 @@
 {
- "made": "2026-12-21T16:22+00:00",
+ "made": "2026-12-22T14:40+00:00",
  "themes": [
   "1.1 Processors and hardware",
   "1.2 Software and development",
@@ -44,7 +44,7 @@
    "level": "magazine",
    "line": "Quanta Magazine, computer science: theory, algorithms, AI research",
    "ok": true,
-   "n": 0
+   "n": 1
   },
   {
    "src": "Raspberry Pi Foundation",
@@ -72,7 +72,7 @@
    "level": "research",
    "line": "Massachusetts Institute of Technology research news, computing",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "src": "ScienceDaily",
@@ -84,45 +84,68 @@
  ],
  "stories": [
   {
-   "id": "28a1b3b04d",
-   "src": "BBC Technology",
-   "level": "way in",
-   "kind": "story",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "date": "2026-12-21T15:54+00:00",
-   "th": [
-    "1.1 Processors and hardware",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "e47dd80c0b",
+   "id": "6c884f0175",
    "src": "Computerphile",
    "level": "way in",
    "kind": "video",
-   "title": "Privilege Escalation - Computerphile",
-   "url": "https://www.youtube.com/shorts/-ljVR0gZx0k",
-   "desc": "Check out the main video: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. M…",
-   "date": "2026-12-21T13:00+00:00",
+   "title": "Compare and Swap Operation - Computerphile",
+   "url": "https://www.youtube.com/watch?v=EDdq_dva6Mo",
+   "desc": "Parking two cars in the same parking space? Not a good idea - neither is trying to write two pieces of info to the same memory address. Matt shows us the Compare and Swap operation, giving you a lock-free way for multiple processes to work on the same data. Computerphile is su…",
+   "date": "2026-12-22T14:00+00:00",
    "th": [
+    "1.1 Processors and hardware",
     "1.3 Networks and the web"
    ]
   },
   {
-   "id": "47c7c45bfd",
+   "id": "b59bd55038",
    "src": "IEEE Spectrum",
    "level": "magazine",
    "kind": "story",
-   "title": "The Top 5 Computing Stories of 2026",
-   "url": "https://spectrum.ieee.org/top-computing-news-stories-2026",
-   "desc": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a re-design of the chips, memory, and data center hardwar…",
-   "date": "2026-12-20T14:00+00:00",
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "url": "https://spectrum.ieee.org/recurrent-neural-network",
+   "desc": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method c…",
+   "date": "2026-12-22T14:00+00:00",
    "th": [
-    "1.1 Processors and hardware",
-    "1.2 Software and development"
+    "1.5 AI and automation"
    ]
+  },
+  {
+   "id": "2f219fe512",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "desc": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+   "date": "2026-12-22T10:00+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "1d5a3701ea",
+   "src": "BBC Technology",
+   "level": "way in",
+   "kind": "story",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "date": "2026-12-21T22:46+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "45a6ab484b",
+   "src": "Quanta",
+   "level": "magazine",
+   "kind": "story",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "desc": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Ma…",
+   "date": "2026-12-21T16:25+00:00",
+   "th": []
   },
   {
    "id": "e54136d5a5",
@@ -148,19 +171,6 @@
    "date": "2026-12-18T22:55+00:00",
    "th": [
     "1.3 Databases and data"
-   ]
-  },
-  {
-   "id": "d8807327ce",
-   "src": "MIT News",
-   "level": "research",
-   "kind": "story",
-   "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-   "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
-   "desc": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
-   "date": "2026-12-18T18:55+00:00",
-   "th": [
-    "1.5 Law and ethics"
    ]
   },
   {
@@ -191,14 +201,175 @@
    ]
   },
   {
-   "id": "1d5a3701ea",
+   "id": "af21e45cd0",
+   "src": "Computerphile",
+   "level": "way in",
+   "kind": "video",
+   "title": "The Microsoft \"Whoopsie\" - Computerphile",
+   "url": "https://www.youtube.com/shorts/KnqFNr87ceo",
+   "desc": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https…",
+   "date": "2026-12-22T13:00+00:00",
+   "th": [
+    "1.3 Networks and the web"
+   ]
+  },
+  {
+   "id": "9ec3232ffe",
+   "src": "IEEE Spectrum",
+   "level": "magazine",
+   "kind": "story",
+   "title": "India’s Voter Roll Digitization Tests the Limits of Trust in Tech",
+   "url": "https://spectrum.ieee.org/india-sir-voter-rolls-algorithms",
+   "desc": "Youth-led protests across India in recent months have focused on concerns about the integrity of the country’s recent voter roll revisions . Political parties have asked that the so-called Special Intensive Revision (SIR) be scrapped, and critics have claimed that the SIR is a…",
+   "date": "2026-12-22T13:00+00:00",
+   "th": [
+    "1.2 Software and development",
+    "1.3 Networks and the web"
+   ]
+  },
+  {
+   "id": "d8807327ce",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+   "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+   "desc": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
+   "date": "2026-12-18T18:55+00:00",
+   "th": [
+    "1.5 Law and ethics"
+   ]
+  },
+  {
+   "id": "424ce04dec",
    "src": "BBC Technology",
    "level": "way in",
    "kind": "story",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "date": "2026-12-21T14:53+00:00",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "date": "2026-12-21T20:46+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "4147fbfba0",
+   "src": "ScienceDaily",
+   "level": "research",
+   "kind": "story",
+   "title": "A 72-year-old invention could unlock more powerful quantum computers",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "desc": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The dev…",
+   "date": "2026-12-19T14:11+00:00",
+   "th": [
+    "1.1 Processors and hardware"
+   ]
+  },
+  {
+   "id": "23e05a0a59",
+   "src": "Ars Technica",
+   "level": "magazine",
+   "kind": "story",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "desc": "The NemesIIS fallout is still very much in play.",
+   "date": "2026-12-14T21:38+00:00",
+   "th": [
+    "1.2 Software and development",
+    "1.3 Security and encryption"
+   ]
+  },
+  {
+   "id": "f2594bf496",
+   "src": "Raspberry Pi Foundation",
+   "level": "way in",
+   "kind": "story",
+   "title": "Teaching computing in low-resource settings: Join the research seminar mini-series",
+   "url": "https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/",
+   "desc": "For the last six years, once a month, we have hosted an online seminar sharing computing education research. We usually organise the seminars as year-long series with changing themes. In 2026, our theme was ‘Applied AI: Teaching about AI across the curriculum’ and in 2025 it w…",
+   "date": "2026-12-14T16:25+00:00",
+   "th": [
+    "1.3 Databases and data",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "4856873ef3",
+   "src": "The Conversation",
+   "level": "way in",
+   "kind": "story",
+   "title": "The quantum internet is coming – here’s what it will do and why we need it",
+   "url": "https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645",
+   "desc": "Recent research shows that the quantum and conventional internet could use the same infrastructure.",
+   "date": "2026-12-16T13:04+00:00",
+   "th": [
+    "1.3 Networks and the web"
+   ]
+  },
+  {
+   "id": "e47dd80c0b",
+   "src": "Computerphile",
+   "level": "way in",
+   "kind": "video",
+   "title": "Privilege Escalation - Computerphile",
+   "url": "https://www.youtube.com/shorts/-ljVR0gZx0k",
+   "desc": "Check out the main video: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. M…",
+   "date": "2026-12-21T13:00+00:00",
+   "th": [
+    "1.3 Networks and the web"
+   ]
+  },
+  {
+   "id": "47c7c45bfd",
+   "src": "IEEE Spectrum",
+   "level": "magazine",
+   "kind": "story",
+   "title": "The Top 5 Computing Stories of 2026",
+   "url": "https://spectrum.ieee.org/top-computing-news-stories-2026",
+   "desc": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a redesign of the chips, memory, and data center hardware…",
+   "date": "2026-12-20T14:00+00:00",
+   "th": [
+    "1.1 Processors and hardware",
+    "1.2 Software and development"
+   ]
+  },
+  {
+   "id": "4f53b7c642",
+   "src": "MIT News",
+   "level": "research",
+   "kind": "story",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "desc": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "date": "2026-12-17T21:00+00:00",
+   "th": [
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "28a1b3b04d",
+   "src": "BBC Technology",
+   "level": "way in",
+   "kind": "story",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "date": "2026-12-21T15:54+00:00",
+   "th": [
+    "1.1 Processors and hardware",
+    "1.5 AI and automation"
+   ]
+  },
+  {
+   "id": "bb05b56bdc",
+   "src": "ScienceDaily",
+   "level": "research",
+   "kind": "story",
+   "title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "desc": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screen…",
+   "date": "2026-12-18T12:53+00:00",
    "th": [
     "1.5 AI and automation"
    ]
@@ -231,70 +402,16 @@
    ]
   },
   {
-   "id": "4147fbfba0",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "A 72-year-old invention could unlock more powerful quantum computers",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-   "desc": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The dev…",
-   "date": "2026-12-19T14:11+00:00",
-   "th": [
-    "1.1 Processors and hardware"
-   ]
-  },
-  {
-   "id": "23e05a0a59",
-   "src": "Ars Technica",
-   "level": "magazine",
-   "kind": "story",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "desc": "The NemesIIS fallout is still very much in play.",
-   "date": "2026-12-14T21:38+00:00",
-   "th": [
-    "1.2 Software and development",
-    "1.3 Security and encryption"
-   ]
-  },
-  {
-   "id": "4f53b7c642",
+   "id": "7f52488a4b",
    "src": "MIT News",
    "level": "research",
    "kind": "story",
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-   "desc": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-   "date": "2026-12-17T21:00+00:00",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "desc": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+   "date": "2026-12-14T18:00+00:00",
    "th": [
     "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "f2594bf496",
-   "src": "Raspberry Pi Foundation",
-   "level": "way in",
-   "kind": "story",
-   "title": "Teaching computing in low-resource settings: Join the research seminar mini-series",
-   "url": "https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/",
-   "desc": "For the last six years, once a month, we have hosted an online seminar sharing computing education research. We usually organise the seminars as year-long series with changing themes. In 2026, our theme was ‘Applied AI: Teaching about AI across the curriculum’ and in 2025 it w…",
-   "date": "2026-12-14T16:25+00:00",
-   "th": [
-    "1.3 Databases and data",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "4856873ef3",
-   "src": "The Conversation",
-   "level": "way in",
-   "kind": "story",
-   "title": "The quantum internet is coming – here’s what it will do and why we need it",
-   "url": "https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645",
-   "desc": "Recent research shows that the quantum and conventional internet could use the same infrastructure.",
-   "date": "2026-12-16T13:04+00:00",
-   "th": [
-    "1.3 Networks and the web"
    ]
   },
   {
@@ -311,55 +428,14 @@
    ]
   },
   {
-   "id": "069def4ba8",
-   "src": "Computerphile",
-   "level": "way in",
-   "kind": "video",
-   "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
-   "url": "https://www.youtube.com/shorts/EHzi9AIwm7I",
-   "desc": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street. Learn more about them (and exciting career opportuni…",
-   "date": "2026-12-18T15:30+00:00",
-   "th": [
-    "1.2 Software and development",
-    "1.3 Networks and the web"
-   ]
-  },
-  {
-   "id": "ad3a04f96b",
-   "src": "IEEE Spectrum",
-   "level": "magazine",
-   "kind": "story",
-   "title": "The Solution to AI Slop Code May Be Formal Verification",
-   "url": "https://spectrum.ieee.org/formal-verification-code",
-   "desc": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while ha…",
-   "date": "2026-12-16T16:00+00:00",
-   "th": [
-    "1.2 Software and development",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "bb05b56bdc",
+   "id": "7e00d8fcc9",
    "src": "ScienceDaily",
    "level": "research",
    "kind": "story",
-   "title": "AI could spot early signs of Alzheimer’s in under a minute",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-   "desc": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screen…",
-   "date": "2026-12-18T12:53+00:00",
-   "th": [
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "7f52488a4b",
-   "src": "MIT News",
-   "level": "research",
-   "kind": "story",
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "desc": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-   "date": "2026-12-14T18:00+00:00",
+   "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "desc": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the …",
+   "date": "2026-12-15T13:24+00:00",
    "th": [
     "1.5 AI and automation"
    ]
@@ -373,46 +449,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
    "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
    "date": "2026-12-19T23:05+00:00",
-   "th": [
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "8b493b87f9",
-   "src": "Computerphile",
-   "level": "way in",
-   "kind": "video",
-   "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
-   "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA",
-   "desc": "Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the \"Dirty Wrap\" exploit—a local privilege escalation vulnerability. Learn how a bug in the Linux kernel's TLS module allows attackers to overwrite file …",
-   "date": "2026-12-18T15:15+00:00",
-   "th": [
-    "1.2 Software and development"
-   ]
-  },
-  {
-   "id": "607c8c4371",
-   "src": "IEEE Spectrum",
-   "level": "magazine",
-   "kind": "story",
-   "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-   "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-   "desc": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing…",
-   "date": "2026-12-12T14:00+00:00",
-   "th": [
-    "1.1 Processors and hardware",
-    "1.5 AI and automation"
-   ]
-  },
-  {
-   "id": "7e00d8fcc9",
-   "src": "ScienceDaily",
-   "level": "research",
-   "kind": "story",
-   "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-   "desc": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the …",
-   "date": "2026-12-15T13:24+00:00",
    "th": [
     "1.5 AI and automation"
    ]
@@ -441,19 +477,6 @@
    "date": "2026-12-18T15:20+00:00",
    "th": [
     "1.5 Law and ethics"
-   ]
-  },
-  {
-   "id": "9ae56c3237",
-   "src": "BBC Technology",
-   "level": "way in",
-   "kind": "story",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "date": "2026-12-18T07:06+00:00",
-   "th": [
-    "1.5 AI and automation"
    ]
   }
  ]
