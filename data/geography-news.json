@@ -1,5 +1,5 @@
 {
- "made": "2026-12-22T14:24+00:00",
+ "made": "2026-12-23T14:06+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 30
+   "n": 27
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 19
+   "n": 18
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 12
+   "n": 7
   },
   {
    "src": "Carbon Brief",
@@ -128,7 +128,7 @@
    "place": "Italy",
    "lat": 44.4,
    "lon": 11.25,
-   "date": "2026-12-22T12:34+00:00",
+   "date": "2026-12-23T13:18+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
    "desc": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
@@ -137,20 +137,57 @@
    ]
   },
   {
-   "id": "gdfc1c4f30ea",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Bolivia",
-   "place": "Bolivia",
-   "lat": -14.0,
-   "lon": -65.0,
-   "date": "2026-12-22T12:34+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "id": "eobd72b66579",
+   "kind": "storm",
+   "src": "NASA EONET · JTWC",
+   "title": "Tropical Cyclone 08P",
+   "place": "",
+   "lat": -12.5,
+   "lon": -148.6,
+   "date": "2026-12-23T06:00+00:00",
+   "first": "2026-12-22T06:00+00:00",
+   "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
+  },
+  {
+   "id": "qus7000u7y7",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "229 km SE of Hihifo, Tonga",
+   "lat": -17.24,
+   "lon": -172.11,
+   "date": "2026-12-22T20:21+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "tonga"
+  },
+  {
+   "id": "qus7000u7xj",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "120 km S of Akureyri, Iceland",
+   "lat": 64.61,
+   "lon": -17.79,
+   "date": "2026-12-22T17:43+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "iceland"
   },
   {
    "id": "gd991c3aacf4",
@@ -172,29 +209,14 @@
    "id": "gd00128c5ce4",
    "kind": "storm",
    "src": "GDACS",
-   "title": "Tropical cyclone Eight",
+   "title": "Tropical cyclone Zita",
    "place": "French Polynesia",
-   "lat": -10.3,
-   "lon": -147.0,
+   "lat": -12.5,
+   "lon": -148.6,
    "date": "2026-12-22T08:20+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
-   "desc": "From 22/12/2026 to 22/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) EIGHT-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 …",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "eobd72b66579",
-   "kind": "storm",
-   "src": "NASA EONET · JTWC",
-   "title": "Tropical Cyclone 08P",
-   "place": "",
-   "lat": -10.3,
-   "lon": -147.0,
-   "date": "2026-12-22T06:00+00:00",
-   "first": "2026-12-22T06:00+00:00",
-   "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
+   "desc": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 139 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by categ…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -409,22 +431,6 @@
    "region": "central mid-atlantic ridge"
   },
   {
-   "id": "gd07ec5d4981",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Israel",
-   "place": "Israel",
-   "lat": 31.67,
-   "lon": 34.58,
-   "date": "2026-12-18T15:23+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
-   "desc": "On 16/12/2026, a flood started in Israel, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus7000u727",
    "kind": "quake",
    "src": "USGS",
@@ -444,38 +450,6 @@
    "region": "japan"
   },
   {
-   "id": "gdeb47c5ef0a",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Peru",
-   "place": "Peru",
-   "lat": -13.0,
-   "lon": -75.0,
-   "date": "2026-12-18T11:36+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-   "desc": "On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gd831a2e5700",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Ecuador, Indonesia",
-   "place": "Ecuador, Indonesia",
-   "lat": -4.0,
-   "lon": 101.84,
-   "date": "2026-12-18T11:35+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-   "desc": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 1 deaths and 67 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus7000u6yx",
    "kind": "quake",
    "src": "USGS",
@@ -493,6 +467,44 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "indonesia"
+  },
+  {
+   "id": "qus7000u6ya",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "52 km ENE of Ossora, Russia",
+   "lat": 59.36,
+   "lon": 163.96,
+   "date": "2026-12-18T03:45+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "russia"
+  },
+  {
+   "id": "qus7000u6y7",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "59 km ENE of Ossora, Russia",
+   "lat": 59.42,
+   "lon": 164.06,
+   "date": "2026-12-18T03:11+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "russia"
   },
   {
    "id": "eoda2b104ae7",
@@ -560,63 +572,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "alaska"
-  },
-  {
-   "id": "qus7000u6hb",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "91 km SW of El Palmarcito, Mexico",
-   "lat": 14.99,
-   "lon": -93.89,
-   "date": "2026-12-16T05:59+00:00",
-   "mag": 5.4,
-   "depth": 48,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "mexico"
-  },
-  {
-   "id": "qus7000u6fx",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.7 earthquake",
-   "place": "Bonin Islands, Japan region",
-   "lat": 27.42,
-   "lon": 138.92,
-   "date": "2026-12-16T01:00+00:00",
-   "mag": 5.7,
-   "depth": 567,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "japan"
-  },
-  {
-   "id": "qus7000u6e1",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "24 km NW of Norsup, Vanuatu",
-   "lat": -15.92,
-   "lon": 167.22,
-   "date": "2026-12-15T19:12+00:00",
-   "mag": 5.3,
-   "depth": 34,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "vanuatu"
   },
   {
    "id": "qus7000u61t",
@@ -687,22 +642,6 @@
    "region": "fiji"
   },
   {
-   "id": "gd383bd59ddf",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Paraguay",
-   "place": "Paraguay",
-   "lat": -26.17,
-   "lon": -56.0,
-   "date": "2026-12-02T08:19+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311",
-   "desc": "On 27/11/2026, a flood started in Paraguay, lasting until 20/12/2026 (last update). The flood caused 10 deaths and 51696 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus6000uei4",
    "kind": "quake",
    "src": "USGS",
@@ -745,9 +684,9 @@
    "kind": "quake",
    "src": "USGS",
    "title": "Magnitude 6.7 earthquake",
-   "place": "62 km NNW of Yelizovo, Russia",
-   "lat": 53.7,
-   "lon": 157.99,
+   "place": "60 km NNW of Yelizovo, Russia",
+   "lat": 53.68,
+   "lon": 157.98,
    "date": "2026-11-28T13:15+00:00",
    "mag": 6.7,
    "depth": 191,
@@ -777,25 +716,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "mauritius - reunion"
-  },
-  {
-   "id": "qus6000ucvm",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 6.5 earthquake",
-   "place": "Vanuatu region",
-   "lat": -13.67,
-   "lon": 172.25,
-   "date": "2026-11-23T02:40+00:00",
-   "mag": 6.5,
-   "depth": 598,
-   "alert": "green",
-   "tsunami": true,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "vanuatu"
   },
   {
    "id": "gd1e7d8ccfd0",
@@ -864,38 +784,49 @@
  ],
  "stories": [
   {
-   "id": "464aa878a1",
-   "src": "Guardian Environment",
+   "id": "84ec00b7e8",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "California faces more destructive king tides, peaking over holiday weekend",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-   "desc": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through Christmas Day and coincide with heavy rains i…",
-   "date": "2026-12-22T14:00+00:00",
+   "title": "Severe weather threatens busy US holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "desc": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+   "date": "2026-12-23T12:54+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "09bf2b5880",
-   "src": "BBC Science & Environment",
+   "id": "cf321aa2aa",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-   "date": "2026-12-22T12:25+00:00",
+   "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+   "desc": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recommend his home town of Fleetwood, which sits at the end of a peninsula, eight miles north of the En…",
+   "date": "2026-12-23T12:39+00:00",
    "th": [
-    "Topic 4B Diverse places"
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
-   "id": "404fc2aec0",
+   "id": "3bf561764a",
    "src": "The Conversation",
    "level": "research",
-   "title": "‘Tis the season for social connection: how to combat loneliness this winter the Nordic way",
-   "url": "https://theconversation.com/tis-the-season-for-social-connection-how-to-combat-loneliness-this-winter-the-nordic-way-298885",
-   "desc": "Winter events and experiences can provide reasons to get outside and connect with others.",
-   "date": "2026-12-22T10:27+00:00",
+   "title": "Five ways climate change could affect your teeth and gums",
+   "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
+   "desc": "From sugary drinks in a heatwave to flooded dental surgeries, here’s what we know so far about how climate change could affect your oral health.",
+   "date": "2026-12-23T12:31+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "a9c8210015",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "The Big Christmas Flags Quiz",
+   "url": "https://geographical.co.uk/quizzes/the-big-christmas-flags-quiz",
+   "desc": "From distinctive designs to deceptively similar colour combinations, the world’s national flags can be surprisingly tricky to identify. How many can you recognise in our Christmas flags quiz?",
+   "date": "2026-12-23T08:00+00:00",
    "th": []
   },
   {
@@ -908,18 +839,6 @@
    "date": "2026-12-22T10:00+00:00",
    "th": [
     "Topic 8A Health, human rights and intervention",
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "51a02b7e52",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Bikini Atoll: life after the bomb",
-   "url": "https://geographical.co.uk/features/bikini-atoll-life-after-the-bomb",
-   "desc": "Matt Harris visits Bikini Atoll, where marine life has recovered after nuclear testing and displaced islanders are still waiting to return.",
-   "date": "2026-12-22T09:00+00:00",
-   "th": [
     "Topic 8B Migration, identity and sovereignty"
    ]
   },
@@ -958,38 +877,50 @@
    "th": []
   },
   {
-   "id": "fe1a49390f",
-   "src": "Guardian Environment",
+   "id": "285fc822cc",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
-   "desc": "Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal investigation into suspicions of wi…",
-   "date": "2026-12-22T13:02+00:00",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "desc": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "date": "2026-12-23T10:18+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "c6d986d408",
-   "src": "BBC Science & Environment",
+   "id": "42cf06b5c4",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-   "desc": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
-   "date": "2026-12-22T06:04+00:00",
+   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "desc": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been trapped, of whom two…",
+   "date": "2026-12-23T12:33+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "1edaa846a8",
+   "id": "518a72d818",
    "src": "The Conversation",
    "level": "research",
-   "title": "In the 1810s, a decade of unusually freezing winters shaped our idea of a white Christmas",
-   "url": "https://theconversation.com/in-the-1810s-a-decade-of-unusually-freezing-winters-shaped-our-idea-of-a-white-christmas-299403",
-   "desc": "Charles Dickens and other Victorian writers and artists remembered a decade when white Christmases were more common.",
-   "date": "2026-12-22T08:34+00:00",
+   "title": "Artificial hedges can help bees pollinate flowers",
+   "url": "https://theconversation.com/artificial-hedges-can-help-bees-pollinate-flowers-297210",
+   "desc": "Beyond providing food and shelter, hedgerows may help bees find their way to flowering plants.",
+   "date": "2026-12-23T12:26+00:00",
    "th": []
+  },
+  {
+   "id": "51a02b7e52",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Bikini Atoll: life after the bomb",
+   "url": "https://geographical.co.uk/features/bikini-atoll-life-after-the-bomb",
+   "desc": "Matt Harris visits Bikini Atoll, where marine life has recovered after nuclear testing and displaced islanders are still waiting to return.",
+   "date": "2026-12-22T09:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
   },
   {
    "id": "9e532a91c6",
@@ -1003,16 +934,6 @@
     "Topic 4A Regenerating places",
     "Topic 4B Diverse places"
    ]
-  },
-  {
-   "id": "56db89db84",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "2026 will be the UK’s warmest year on record, Met Office says",
-   "url": "https://geographical.co.uk/news/2026-will-be-the-uks-warmest-year-on-record-met-office-says",
-   "desc": "Unless temperatures fall well below average for the rest of the year, 2026 is set to break the existing record for the UK’s warmest-ever year Provisional Met Office statistics suggest 2026 will mark the UK’s warmest year on record. The organisation has announced that the UK’s …",
-   "date": "2026-12-21T17:31+00:00",
-   "th": []
   },
   {
    "id": "cdb23b94f4",
@@ -1040,40 +961,48 @@
    ]
   },
   {
-   "id": "ba946c9858",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-   "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-   "desc": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who f…",
-   "date": "2026-12-22T13:00+00:00",
-   "th": [
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "77233cae92",
+   "id": "09bf2b5880",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "desc": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "date": "2026-12-22T03:30+00:00",
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "date": "2026-12-22T12:25+00:00",
    "th": [
-    "Topic 7 Superpowers"
+    "Topic 4B Diverse places"
    ]
   },
   {
-   "id": "fedae73553",
+   "id": "954bf28b30",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "desc": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event that is expected to peak beginning on Wednesday afternoon, with the potential for severe flooding in coastal …",
+   "date": "2026-12-23T11:00+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "29a8a66036",
    "src": "The Conversation",
    "level": "research",
-   "title": "The UK media is increasingly discussing net zero without even mentioning climate change – new report",
-   "url": "https://theconversation.com/the-uk-media-is-increasingly-discussing-net-zero-without-even-mentioning-climate-change-new-report-299462",
-   "desc": "Only 41% of newspaper articles that mention ‘net zero’ also mention ‘climate change’ or similar terms, finds new research.",
-   "date": "2026-12-21T16:10+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
+   "title": "Why Christmas is the most unique day of the year for the electricity grid",
+   "url": "https://theconversation.com/why-christmas-is-the-most-unique-day-of-the-year-for-the-electricity-grid-299553",
+   "desc": "25 years of data shows Christmas Day is the only winter day with a lunchtime electricity demand peak.",
+   "date": "2026-12-22T13:55+00:00",
+   "th": []
+  },
+  {
+   "id": "56db89db84",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "2026 will be the UK’s warmest year on record, Met Office says",
+   "url": "https://geographical.co.uk/news/2026-will-be-the-uks-warmest-year-on-record-met-office-says",
+   "desc": "Unless temperatures fall well below average for the rest of the year, 2026 is set to break the existing record for the UK’s warmest-ever year Provisional Met Office statistics suggest 2026 will mark the UK’s warmest year on record. The organisation has announced that the UK’s …",
+   "date": "2026-12-21T17:31+00:00",
+   "th": []
   },
   {
    "id": "467699159a",
@@ -1086,16 +1015,6 @@
    "th": [
     "Topic 8A Health, human rights and intervention"
    ]
-  },
-  {
-   "id": "00e3cfd327",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Canadian bird is now globally extinct, new assessment finds",
-   "url": "https://geographical.co.uk/news/canadian-bird-is-now-globally-extinct-new-assessment-finds",
-   "desc": "Last seen in 1963, the Eskimo curlew has now been declared extinct by a Canadian conservation body The once-abundant eskimo curlew (Numenius borealis) is now globally extinct, an expert Canadian conservation body has announced in what it describes as a ‘very rare event’. Canad…",
-   "date": "2026-12-21T09:00+00:00",
-   "th": []
   },
   {
    "id": "9965f1f906",
@@ -1120,37 +1039,36 @@
    "th": []
   },
   {
-   "id": "bdc5f599cf",
+   "id": "b137004d6b",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "desc": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australi…",
-   "date": "2026-12-22T10:19+00:00",
+   "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
+   "desc": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystem To read the piece in Welsh, please scroll to the end When we left our jobs to farm a tiny, windy and often in…",
+   "date": "2026-12-23T09:00+00:00",
    "th": [
+    "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "bfa3b1484a",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Winter storm threatens holiday travel in US",
-   "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-   "desc": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
-   "date": "2026-12-21T18:03+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "63dffb9cb0",
+   "id": "404fc2aec0",
    "src": "The Conversation",
    "level": "research",
-   "title": "Are these four popular new year resolutions good for the planet? An expert worked it out",
-   "url": "https://theconversation.com/are-these-four-popular-new-year-resolutions-good-for-the-planet-an-expert-worked-it-out-297766",
-   "desc": "New year resolutions might make you feel good, but are they good for the planet as well?",
-   "date": "2026-12-21T10:42+00:00",
+   "title": "‘Tis the season for social connection: how to combat loneliness this winter the Nordic way",
+   "url": "https://theconversation.com/tis-the-season-for-social-connection-how-to-combat-loneliness-this-winter-the-nordic-way-298885",
+   "desc": "Winter events and experiences can provide reasons to get outside and connect with others.",
+   "date": "2026-12-22T10:27+00:00",
+   "th": []
+  },
+  {
+   "id": "00e3cfd327",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Canadian bird is now globally extinct, new assessment finds",
+   "url": "https://geographical.co.uk/news/canadian-bird-is-now-globally-extinct-new-assessment-finds",
+   "desc": "Last seen in 1963, the Eskimo curlew has now been declared extinct by a Canadian conservation body The once-abundant eskimo curlew (Numenius borealis) is now globally extinct, an expert Canadian conservation body has announced in what it describes as a ‘very rare event’. Canad…",
+   "date": "2026-12-21T09:00+00:00",
    "th": []
   },
   {
@@ -1167,16 +1085,6 @@
    ]
   },
   {
-   "id": "a94d419e0b",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "A tiny shrew is the first new US land mammal discovered in 80 years",
-   "url": "https://geographical.co.uk/wildlife/a-tiny-shrew-is-the-first-new-us-land-mammal-discovered-in-80-years",
-   "desc": "The shrew is thought to live in a narrow range in Colorado’s San Juan Mountains and was discovered after examining newly collected specimens Scientists have discovered a new species of land mammal in the US for the first time in 80 years, a new paper published in the Journal o…",
-   "date": "2026-12-21T09:00+00:00",
-   "th": []
-  },
-  {
    "id": "aa0a6f1e0a",
    "src": "NASA Earth Observatory",
    "level": "magazine",
@@ -1187,29 +1095,15 @@
    "th": []
   },
   {
-   "id": "7da40ecaac",
+   "id": "390db696f3",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-   "desc": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wid…",
-   "date": "2026-12-22T09:00+00:00",
+   "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+   "desc": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. Th…",
+   "date": "2026-12-23T08:00+00:00",
    "th": [
-    "Topic 4A Regenerating places",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "6b9a607cb3",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-   "desc": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-   "date": "2026-12-21T12:47+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
