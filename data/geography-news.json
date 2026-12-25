@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24T14:08+00:00",
+ "made": "2026-12-25T14:05+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 32
+   "n": 34
   },
   {
    "src": "USGS (significant, past month)",
@@ -116,7 +116,7 @@
    "level": "way in",
    "line": "United Nations news on migrants and refugees",
    "ok": true,
-   "n": 1
+   "n": 2
   }
  ],
  "events": [
@@ -128,7 +128,7 @@
    "place": "Italy",
    "lat": 44.4,
    "lon": 11.25,
-   "date": "2026-12-24T12:36+00:00",
+   "date": "2026-12-25T11:37+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
    "desc": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
@@ -144,13 +144,66 @@
    "place": "Bolivia",
    "lat": -10.97,
    "lon": -66.82,
-   "date": "2026-12-24T12:34+00:00",
+   "date": "2026-12-25T11:35+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 23/12/2026 (last update). The flood caused 6 deaths and 10 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
+  },
+  {
+   "id": "eobd72b66579",
+   "kind": "storm",
+   "src": "NASA EONET · JTWC",
+   "title": "Tropical Cyclone 08P",
+   "place": "",
+   "lat": -15.3,
+   "lon": -148.9,
+   "date": "2026-12-25T06:00+00:00",
+   "first": "2026-12-22T06:00+00:00",
+   "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u8bk",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "76 km SSE of Pondaguitan, Philippines",
+   "lat": 5.69,
+   "lon": 126.34,
+   "date": "2026-12-24T14:37+00:00",
+   "mag": 5.3,
+   "depth": 115,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "philippines"
+  },
+  {
+   "id": "qus7000u8bi",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "78 km WSW of Tuapejat, Indonesia",
+   "lat": -2.19,
+   "lon": 98.9,
+   "date": "2026-12-24T14:22+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
   },
   {
    "id": "gd1d362a2f63",
@@ -164,21 +217,6 @@
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330",
    "desc": "On 19/12/2026, a flood started in South Africa, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "eobd72b66579",
-   "kind": "storm",
-   "src": "NASA EONET · JTWC",
-   "title": "Tropical Cyclone 08P",
-   "place": "",
-   "lat": -14.6,
-   "lon": -149.0,
-   "date": "2026-12-24T06:00+00:00",
-   "first": "2026-12-22T06:00+00:00",
-   "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -297,12 +335,12 @@
    "src": "GDACS",
    "title": "Tropical cyclone Zita",
    "place": "French Polynesia",
-   "lat": -14.6,
-   "lon": -149.0,
+   "lat": -15.3,
+   "lon": -148.9,
    "date": "2026-12-22T08:20+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
-   "desc": "From 22/12/2026 to 24/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 k…",
+   "desc": "From 22/12/2026 to 25/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 k…",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -552,63 +590,6 @@
    ]
   },
   {
-   "id": "qus7000u6yx",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.9 earthquake",
-   "place": "76 km SSW of Ende, Indonesia",
-   "lat": -9.49,
-   "lon": 121.4,
-   "date": "2026-12-18T07:06+00:00",
-   "mag": 5.9,
-   "depth": 104,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus7000u6ya",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "52 km ENE of Ossora, Russia",
-   "lat": 59.36,
-   "lon": 163.96,
-   "date": "2026-12-18T03:45+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "russia"
-  },
-  {
-   "id": "qus7000u6y7",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "59 km ENE of Ossora, Russia",
-   "lat": 59.42,
-   "lon": 164.06,
-   "date": "2026-12-18T03:11+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "russia"
-  },
-  {
    "id": "eoda2b104ae7",
    "kind": "ice",
    "src": "NASA EONET · BYU_ICE",
@@ -625,6 +606,22 @@
    ]
   },
   {
+   "id": "eo136ec6fe5e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A81",
+   "place": "",
+   "lat": -52.65,
+   "lon": -37.39,
+   "date": "2026-12-18T00:00+00:00",
+   "first": "2023-01-27T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
    "id": "eo4fb1a3286c",
    "kind": "ice",
    "src": "NASA EONET · NATICE",
@@ -634,22 +631,6 @@
    "lon": -42.75,
    "date": "2026-12-18T00:00+00:00",
    "first": "2024-01-11T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo080f12e18e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D32",
-   "place": "",
-   "lat": -56.86,
-   "lon": -38.96,
-   "date": "2026-12-18T00:00+00:00",
-   "first": "2022-10-21T00:00+00:00",
    "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
    "th": [
     "Topic 2A Glaciated landscapes and change",
@@ -689,6 +670,25 @@
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
+  },
+  {
+   "id": "qaka2026yltogv",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "8 km NNW of Minto, Alaska",
+   "lat": 65.23,
+   "lon": -149.4,
+   "date": "2026-12-11T05:00+00:00",
+   "mag": 5.2,
+   "depth": 5,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "alaska"
   },
   {
    "id": "eo89e0b2653b",
@@ -848,52 +848,62 @@
  ],
  "stories": [
   {
-   "id": "d7fd03b18e",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Trump administration to scrap rules around preventing methane emissions",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-   "desc": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewin…",
-   "date": "2026-12-24T13:00+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
-   ]
-  },
-  {
-   "id": "44f4d2cce2",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
-   "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
-   "desc": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del …",
-   "date": "2026-12-24T12:00+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 7 Superpowers",
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "36e1d42fb9",
+   "id": "95a6ef9380",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "desc": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-   "date": "2026-12-24T11:15+00:00",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "desc": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+   "date": "2026-12-25T13:26+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "fbfcf3df03",
+   "id": "1730035b3c",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "We can be heroes: the inspiring people we met around the world in 2026",
+   "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+   "desc": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the ca…",
+   "date": "2026-12-25T13:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "7eae0a5f76",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "desc": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake…",
+   "date": "2026-12-25T12:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "4d208897c8",
    "src": "Geographical",
    "level": "magazine",
-   "title": "The Big Human Geography Quiz",
-   "url": "https://geographical.co.uk/news/the-big-human-geography-quiz",
-   "desc": "From population and migration to culture and urbanisation, how much do you know about the people who inhabit our planet? Put your human geography knowledge to the test in our festive quiz.",
-   "date": "2026-12-24T08:00+00:00",
+   "title": "What is Christmas like in Antarctica?",
+   "url": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
+   "desc": "From games of Quidditch to looking out for newborn seal pups, discover how British Antarctic Survey (BAS) researchers are spending Christmas on the icy continent Christmas in Antarctica lands in the busiest research weeks of the year, when the sun never sets, and the science r…",
+   "date": "2026-12-25T09:00+00:00",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "1172a9602f",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+   "desc": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+   "date": "2026-12-24T12:00+00:00",
    "th": [
     "Topic 8B Migration, identity and sovereignty"
    ]
@@ -923,18 +933,6 @@
    ]
   },
   {
-   "id": "322b73e613",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-   "desc": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-   "date": "2026-12-18T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "16e190267d",
    "src": "NASA Earth Observatory",
    "level": "magazine",
@@ -945,51 +943,66 @@
    "th": []
   },
   {
-   "id": "17b61290fd",
-   "src": "Guardian Environment",
+   "id": "341ecc9868",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "desc": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El …",
-   "date": "2026-12-24T12:13+00:00",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+   "desc": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+   "date": "2026-12-25T09:14+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "e2f5c9ea3b",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Life on $3 a month: Uganda’s refugees describe daily struggle as aid runs dry",
-   "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
-   "desc": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oil When four of his family were killed during fighting in the Democratic Republic of the Congo (DRC) in 2024, Simba Rwanika, his …",
-   "date": "2026-12-22T10:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention",
     "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "84ec00b7e8",
-   "src": "BBC Science & Environment",
+   "id": "44f4d2cce2",
+   "src": "Guardian Global Development",
    "level": "way in",
-   "title": "Severe weather threatens busy US holiday travel",
-   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "desc": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-   "date": "2026-12-23T12:54+00:00",
+   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+   "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "desc": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del …",
+   "date": "2026-12-24T12:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 7 Superpowers",
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "a9c8210015",
+   "id": "dd8e342756",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+   "desc": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks of arom…",
+   "date": "2026-12-25T11:00+00:00",
+   "th": [
+    "Topic 8A Health, human rights and intervention"
+   ]
+  },
+  {
+   "id": "9d361782c3",
    "src": "Geographical",
    "level": "magazine",
-   "title": "The Big Christmas Flags Quiz",
-   "url": "https://geographical.co.uk/quizzes/the-big-christmas-flags-quiz",
-   "desc": "From distinctive designs to deceptively similar colour combinations, the world’s national flags can be surprisingly tricky to identify. How many can you recognise in our Christmas flags quiz?",
-   "date": "2026-12-23T08:00+00:00",
-   "th": []
+   "title": "The Big Capital Cities Quiz",
+   "url": "https://geographical.co.uk/quizzes/the-big-capital-cities-quiz",
+   "desc": "How well do you know the world’s capital cities? Grab a mince pie and take a festive trip around the globe with our epic 75-question Christmas geography quiz.",
+   "date": "2026-12-25T08:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "322b73e613",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+   "desc": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+   "date": "2026-12-18T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
   },
   {
    "id": "518a72d818",
@@ -1027,50 +1040,51 @@
    ]
   },
   {
-   "id": "3d18ecb4e8",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-   "desc": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Dat…",
-   "date": "2026-12-24T12:00+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "9e532a91c6",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Could bacteria found on a mango tree help clean up air pollution?",
-   "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
-   "desc": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is home to an invisibl…",
-   "date": "2026-12-21T12:00+00:00",
-   "th": [
-    "Topic 4A Regenerating places",
-    "Topic 4B Diverse places"
-   ]
-  },
-  {
-   "id": "285fc822cc",
+   "id": "6cc5255148",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Dozens killed in second deadly mudslide in Peru in a week",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "desc": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-   "date": "2026-12-23T10:18+00:00",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "date": "2026-12-24T23:14+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "51a02b7e52",
+   "id": "e2f5c9ea3b",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "Life on $3 a month: Uganda’s refugees describe daily struggle as aid runs dry",
+   "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
+   "desc": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oil When four of his family were killed during fighting in the Democratic Republic of the Congo (DRC) in 2024, Simba Rwanika, his …",
+   "date": "2026-12-22T10:00+00:00",
+   "th": [
+    "Topic 8A Health, human rights and intervention",
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "ce44b29959",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+   "desc": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving eas…",
+   "date": "2026-12-25T08:50+00:00",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "fbfcf3df03",
    "src": "Geographical",
    "level": "magazine",
-   "title": "Bikini Atoll: life after the bomb",
-   "url": "https://geographical.co.uk/features/bikini-atoll-life-after-the-bomb",
-   "desc": "Matt Harris visits Bikini Atoll, where marine life has recovered after nuclear testing and displaced islanders are still waiting to return.",
-   "date": "2026-12-22T09:00+00:00",
+   "title": "The Big Human Geography Quiz",
+   "url": "https://geographical.co.uk/news/the-big-human-geography-quiz",
+   "desc": "From population and migration to culture and urbanisation, how much do you know about the people who inhabit our planet? Put your human geography knowledge to the test in our festive quiz.",
+   "date": "2026-12-24T18:42+00:00",
    "th": [
     "Topic 8B Migration, identity and sovereignty"
    ]
@@ -1108,49 +1122,50 @@
    "th": []
   },
   {
-   "id": "f2c77c35c2",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-   "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-   "desc": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a simila…",
-   "date": "2026-12-24T11:45+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change"
-   ]
-  },
-  {
-   "id": "467699159a",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "Tom Brown’s special recipe: the porridge saving lives in Nigeria",
-   "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
-   "desc": "As US aid cuts have threatened malnutrition supplements, a locally produced mix of cereal, soya beans and peanuts enriched with fish powder is plugging the gap Habiba Isa knew her daughter was fading even before health workers at a clinic in Zajeri, north-east Nigeria, confirm…",
-   "date": "2026-12-21T10:00+00:00",
-   "th": [
-    "Topic 8A Health, human rights and intervention"
-   ]
-  },
-  {
-   "id": "09bf2b5880",
+   "id": "8c3af1b5ce",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-   "date": "2026-12-22T12:25+00:00",
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+   "desc": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+   "date": "2026-12-24T21:00+00:00",
    "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "9e532a91c6",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "Could bacteria found on a mango tree help clean up air pollution?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+   "desc": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is home to an invisibl…",
+   "date": "2026-12-21T12:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places",
     "Topic 4B Diverse places"
    ]
   },
   {
-   "id": "56db89db84",
+   "id": "ccf63a5ae1",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+   "desc": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is …",
+   "date": "2026-12-25T05:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "b10c63986e",
    "src": "Geographical",
    "level": "magazine",
-   "title": "2026 will be the UK’s warmest year on record, Met Office says",
-   "url": "https://geographical.co.uk/news/2026-will-be-the-uks-warmest-year-on-record-met-office-says",
-   "desc": "Unless temperatures fall well below average for the rest of the year, 2026 is set to break the existing record for the UK’s warmest-ever year Provisional Met Office statistics suggest 2026 will mark the UK’s warmest year on record. The organisation has announced that the UK’s …",
-   "date": "2026-12-21T17:31+00:00",
+   "title": "The astronomical events coming up this Christmas",
+   "url": "https://geographical.co.uk/news/the-astronomical-events-coming-up-this-christmas",
+   "desc": "The Ursid meteor shower is expected to peak tonight, while a supermoon will brighten the night’s sky on Christmas Eve The year 2026 may be drawing to a close, but there are still two astronomical events squeezing in just before the New Year. Across the next few days, make sure…",
+   "date": "2026-12-24T18:18+00:00",
    "th": []
   },
   {
@@ -1174,28 +1189,27 @@
    "th": []
   },
   {
-   "id": "496c6efffa",
-   "src": "Guardian Environment",
+   "id": "467699159a",
+   "src": "Guardian Global Development",
    "level": "way in",
-   "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-   "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-   "desc": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,000 native trees and restore one of the…",
-   "date": "2026-12-24T11:00+00:00",
+   "title": "Tom Brown’s special recipe: the porridge saving lives in Nigeria",
+   "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
+   "desc": "As US aid cuts have threatened malnutrition supplements, a locally produced mix of cereal, soya beans and peanuts enriched with fish powder is plugging the gap Habiba Isa knew her daughter was fading even before health workers at a clinic in Zajeri, north-east Nigeria, confirm…",
+   "date": "2026-12-21T10:00+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 8A Health, human rights and intervention"
    ]
   },
   {
-   "id": "15ef6016a9",
-   "src": "Guardian Global Development",
+   "id": "17b61290fd",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
-   "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
-   "desc": "The actor Ashley Judd has spent a decade as an ambassador with the UNFPA, and has seen the devastating effect of cuts to gender-based violence services in crisis zones War, displacement and natural disasters do not create misogyny. They exacerbate it. Alongside the suffering w…",
-   "date": "2026-12-19T13:00+00:00",
+   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "desc": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El …",
+   "date": "2026-12-24T15:23+00:00",
    "th": [
-    "Topic 4A Regenerating places",
-    "Topic 8A Health, human rights and intervention"
+    "Topic 5 The water cycle and water insecurity"
    ]
   }
  ]
