@@ -1,5 +1,5 @@
 {
- "made": "2026-12-26T13:29+00:00",
+ "made": "2026-12-27T13:42+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 28
+   "n": 31
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 17
+   "n": 18
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 10
+   "n": 8
   },
   {
    "src": "Carbon Brief",
@@ -92,7 +92,7 @@
    "level": "magazine",
    "line": "a satellite image of the day, explained",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "src": "ESA Observing the Earth",
@@ -121,6 +121,98 @@
  ],
  "events": [
   {
+   "id": "gdfc1c4f30ea",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Bolivia",
+   "place": "Bolivia",
+   "lat": -10.97,
+   "lon": -66.82,
+   "date": "2026-12-27T12:50+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 23/12/2026 (last update). The flood caused 6 deaths and 10 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u8rs",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "124 km WNW of Ambon, Indonesia",
+   "lat": -3.11,
+   "lon": 127.22,
+   "date": "2026-12-27T04:03+00:00",
+   "mag": 5.4,
+   "depth": 10,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus7000u8ra",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "115 km E of Sarangani, Philippines",
+   "lat": 5.33,
+   "lon": 126.5,
+   "date": "2026-12-27T02:30+00:00",
+   "mag": 5.1,
+   "depth": 97,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "philippines"
+  },
+  {
+   "id": "qus7000u8pv",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.3 earthquake",
+   "place": "South Sandwich Islands region",
+   "lat": -58.71,
+   "lon": -25.53,
+   "date": "2026-12-26T21:29+00:00",
+   "mag": 5.3,
+   "depth": 117,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "south sandwich islands"
+  },
+  {
+   "id": "qus7000u8pf",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.5 earthquake",
+   "place": "190 km SSE of Baubau, Indonesia",
+   "lat": -6.95,
+   "lon": 123.47,
+   "date": "2026-12-26T21:08+00:00",
+   "mag": 5.5,
+   "depth": 639,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
    "id": "qus7000u8mq",
    "kind": "quake",
    "src": "USGS",
@@ -138,38 +230,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "china"
-  },
-  {
-   "id": "gd7c9df240c1",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Italy",
-   "place": "Italy",
-   "lat": 44.4,
-   "lon": 11.25,
-   "date": "2026-12-26T07:04+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
-   "desc": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gdfc1c4f30ea",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Bolivia",
-   "place": "Bolivia",
-   "lat": -10.97,
-   "lon": -66.82,
-   "date": "2026-12-26T07:01+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 23/12/2026 (last update). The flood caused 6 deaths and 10 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "qus7000u8jv",
@@ -223,25 +283,6 @@
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
-  },
-  {
-   "id": "qus7000u8cb",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "130 km S of Kokopo, Papua New Guinea",
-   "lat": -5.52,
-   "lon": 152.2,
-   "date": "2026-12-24T16:59+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "papua new guinea"
   },
   {
    "id": "qus7000u8bk",
@@ -299,6 +340,54 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "pacific-antarctic ridge"
+  },
+  {
+   "id": "eoc705b83527",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg D33A",
+   "place": "",
+   "lat": -64.22,
+   "lon": -54.01,
+   "date": "2026-12-24T00:00+00:00",
+   "first": "2023-09-08T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eof3e31f9f11",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A84",
+   "place": "",
+   "lat": -67.84,
+   "lon": -85.87,
+   "date": "2026-12-24T00:00+00:00",
+   "first": "2025-01-31T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "eo136ec6fe5e",
+   "kind": "ice",
+   "src": "NASA EONET · NATICE",
+   "title": "Iceberg A81",
+   "place": "",
+   "lat": -53.11,
+   "lon": -37.12,
+   "date": "2026-12-24T00:00+00:00",
+   "first": "2023-01-27T00:00+00:00",
+   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
+   ]
   },
   {
    "id": "qus7000u83r",
@@ -374,22 +463,6 @@
    "region": "iceland"
   },
   {
-   "id": "gd991c3aacf4",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Democratic Republic of Congo",
-   "place": "Democratic Republic of Congo",
-   "lat": -4.46,
-   "lon": 15.23,
-   "date": "2026-12-22T10:04+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
-   "desc": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "gd00128c5ce4",
    "kind": "storm",
    "src": "GDACS",
@@ -444,63 +517,6 @@
    "region": "turkey"
   },
   {
-   "id": "qus7000u7f6",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "185 km NE of Neiafu, Tonga",
-   "lat": -17.62,
-   "lon": -172.6,
-   "date": "2026-12-20T13:09+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "tonga"
-  },
-  {
-   "id": "qus7000u7ea",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "northern Mid-Atlantic Ridge",
-   "lat": 45.95,
-   "lon": -27.62,
-   "date": "2026-12-20T08:56+00:00",
-   "mag": 5.4,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "northern mid-atlantic ridge"
-  },
-  {
-   "id": "qus7000u7ci",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.8 earthquake",
-   "place": "South Sandwich Islands region",
-   "lat": -60.93,
-   "lon": -23.23,
-   "date": "2026-12-20T01:00+00:00",
-   "mag": 5.8,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "south sandwich islands"
-  },
-  {
    "id": "qus7000u7bn",
    "kind": "quake",
    "src": "USGS",
@@ -552,54 +568,6 @@
    "desc": "On 16/12/2026, a flood started in Peru, lasting until 23/12/2026 (last update). The flood caused 37 deaths and 0 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "eoda2b104ae7",
-   "kind": "ice",
-   "src": "NASA EONET · BYU_ICE",
-   "title": "Iceberg B22A",
-   "place": "",
-   "lat": -69.36,
-   "lon": 161.99,
-   "date": "2026-12-18T00:00+00:00",
-   "first": "2011-08-30T00:00+00:00",
-   "url": "http://www.scp.byu.edu/data/iceberg/ascat/b22a.ascat",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo136ec6fe5e",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg A81",
-   "place": "",
-   "lat": -52.65,
-   "lon": -37.39,
-   "date": "2026-12-18T00:00+00:00",
-   "first": "2023-01-27T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "eo4fb1a3286c",
-   "kind": "ice",
-   "src": "NASA EONET · NATICE",
-   "title": "Iceberg D35",
-   "place": "",
-   "lat": -60.25,
-   "lon": -42.75,
-   "date": "2026-12-18T00:00+00:00",
-   "first": "2024-01-11T00:00+00:00",
-   "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -832,16 +800,49 @@
  ],
  "stories": [
   {
-   "id": "38722ed92f",
+   "id": "592a876d21",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "date": "2026-12-27T13:34+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "75d46f104c",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-   "desc": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread ac…",
-   "date": "2026-12-26T11:00+00:00",
+   "title": "Natural return: New Yorkers can now choose to be composted after death",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+   "desc": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively term…",
+   "date": "2026-12-27T13:00+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 4A Regenerating places"
+   ]
+  },
+  {
+   "id": "dd9df52e52",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "The history of eating humble pie: nothing got thrown away after a medieval Christmas feast",
+   "url": "https://theconversation.com/the-history-of-eating-humble-pie-nothing-got-thrown-away-after-a-medieval-christmas-feast-296631",
+   "desc": "Medieval Christmas feasts were elaborate affairs but after the celebrations were over leftovers were turned into pies, stews and even used as fertiliser.",
+   "date": "2026-12-27T08:11+00:00",
+   "th": []
+  },
+  {
+   "id": "26cac74e31",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "The Big Country Shapes Quiz",
+   "url": "https://geographical.co.uk/quizzes/the-big-country-shapes-quiz",
+   "desc": "Could you recognise a country from its outline alone? From familiar silhouettes to some of the world’s trickiest borders, put your map knowledge to the test in our 75-question festive geography quiz.",
+   "date": "2026-12-27T08:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
@@ -858,31 +859,6 @@
    ]
   },
   {
-   "id": "adf36b147c",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "The Big Physical Geography Quiz",
-   "url": "https://geographical.co.uk/quizzes/the-big-physical-geography-quiz",
-   "desc": "From towering mountains and mighty rivers to deserts and glaciers, how well do you know our remarkable planet? Put your knowledge of the natural world to the test with our 75-question Christmas physical geography quiz.",
-   "date": "2026-12-26T08:00+00:00",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "95a6ef9380",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-   "date": "2026-12-25T21:15+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "1172a9602f",
    "src": "UN News (migration)",
    "level": "way in",
@@ -892,18 +868,6 @@
    "date": "2026-12-24T12:00+00:00",
    "th": [
     "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "3bf561764a",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Five ways climate change could affect your teeth and gums",
-   "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
-   "desc": "From sugary drinks in a heatwave to flooded dental surgeries, here’s what we know so far about how climate change could affect your oral health.",
-   "date": "2026-12-23T12:31+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -929,15 +893,49 @@
    "th": []
   },
   {
-   "id": "88ae1fa4d8",
+   "id": "5cabb6949a",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "The sky's the limit - what can you do with a school that cost £1?",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+   "desc": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+   "date": "2026-12-27T09:22+00:00",
+   "th": [
+    "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "10b07c6eda",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-   "desc": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the ro…",
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "desc": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the ot…",
+   "date": "2026-12-27T06:21+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "ff9eb96ee9",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "The rare angels hiding on the seabeds of Lanzarote",
+   "url": "https://theconversation.com/the-rare-angels-hiding-on-the-seabeds-of-lanzarote-298672",
+   "desc": "Critically-endangered angel sharks have found refuge in the Canary Islands.",
+   "date": "2026-12-27T08:08+00:00",
+   "th": []
+  },
+  {
+   "id": "adf36b147c",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "The Big Physical Geography Quiz",
+   "url": "https://geographical.co.uk/quizzes/the-big-physical-geography-quiz",
+   "desc": "From towering mountains and mighty rivers to deserts and glaciers, how well do you know our remarkable planet? Put your knowledge of the natural world to the test with our 75-question Christmas physical geography quiz.",
    "date": "2026-12-26T08:00+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
+    "Topic 2A Glaciated landscapes and change",
     "Topic 5 The water cycle and water insecurity"
    ]
   },
@@ -954,31 +952,6 @@
    ]
   },
   {
-   "id": "4d208897c8",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "What is Christmas like in Antarctica?",
-   "url": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
-   "desc": "From games of Quidditch to looking out for newborn seal pups, discover how British Antarctic Survey (BAS) researchers are spending Christmas on the icy continent Christmas in Antarctica lands in the busiest research weeks of the year, when the sun never sets, and the science r…",
-   "date": "2026-12-25T09:00+00:00",
-   "th": [
-    "Topic 2A Glaciated landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "341ecc9868",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-   "desc": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-   "date": "2026-12-25T09:14+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
    "id": "322b73e613",
    "src": "UN News (migration)",
    "level": "way in",
@@ -989,16 +962,6 @@
    "th": [
     "Topic 8B Migration, identity and sovereignty"
    ]
-  },
-  {
-   "id": "518a72d818",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Artificial hedges can help bees pollinate flowers",
-   "url": "https://theconversation.com/artificial-hedges-can-help-bees-pollinate-flowers-297210",
-   "desc": "Beyond providing food and shelter, hedgerows may help bees find their way to flowering plants.",
-   "date": "2026-12-23T12:26+00:00",
-   "th": []
   },
   {
    "id": "cdb23b94f4",
@@ -1026,15 +989,53 @@
    ]
   },
   {
-   "id": "bf870791dc",
+   "id": "11ac85559d",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "New Manx scheme could pay landowners to help nature",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "desc": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "date": "2026-12-27T07:17+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "38722ed92f",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-   "desc": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the e…",
-   "date": "2026-12-26T07:27+00:00",
+   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+   "desc": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread ac…",
+   "date": "2026-12-26T11:00+00:00",
    "th": [
-    "Topic 1 Tectonic processes and hazards"
+    "Topic 5 The water cycle and water insecurity",
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "3bf561764a",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Five ways climate change could affect your teeth and gums",
+   "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
+   "desc": "From sugary drinks in a heatwave to flooded dental surgeries, here’s what we know so far about how climate change could affect your oral health.",
+   "date": "2026-12-23T12:31+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "4d208897c8",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "What is Christmas like in Antarctica?",
+   "url": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
+   "desc": "From games of Quidditch to looking out for newborn seal pups, discover how British Antarctic Survey (BAS) researchers are spending Christmas on the icy continent Christmas in Antarctica lands in the busiest research weeks of the year, when the sun never sets, and the science r…",
+   "date": "2026-12-25T09:00+00:00",
+   "th": [
+    "Topic 2A Glaciated landscapes and change",
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1050,40 +1051,6 @@
     "Topic 7 Superpowers",
     "Topic 8B Migration, identity and sovereignty"
    ]
-  },
-  {
-   "id": "9d361782c3",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "The Big Capital Cities Quiz",
-   "url": "https://geographical.co.uk/quizzes/the-big-capital-cities-quiz",
-   "desc": "How well do you know the world’s capital cities? Grab a mince pie and take a festive trip around the globe with our epic 75-question Christmas geography quiz.",
-   "date": "2026-12-25T08:00+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
-   ]
-  },
-  {
-   "id": "6cc5255148",
-   "src": "BBC Science & Environment",
-   "level": "way in",
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "date": "2026-12-24T23:14+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "29a8a66036",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Why Christmas is the most unique day of the year for the electricity grid",
-   "url": "https://theconversation.com/why-christmas-is-the-most-unique-day-of-the-year-for-the-electricity-grid-299553",
-   "desc": "25 years of data shows Christmas Day is the only winter day with a lunchtime electricity demand peak.",
-   "date": "2026-12-22T13:55+00:00",
-   "th": []
   },
   {
    "id": "9965f1f906",
@@ -1108,16 +1075,50 @@
    "th": []
   },
   {
-   "id": "ad354eba0d",
+   "id": "543e72874f",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Beavers and their baby create new wetland habitat",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "desc": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "date": "2026-12-27T07:14+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "88ae1fa4d8",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
-   "desc": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of success From above, the Mesola forest looks like a green island in a human-made sea of fields, canals and roads. Squeezed between the Adria…",
-   "date": "2026-12-26T06:00+00:00",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "desc": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the ro…",
+   "date": "2026-12-26T08:00+00:00",
    "th": [
     "Topic 2B Coastal landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "518a72d818",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "Artificial hedges can help bees pollinate flowers",
+   "url": "https://theconversation.com/artificial-hedges-can-help-bees-pollinate-flowers-297210",
+   "desc": "Beyond providing food and shelter, hedgerows may help bees find their way to flowering plants.",
+   "date": "2026-12-23T12:26+00:00",
+   "th": []
+  },
+  {
+   "id": "9d361782c3",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "The Big Capital Cities Quiz",
+   "url": "https://geographical.co.uk/quizzes/the-big-capital-cities-quiz",
+   "desc": "How well do you know the world’s capital cities? Grab a mince pie and take a festive trip around the globe with our epic 75-question Christmas geography quiz.",
+   "date": "2026-12-25T08:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
    ]
   },
   {
@@ -1134,60 +1135,27 @@
    ]
   },
   {
-   "id": "fbfcf3df03",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "The Big Human Geography Quiz",
-   "url": "https://geographical.co.uk/news/the-big-human-geography-quiz",
-   "desc": "From population and migration to culture and urbanisation, how much do you know about the people who inhabit our planet? Put your human geography knowledge to the test in our festive quiz.",
-   "date": "2026-12-24T18:42+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "8c3af1b5ce",
+   "id": "9120a4bf6a",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-   "desc": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-   "date": "2026-12-24T21:00+00:00",
+   "title": "Rise in rare bird sightings part of climate change",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+   "desc": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "date": "2026-12-27T07:08+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "404fc2aec0",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "‘Tis the season for social connection: how to combat loneliness this winter the Nordic way",
-   "url": "https://theconversation.com/tis-the-season-for-social-connection-how-to-combat-loneliness-this-winter-the-nordic-way-298885",
-   "desc": "Winter events and experiences can provide reasons to get outside and connect with others.",
-   "date": "2026-12-22T10:27+00:00",
-   "th": []
-  },
-  {
-   "id": "aa0a6f1e0a",
-   "src": "NASA Earth Observatory",
-   "level": "magazine",
-   "title": "Many Shades of Lake Magadi",
-   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-   "desc": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-   "date": "2026-12-15T05:01+00:00",
-   "th": []
-  },
-  {
-   "id": "5222a687eb",
+   "id": "bf870791dc",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-   "desc": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the A…",
-   "date": "2026-12-25T14:00+00:00",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "desc": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the e…",
+   "date": "2026-12-26T07:27+00:00",
    "th": [
-    "Topic 4A Regenerating places",
-    "Topic 6 The carbon cycle and energy security"
+    "Topic 1 Tectonic processes and hazards"
    ]
   },
   {
@@ -1201,6 +1169,18 @@
    "th": [
     "Topic 4A Regenerating places",
     "Topic 4B Diverse places"
+   ]
+  },
+  {
+   "id": "95a6ef9380",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "US storm continues to disrupt holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "desc": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "date": "2026-12-26T15:12+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
    ]
   }
  ]
