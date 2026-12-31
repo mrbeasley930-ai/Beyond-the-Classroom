@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30T14:34+00:00",
+ "made": "2026-12-31T14:45+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 40
+   "n": 35
   },
   {
    "src": "USGS (significant, past month)",
@@ -28,7 +28,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 10
+   "n": 9
   },
   {
    "src": "NASA EONET",
@@ -44,7 +44,7 @@
    "level": "data",
    "line": "Global Disaster Alert and Coordination System (UN and European Commission)",
    "ok": true,
-   "n": 16
+   "n": 15
   },
   {
    "src": "Carbon Brief",
@@ -92,7 +92,7 @@
    "level": "magazine",
    "line": "a satellite image of the day, explained",
    "ok": true,
-   "n": 3
+   "n": 4
   },
   {
    "src": "ESA Observing the Earth",
@@ -121,6 +121,79 @@
  ],
  "events": [
   {
+   "id": "gdfc1c4f30ea",
+   "kind": "flood",
+   "src": "GDACS",
+   "title": "Flooding in Bolivia",
+   "place": "Bolivia",
+   "lat": -21.53,
+   "lon": -64.73,
+   "date": "2026-12-31T12:29+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "qus7000u9hv",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 6.0 earthquake",
+   "place": "144 km S of Boyolangu, Indonesia",
+   "lat": -9.42,
+   "lon": 111.83,
+   "date": "2026-12-31T02:17+00:00",
+   "mag": 6,
+   "depth": 67,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
+  },
+  {
+   "id": "qus7000u9f6",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "62 km NNE of Hihifo, Tonga",
+   "lat": -15.4,
+   "lon": -173.68,
+   "date": "2026-12-30T20:25+00:00",
+   "mag": 5.4,
+   "depth": 106,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "tonga"
+  },
+  {
+   "id": "qus7000u9ey",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "South Indian Ocean",
+   "lat": -12.67,
+   "lon": 88.29,
+   "date": "2026-12-30T19:56+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "south indian ocean"
+  },
+  {
    "id": "qus7000u9d2",
    "kind": "quake",
    "src": "USGS",
@@ -138,22 +211,6 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "argentina"
-  },
-  {
-   "id": "gdfc1c4f30ea",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Bolivia",
-   "place": "Bolivia",
-   "lat": -21.53,
-   "lon": -64.73,
-   "date": "2026-12-30T12:34+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
   },
   {
    "id": "gde098138621",
@@ -231,11 +288,11 @@
    "src": "USGS",
    "title": "Magnitude 5.3 earthquake",
    "place": "48 km E of ‘Ohonua, Tonga",
-   "lat": -21.38,
-   "lon": -174.49,
+   "lat": -21.43,
+   "lon": -174.5,
    "date": "2026-12-29T13:17+00:00",
    "mag": 5.3,
-   "depth": 10,
+   "depth": 15,
    "alert": "",
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
@@ -291,22 +348,6 @@
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
    "desc": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "gdf60c3c7726",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Canada",
-   "place": "Canada",
-   "lat": 47.0,
-   "lon": -71.19,
-   "date": "2026-12-28T13:37+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
-   "desc": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -490,6 +531,25 @@
    "region": "indonesia"
   },
   {
+   "id": "qus7000u8ra",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "115 km E of Sarangani, Philippines",
+   "lat": 5.33,
+   "lon": 126.5,
+   "date": "2026-12-27T02:30+00:00",
+   "mag": 5.1,
+   "depth": 97,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "philippines"
+  },
+  {
    "id": "qus7000u8pv",
    "kind": "quake",
    "src": "USGS",
@@ -547,63 +607,6 @@
    "region": "indonesia"
   },
   {
-   "id": "qus7000u8bk",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "76 km SSE of Pondaguitan, Philippines",
-   "lat": 5.69,
-   "lon": 126.34,
-   "date": "2026-12-24T14:37+00:00",
-   "mag": 5.3,
-   "depth": 115,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "philippines"
-  },
-  {
-   "id": "qus7000u8bi",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.2 earthquake",
-   "place": "78 km WSW of Tuapejat, Indonesia",
-   "lat": -2.19,
-   "lon": 98.9,
-   "date": "2026-12-24T14:22+00:00",
-   "mag": 5.2,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus7000u89z",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.4 earthquake",
-   "place": "Pacific-Antarctic Ridge",
-   "lat": -56.64,
-   "lon": -141.79,
-   "date": "2026-12-24T05:55+00:00",
-   "mag": 5.4,
-   "depth": 10,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "pacific-antarctic ridge"
-  },
-  {
    "id": "eoc705b83527",
    "kind": "ice",
    "src": "NASA EONET · NATICE",
@@ -650,25 +653,6 @@
     "Topic 2A Glaciated landscapes and change",
     "Topic 6 The carbon cycle and energy security"
    ]
-  },
-  {
-   "id": "qus7000u83r",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.3 earthquake",
-   "place": "South Sandwich Islands region",
-   "lat": -57.78,
-   "lon": -25.22,
-   "date": "2026-12-23T16:21+00:00",
-   "mag": 5.3,
-   "depth": 35,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "south sandwich islands"
   },
   {
    "id": "gdee1a23f4f9",
@@ -730,12 +714,12 @@
    "src": "GDACS",
    "title": "Flooding in Peru",
    "place": "Peru",
-   "lat": -4.92,
-   "lon": -80.36,
+   "lat": -16.63,
+   "lon": -72.71,
    "date": "2026-12-18T11:36+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-   "desc": "On 16/12/2026, a flood started in Peru, lasting until 27/12/2026 (last update). The flood caused 37 deaths and 1 displaced .",
+   "desc": "On 16/12/2026, a flood started in Peru, lasting until 31/12/2026 (last update). The flood caused 37 deaths and 1 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
@@ -898,28 +882,109 @@
  ],
  "stories": [
   {
-   "id": "3f7db6b6a6",
-   "src": "Guardian Environment",
+   "id": "c998674d29",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
-   "desc": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small Want to know the difference between an early morning ocean dip in Australia versus New Zealand? It’s the involuntary vocal sounds upon entry that tell you instantly wh…",
-   "date": "2026-12-30T14:00+00:00",
+   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "desc": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+   "date": "2026-12-31T12:34+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "4bd7ddb820",
+   "id": "5cfc569d35",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "desc": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but …",
+   "date": "2026-12-31T12:00+00:00",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ]
+  },
+  {
+   "id": "1e55cb7ff3",
+   "src": "UN News (migration)",
+   "level": "way in",
+   "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+   "desc": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+   "date": "2026-12-31T12:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "046da2f4f6",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+   "desc": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are pre…",
+   "date": "2026-12-31T10:00+00:00",
+   "th": [
+    "Topic 7 Superpowers"
+   ]
+  },
+  {
+   "id": "a45fe88b97",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Review: Empire at the Edge of the World by Giles Milton",
+   "url": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
+   "desc": "This month’s books cover a disastrous Arctic expedition, a Latin American cycling journey, Gaza, the green transition and the cosmos.",
+   "date": "2026-12-31T09:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "ffa7db6867",
+   "src": "NASA Earth Observatory",
+   "level": "magazine",
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "date": "2026-12-31T05:00+00:00",
+   "th": []
+  },
+  {
+   "id": "101cc6c8fe",
+   "src": "The Conversation",
+   "level": "research",
+   "title": "‘The brutal truth’: the climate legacy of António Guterres, the UN’s outgoing secretary-general",
+   "url": "https://theconversation.com/the-brutal-truth-the-climate-legacy-of-antonio-guterres-the-uns-outgoing-secretary-general-296726",
+   "desc": "Guterres has maintained the integrity and sanctity of the office, keeping the climate crisis front and centre.",
+   "date": "2026-12-30T13:58+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "849b13836b",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "desc": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-   "date": "2026-12-30T12:01+00:00",
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "desc": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+   "date": "2026-12-31T06:52+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "37feba94e0",
+   "src": "Guardian Global Development",
+   "level": "way in",
+   "title": "‘We miss her every day’: anger grows in Cameroon over soaring femicide rates",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/cameroon-africa-femicide-domestic-violence-law-women-girls",
+   "desc": "Bereaved families and activists call for justice in a country typifying Africa’s dismal record of violence against women Three months after her sister was killed, Marie Beguel still finds herself reaching for her phone to call her. Again and again, she listens to the last six …",
+   "date": "2026-12-31T08:00+00:00",
+   "th": [
+    "Topic 4A Regenerating places"
    ]
   },
   {
@@ -928,30 +993,30 @@
    "level": "way in",
    "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-   "desc": "Teams from two UN agencies are assisting 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked.",
+   "desc": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
    "date": "2026-12-30T12:00+00:00",
    "th": []
   },
   {
-   "id": "bfbf3d32e1",
-   "src": "Guardian Global Development",
+   "id": "f67c61625a",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
-   "url": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
-   "desc": "The oil-dependent African country is aiming to boost its cultural economy, but some question whether the reforms will improve the lives of struggling artists and other citizens ‘There are other priorities,” says Kailany Arrulo, a young resident of Luanda, when asked what she t…",
-   "date": "2026-12-30T10:00+00:00",
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "desc": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, wh…",
+   "date": "2026-12-31T07:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "7ebbf0e4e4",
+   "id": "b833753dfa",
    "src": "Geographical",
    "level": "magazine",
-   "title": "Inside the secret school for girls in Afghanistan",
-   "url": "https://geographical.co.uk/news/inside-the-secret-school-for-girls-in-afghanistan",
-   "desc": "Jo Kearney visits a hidden school in Afghanistan where hundreds of girls are defying the Taliban’s education ban and finding hope in the classroom.",
-   "date": "2026-12-30T09:00+00:00",
+   "title": "Behind the Story: Jo Kearney’s look inside a secret girls’ school in Afghanistan",
+   "url": "https://geographical.co.uk/news/behind-the-story-jo-kearneys-look-inside-a-secret-girls-school-in-afghanistan",
+   "desc": "See behind-the-scenes footage and new images from Jo Kearney’s latest report on a secret school in Afghanistan This is the first instalment of Geographical’s new Behind the Story series, where we take you behind the headlines to explore how our stories come together and share …",
+   "date": "2026-12-30T17:42+00:00",
    "th": []
   },
   {
@@ -975,28 +1040,27 @@
    "th": []
   },
   {
-   "id": "6cb4aed134",
-   "src": "Guardian Environment",
+   "id": "365c1c6a94",
+   "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-   "desc": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival Officially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record number of black bear sigh…",
-   "date": "2026-12-30T13:00+00:00",
+   "title": "How heatwaves are causing mass fish deaths",
+   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "desc": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+   "date": "2026-12-31T06:10+00:00",
    "th": [
-    "Topic 6 The carbon cycle and energy security",
-    "Topic 7 Superpowers"
+    "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "865b5bd382",
-   "src": "BBC Science & Environment",
+   "id": "bfbf3d32e1",
+   "src": "Guardian Global Development",
    "level": "way in",
-   "title": "How raising cows taught city school kids about their food",
-   "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-   "desc": "How four city school teenagers raised calves and took them to the abattoir",
-   "date": "2026-12-30T07:25+00:00",
+   "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
+   "desc": "The oil-dependent African country is aiming to boost its cultural economy, but some question whether the reforms will improve the lives of struggling artists and other citizens ‘There are other priorities,” says Kailany Arrulo, a young resident of Luanda, when asked what she t…",
+   "date": "2026-12-30T10:00+00:00",
    "th": [
-    "Topic 4A Regenerating places"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1012,26 +1076,28 @@
    ]
   },
   {
-   "id": "5e9c7bb447",
-   "src": "Guardian Global Development",
+   "id": "18b5d8e734",
+   "src": "Guardian Environment",
    "level": "way in",
-   "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
-   "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
-   "desc": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignored It was a simple “thank you” sign held up by a group of children that gave the British …",
-   "date": "2026-12-29T13:00+00:00",
+   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+   "url": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+   "desc": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage Enhanced rock weathering is a CO 2 storage technique that has been talked about for many years. Rock is ground into fine particles, increasing the surface area, and it is the…",
+   "date": "2026-12-31T06:00+00:00",
    "th": [
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "5cc6801141",
+   "id": "824ea83276",
    "src": "Geographical",
    "level": "magazine",
-   "title": "QUIZ: Country Shapes – Asia",
-   "url": "https://geographical.co.uk/quizzes/quiz-country-shapes-asia-7",
-   "desc": "How well do you know the map of Asia? Put your geographical knowledge to the test by identifying countries from their outlines alone.",
-   "date": "2026-12-30T08:00+00:00",
-   "th": []
+   "title": "More than 400,000 people displaced in Yemen",
+   "url": "https://geographical.co.uk/news/more-than-400000-people-displaced-in-yemen",
+   "desc": "Continued fighting and restricted humanitarian access are complicating families’ ability to fulfil basic needs More than 400,000 people have been displaced as conflict continues in western Yemen, the International Organisation for Migration (IOM) has announced. &#160;‘Families…",
+   "date": "2026-12-30T09:00+00:00",
+   "th": [
+    "Topic 8B Migration, identity and sovereignty"
+   ]
   },
   {
    "id": "9dbf9ecb5c",
@@ -1057,66 +1123,51 @@
    "th": []
   },
   {
-   "id": "9c6a4c7d94",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-   "desc": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel at…",
-   "date": "2026-12-30T08:00+00:00",
-   "th": [
-    "Topic 3 Globalisation",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "717bc95e1e",
+   "id": "64abe42cc1",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Flooding and power outages as storms hit US coasts",
-   "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-   "desc": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-   "date": "2026-12-29T18:15+00:00",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "desc": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+   "date": "2026-12-31T02:19+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "1172a9602f",
-   "src": "UN News (migration)",
-   "level": "way in",
-   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-   "desc": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-   "date": "2026-12-24T12:00+00:00",
-   "th": [
-    "Topic 8B Migration, identity and sovereignty"
-   ]
-  },
-  {
-   "id": "bc9ce915a4",
+   "id": "5e9c7bb447",
    "src": "Guardian Global Development",
    "level": "way in",
-   "title": "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
-   "url": "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
-   "desc": "Beijing is spying on the ethnic minority seeking refuge in Kyrgyzstan and Kazakhstan as they nullify discussion about prison camps Kyrgyzstan, in central Asia, has long served as a place of asylum for Uyghurs who flee neighbouring China. The north-western province of Xinjiang,…",
-   "date": "2026-12-28T05:00+00:00",
+   "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+   "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+   "desc": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignored It was a simple “thank you” sign held up by a group of children that gave the British …",
+   "date": "2026-12-29T13:00+00:00",
    "th": [
-    "Topic 7 Superpowers"
+    "Topic 8B Migration, identity and sovereignty"
    ]
   },
   {
-   "id": "ef7accb965",
+   "id": "1381455c48",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "desc": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which ent…",
+   "date": "2026-12-30T19:50+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
+   "id": "5c07619920",
    "src": "Geographical",
    "level": "magazine",
-   "title": "Research round-up: migrating wildebeest, ancient volcanoes and wildflower grasslands",
-   "url": "https://geographical.co.uk/news/research-round-up-migrating-wildebeest-ancient-volcanoes-and-wildflower-grasslands",
-   "desc": "From ancient English grasslands and lost volcanoes to migrating mammals and shifting storms, we round up some of the latest geographical research",
-   "date": "2026-12-29T09:00+00:00",
+   "title": "EU’s new anti-deforestation law comes into effect",
+   "url": "https://geographical.co.uk/news/eus-new-anti-deforestation-law-comes-into-effect",
+   "desc": "New regulation begins today for large and medium companies, banning the sale of certain goods from land that has been deforested since 2020 A new anti-deforestation law for the EU comes into effect today (30 December), marking a change in how products are sold across the group…",
+   "date": "2026-12-30T09:00+00:00",
    "th": [
-    "Topic 1 Tectonic processes and hazards",
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1143,88 +1194,39 @@
    "th": []
   },
   {
-   "id": "ee97f61262",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-   "desc": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid …",
-   "date": "2026-12-30T07:41+00:00",
-   "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "6e673dcc45",
+   "id": "ebf12dab47",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Cushendun teenager joins project to save hometown coastline",
-   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-   "desc": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-   "date": "2026-12-29T06:58+00:00",
+   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+   "desc": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+   "date": "2026-12-31T00:10+00:00",
    "th": [
     "Topic 2B Coastal landscapes and change"
    ]
   },
   {
-   "id": "d161a1248c",
+   "id": "bc9ce915a4",
    "src": "Guardian Global Development",
    "level": "way in",
-   "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
-   "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
-   "desc": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism At dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa River, expecting the familiar safari ritual of dusty four-wheel-drive vehicles…",
-   "date": "2026-12-26T10:00+00:00",
+   "title": "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
+   "url": "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
+   "desc": "Beijing is spying on the ethnic minority seeking refuge in Kyrgyzstan and Kazakhstan as they nullify discussion about prison camps Kyrgyzstan, in central Asia, has long served as a place of asylum for Uyghurs who flee neighbouring China. The north-western province of Xinjiang,…",
+   "date": "2026-12-28T05:00+00:00",
    "th": [
-    "Topic 3 Globalisation",
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 7 Superpowers"
    ]
   },
   {
-   "id": "56c4cec82d",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "The devastating human cost of Uganda’s dying Lake Victoria",
-   "url": "https://geographical.co.uk/features/the-devastating-human-cost-of-ugandas-dying-lake-victoria",
-   "desc": "Stuart Butler meets the fishing families and young women living with the consequences of pollution in Uganda’s Lake Victoria.",
-   "date": "2026-12-28T09:00+00:00",
-   "th": []
-  },
-  {
-   "id": "3bf561764a",
-   "src": "The Conversation",
-   "level": "research",
-   "title": "Five ways climate change could affect your teeth and gums",
-   "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
-   "desc": "From sugary drinks in a heatwave to flooded dental surgeries, here’s what we know so far about how climate change could affect your oral health.",
-   "date": "2026-12-23T12:31+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "662718b30d",
+   "id": "d6c1112b24",
    "src": "Guardian Environment",
    "level": "way in",
-   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "desc": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of Highway 1 carved through the remote coa…",
-   "date": "2026-12-29T16:00+00:00",
+   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "desc": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot t…",
+   "date": "2026-12-30T17:59+00:00",
    "th": [
-    "Topic 2B Coastal landscapes and change",
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "1730035b3c",
-   "src": "Guardian Global Development",
-   "level": "way in",
-   "title": "We can be heroes: the inspiring people we met around the world in 2026",
-   "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
-   "desc": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the ca…",
-   "date": "2026-12-25T13:00+00:00",
-   "th": [
-    "Topic 4A Regenerating places"
+    "Topic 5 The water cycle and water insecurity"
    ]
   }
  ]
