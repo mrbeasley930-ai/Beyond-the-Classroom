@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01T15:11+00:00",
+ "made": "2027-01-02T13:55+00:00",
  "themes": [
   "Topic 1 Tectonic processes and hazards",
   "Topic 2A Glaciated landscapes and change",
@@ -20,7 +20,7 @@
    "level": "data",
    "line": "US Geological Survey earthquake catalogue",
    "ok": true,
-   "n": 32
+   "n": 33
   },
   {
    "src": "USGS (significant, past month)",
@@ -36,7 +36,7 @@
    "level": "data",
    "line": "NASA Earth Observatory Natural Event Tracker",
    "ok": true,
-   "n": 4
+   "n": 3
   },
   {
    "src": "GDACS",
@@ -121,20 +121,93 @@
  ],
  "events": [
   {
+   "id": "gd4934161eb8",
+   "kind": "storm",
+   "src": "GDACS",
+   "title": "Tropical cyclone Nine",
+   "place": "New Caledonia",
+   "lat": -12.0,
+   "lon": 152.3,
+   "date": "2027-01-02T13:50+00:00",
+   "alert": "green",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001358",
+   "desc": "From 02/01/2027 to 02/01/2027, a Tropical Storm (maximum wind speed of 167 km/h) NINE-27 was active in SWPacific. The cyclone affects these countries: New Caledonia (vulnerability Medium). Estimated population affected by category 1 (120 km…",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
+  },
+  {
    "id": "gdfc1c4f30ea",
    "kind": "flood",
    "src": "GDACS",
    "title": "Flooding in Bolivia",
    "place": "Bolivia",
-   "lat": -21.53,
-   "lon": -64.73,
-   "date": "2027-01-01T11:35+00:00",
+   "lat": -19.64,
+   "lon": -65.28,
+   "date": "2027-01-02T12:29+00:00",
    "alert": "green",
    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
+   "desc": "On 15/12/2026, a flood started in Bolivia, lasting until 30/12/2026 (last update). The flood caused 13 deaths and 11 displaced .",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
+  },
+  {
+   "id": "qus7000u9uc",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "Southwest Indian Ridge",
+   "lat": -31.27,
+   "lon": 58.47,
+   "date": "2027-01-02T04:35+00:00",
+   "mag": 5.1,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "southwest indian ridge"
+  },
+  {
+   "id": "qus7000u9tn",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.4 earthquake",
+   "place": "80 km WNW of Kirakira, Solomon Islands",
+   "lat": -10.24,
+   "lon": 161.22,
+   "date": "2027-01-01T22:43+00:00",
+   "mag": 5.4,
+   "depth": 49,
+   "alert": "green",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "solomon islands"
+  },
+  {
+   "id": "qus7000u9t0",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.2 earthquake",
+   "place": "117 km SSE of Pangai, Tonga",
+   "lat": -20.78,
+   "lon": -173.89,
+   "date": "2027-01-01T20:35+00:00",
+   "mag": 5.2,
+   "depth": 10,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "tonga"
   },
   {
    "id": "qus7000u9qg",
@@ -154,6 +227,25 @@
     "Topic 1 Tectonic processes and hazards"
    ],
    "region": "macquarie island"
+  },
+  {
+   "id": "qus7000u9kz",
+   "kind": "quake",
+   "src": "USGS",
+   "title": "Magnitude 5.1 earthquake",
+   "place": "248 km ESE of Biak, Indonesia",
+   "lat": -2.17,
+   "lon": 138.08,
+   "date": "2026-12-31T11:37+00:00",
+   "mag": 5.1,
+   "depth": 26,
+   "alert": "",
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+   "th": [
+    "Topic 1 Tectonic processes and hazards"
+   ],
+   "region": "indonesia"
   },
   {
    "id": "qus7000u9hv",
@@ -267,25 +359,6 @@
    "region": "solomon islands"
   },
   {
-   "id": "qus7000u9ah",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "13 km SSE of Aomori, Japan",
-   "lat": 40.72,
-   "lon": 140.82,
-   "date": "2026-12-30T02:14+00:00",
-   "mag": 5.1,
-   "depth": 10,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "japan"
-  },
-  {
    "id": "qus7000u97g",
    "kind": "quake",
    "src": "USGS",
@@ -356,22 +429,6 @@
    ]
   },
   {
-   "id": "gd96035d3d3d",
-   "kind": "flood",
-   "src": "GDACS",
-   "title": "Flooding in Malaysia",
-   "place": "Malaysia",
-   "lat": 1.7,
-   "lon": 109.86,
-   "date": "2026-12-28T12:38+00:00",
-   "alert": "green",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331",
-   "desc": "On 23/12/2026, a flood started in Malaysia, lasting until 28/12/2026 (last update). The flood caused 0 deaths and 3638 displaced .",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
    "id": "qus7000u8z1",
    "kind": "quake",
    "src": "USGS",
@@ -429,25 +486,6 @@
    "region": "papua new guinea"
   },
   {
-   "id": "qus7000u8wk",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "133 km SW of Merizo Village, Guam",
-   "lat": 12.53,
-   "lon": 143.69,
-   "date": "2026-12-27T21:40+00:00",
-   "mag": 5.1,
-   "depth": 35,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "guam"
-  },
-  {
    "id": "qus7000u8wj",
    "kind": "quake",
    "src": "USGS",
@@ -486,25 +524,6 @@
    "region": "indonesia"
   },
   {
-   "id": "qus7000u8ra",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.1 earthquake",
-   "place": "115 km E of Sarangani, Philippines",
-   "lat": 5.33,
-   "lon": 126.5,
-   "date": "2026-12-27T02:30+00:00",
-   "mag": 5.1,
-   "depth": 97,
-   "alert": "",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "philippines"
-  },
-  {
    "id": "qus7000u8pv",
    "kind": "quake",
    "src": "USGS",
@@ -537,25 +556,6 @@
    "alert": "green",
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
-   "th": [
-    "Topic 1 Tectonic processes and hazards"
-   ],
-   "region": "indonesia"
-  },
-  {
-   "id": "qus7000u8jv",
-   "kind": "quake",
-   "src": "USGS",
-   "title": "Magnitude 5.5 earthquake",
-   "place": "199 km N of Palu, Indonesia",
-   "lat": 0.89,
-   "lon": 119.93,
-   "date": "2026-12-25T21:52+00:00",
-   "mag": 5.5,
-   "depth": 35,
-   "alert": "green",
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
    "th": [
     "Topic 1 Tectonic processes and hazards"
    ],
@@ -699,21 +699,6 @@
    "region": "china"
   },
   {
-   "id": "eo08edaa62e1",
-   "kind": "wildfire",
-   "src": "NASA EONET · IRWIN",
-   "title": "Wildfire Marsh 2, Yuma, Arizona",
-   "place": "",
-   "lat": 32.87,
-   "lon": -114.46,
-   "date": "2026-12-11T07:03+00:00",
-   "first": "2026-12-11T07:03+00:00",
-   "url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
    "id": "qaka2026yltogv",
    "kind": "quake",
    "src": "USGS",
@@ -821,37 +806,36 @@
    "id": "7f441396a3",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Storm Eric brings snow and ice warnings for parts of UK",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-   "date": "2027-01-01T12:47+00:00",
+   "desc": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+   "date": "2027-01-02T11:21+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
   },
   {
-   "id": "ca63042289",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
-   "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
-   "desc": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters California At least 30 people have died and dozens more remain missing after an avalanche struck Gund Gul Sheikh village in the remote Gurez valley of Indian-administered Kashmir. The av…",
-   "date": "2027-01-01T09:47+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "63c607f0f3",
+   "id": "8888b5caba",
    "src": "Geographical",
    "level": "magazine",
-   "title": "The neighbouring islands where New Year arrives almost a day apart",
-   "url": "https://geographical.co.uk/news/the-neighbouring-islands-where-new-year-arrives-almost-a-day-apart",
-   "desc": "Little Diomede and Big Diomede are separated by just four kilometres buy are 24 hours apart On a tiny island in the Bering Strait, the New Year will arrive a staggering 21 hours before it reaches its neighbouring island just 3.8 kilometres away. These two islands are known as …",
-   "date": "2027-01-01T09:00+00:00",
+   "title": "Welcome to 2027: what two centuries of climate research tell us about our warming world",
+   "url": "https://geographical.co.uk/opinion/welcome-to-2027-what-two-centuries-of-climate-research-tell-us-about-our-warming-planet",
+   "desc": "A year packed with landmark anniversaries in climate science offers a sobering reminder of the gulf between scientific knowledge and political action",
+   "date": "2027-01-02T09:00+00:00",
    "th": [
-    "Topic 7 Superpowers",
-    "Topic 8B Migration, identity and sovereignty"
+    "Topic 6 The carbon cycle and energy security"
+   ]
+  },
+  {
+   "id": "da6b881729",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "desc": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements amon…",
+   "date": "2027-01-02T08:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -913,38 +897,41 @@
    ]
   },
   {
-   "id": "f33bc30257",
+   "id": "dc24c9150e",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "desc": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "date": "2027-01-01T02:52+00:00",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "desc": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+   "date": "2027-01-02T07:25+00:00",
+   "th": [
+    "Topic 2B Coastal landscapes and change"
+   ]
+  },
+  {
+   "id": "63c607f0f3",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "The neighbouring islands where New Year arrives almost a day apart",
+   "url": "https://geographical.co.uk/news/the-neighbouring-islands-where-new-year-arrives-almost-a-day-apart",
+   "desc": "Little Diomede and Big Diomede are separated by just four kilometres buy are 24 hours apart On a tiny island in the Bering Strait, the New Year will arrive a staggering 21 hours before it reaches its neighbouring island just 3.8 kilometres away. These two islands are known as …",
+   "date": "2027-01-01T09:00+00:00",
+   "th": [
+    "Topic 7 Superpowers",
+    "Topic 8B Migration, identity and sovereignty"
+   ]
+  },
+  {
+   "id": "ca63042289",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+   "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "desc": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters California At least 30 people have died and dozens more remain missing after an avalanche struck Gund Gul Sheikh village in the remote Gurez valley of Indian-administered Kashmir. The av…",
+   "date": "2027-01-01T09:47+00:00",
    "th": [
     "Topic 5 The water cycle and water insecurity"
    ]
-  },
-  {
-   "id": "ed25b273df",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "Could we fix the climate crisis by 2050? This is what it would take",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-   "desc": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The plan…",
-   "date": "2027-01-01T07:00+00:00",
-   "th": [
-    "Topic 6 The carbon cycle and energy security"
-   ]
-  },
-  {
-   "id": "3e1cb8d2e0",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "QUIZ: Population",
-   "url": "https://geographical.co.uk/quizzes/quiz-population-2",
-   "desc": "",
-   "date": "2027-01-01T08:00+00:00",
-   "th": []
   },
   {
    "id": "ffa7db6867",
@@ -989,37 +976,35 @@
    "th": []
   },
   {
-   "id": "849b13836b",
+   "id": "00078afc11",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-   "desc": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-   "date": "2026-12-31T06:52+00:00",
-   "th": [
-    "Topic 5 The water cycle and water insecurity"
-   ]
-  },
-  {
-   "id": "6b5927eb01",
-   "src": "Guardian Environment",
-   "level": "way in",
-   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-   "desc": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the thir…",
-   "date": "2027-01-01T06:00+00:00",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "desc": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "date": "2027-01-02T01:17+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
-   "id": "a45fe88b97",
+   "id": "3e1cb8d2e0",
    "src": "Geographical",
    "level": "magazine",
-   "title": "Review: Empire at the Edge of the World by Giles Milton",
-   "url": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
-   "desc": "This month’s books cover a disastrous Arctic expedition, a Latin American cycling journey, Gaza, the green transition and the cosmos.",
-   "date": "2026-12-31T09:00+00:00",
+   "title": "QUIZ: Population",
+   "url": "https://geographical.co.uk/quizzes/quiz-population-2",
+   "desc": "",
+   "date": "2027-01-01T08:00+00:00",
+   "th": []
+  },
+  {
+   "id": "ed25b273df",
+   "src": "Guardian Environment",
+   "level": "way in",
+   "title": "Could we fix the climate crisis by 2050? This is what it would take",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+   "desc": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The plan…",
+   "date": "2027-01-01T07:00+00:00",
    "th": [
     "Topic 6 The carbon cycle and energy security"
    ]
@@ -1069,15 +1054,27 @@
    "th": []
   },
   {
-   "id": "365c1c6a94",
+   "id": "7722bf157d",
    "src": "BBC Science & Environment",
    "level": "way in",
-   "title": "How heatwaves are causing mass fish deaths",
-   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-   "desc": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-   "date": "2026-12-31T06:10+00:00",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "desc": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "date": "2027-01-01T22:23+00:00",
    "th": [
-    "Topic 5 The water cycle and water insecurity"
+    "Topic 3 Globalisation"
+   ]
+  },
+  {
+   "id": "a45fe88b97",
+   "src": "Geographical",
+   "level": "magazine",
+   "title": "Review: Empire at the Edge of the World by Giles Milton",
+   "url": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
+   "desc": "This month’s books cover a disastrous Arctic expedition, a Latin American cycling journey, Gaza, the green transition and the cosmos.",
+   "date": "2026-12-31T09:00+00:00",
+   "th": [
+    "Topic 6 The carbon cycle and energy security"
    ]
   },
   {
@@ -1091,16 +1088,6 @@
    "th": [
     "Topic 7 Superpowers"
    ]
-  },
-  {
-   "id": "b833753dfa",
-   "src": "Geographical",
-   "level": "magazine",
-   "title": "Behind the Story: Jo Kearney’s look inside a secret girls’ school in Afghanistan",
-   "url": "https://geographical.co.uk/news/behind-the-story-jo-kearneys-look-inside-a-secret-girls-school-in-afghanistan",
-   "desc": "See behind-the-scenes footage and new images from Jo Kearney’s latest report on a secret school in Afghanistan This is the first instalment of Geographical’s new Behind the Story series, where we take you behind the headlines to explore how our stories come together and share …",
-   "date": "2026-12-30T17:42+00:00",
-   "th": []
   },
   {
    "id": "9dbf9ecb5c",
@@ -1136,6 +1123,18 @@
    "desc": "Critically-endangered angel sharks have found refuge in the Canary Islands.",
    "date": "2026-12-27T08:08+00:00",
    "th": []
+  },
+  {
+   "id": "f33bc30257",
+   "src": "BBC Science & Environment",
+   "level": "way in",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "date": "2027-01-01T21:48+00:00",
+   "th": [
+    "Topic 5 The water cycle and water insecurity"
+   ]
   },
   {
    "id": "046da2f4f6",
